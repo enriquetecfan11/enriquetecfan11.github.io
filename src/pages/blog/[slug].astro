@@ -3,7 +3,7 @@ import "../../styles/blog.css";
 import Layout from "../../layouts/Layout.astro";
 import Footer from "../../components/Footer.astro";
 import { NAME } from "../../config";
-import { posts, formatDate } from "../../lib/posts";
+import { posts, formatDate, isoDate } from "../../lib/posts";
 import { person, website, blog, breadcrumbs } from "../../lib/schema";
 
 export const getStaticPaths = () =>
@@ -24,10 +24,14 @@ const schema = [
     mainEntityOfPage: url,
     headline: post.title,
     description: post.description,
-    datePublished: post.date.toISOString().slice(0, 10),
+    datePublished: isoDate(post.date),
     inLanguage: "es",
-    image: `${site}preview.jpg`,
-    author: { "@id": `${site}#persona` },
+    image: new URL(post.image ?? "/preview.jpg", site).href,
+    keywords: post.tags.length ? post.tags.join(", ") : undefined,
+    author:
+      post.author === NAME
+        ? { "@id": `${site}#persona` }
+        : { "@type": "Person", name: post.author },
     publisher: { "@id": `${site}#persona` },
     isPartOf: { "@id": `${site}blog/#blog` },
   },
@@ -35,15 +39,18 @@ const schema = [
 ];
 ---
 
-<Layout title={`${post.title} | ${NAME}`} socialTitle={post.title} description={post.description} type="article" published={post.date} schema={schema}>
+<Layout title={`${post.title} | ${NAME}`} socialTitle={post.title} description={post.description} type="article" published={post.date} author={post.author} image={post.image} imageAlt={post.imageAlt} tags={post.tags} schema={schema}>
   <main id="contenido">
     <article>
       <header class="band portada"><div class="in">
         <p class="miga"><a href="/blog/">Blog</a></p>
         <h1>{post.title}</h1>
-        <p class="dato"><time datetime={post.date.toISOString().slice(0, 10)}>{formatDate(post.date)}</time>, {post.minutes} min de lectura</p>
+        <p class="dato"><span>{post.author}</span><time datetime={isoDate(post.date)}>{formatDate(post.date)}</time><span>{post.minutes} min de lectura</span></p>
+        {(post.draft || post.tags.length > 0) && (
+          <p class="etiquetas">{post.draft && <strong>Borrador</strong>}{post.tags.map((tag) => <span>{tag}</span>)}</p>
+        )}
       </div></header>
-      <div class="band hoja"><div class="in"><div class="texto"><Content /></div></div></div>
+      <div class="band hoja"><div class="in">{post.image && <img class="imagen" src={post.image} alt={post.imageAlt} />}<div class="texto"><Content /></div></div></div>
     </article>
     <section class="band mas"><div class="in">
       <h2>¿Seguimos la conversación?</h2>

@@ -2,6 +2,9 @@
 title: "Hola mundo: estoy preparando una newsletter"
 description: Bienvenida al blog y a la newsletter sobre inteligencia artificial que estoy preparando.
 date: 2026-12-26
+author: Enrique Rodríguez Vela
+tags: [newsletter, inteligencia artificial]
+draft: false
 ---
 
 Todo programador empieza por un «hola mundo». Este es el mío, y viene con una noticia: estoy preparando una newsletter sobre inteligencia artificial.

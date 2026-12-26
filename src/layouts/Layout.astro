@@ -11,11 +11,15 @@ export interface Props {
   socialDescription?: string;
   type?: "website" | "article";
   published?: Date;
+  author?: string;
+  image?: string;
+  imageAlt?: string;
+  tags?: string[];
   schema?: object[];
   noindex?: boolean;
 }
 
-const { title, description, type = "website", published, schema, noindex } = Astro.props;
+const { title, description, type = "website", published, schema, noindex, author = NAME, image, imageAlt, tags } = Astro.props;
 const { socialTitle = title, socialDescription = description } = Astro.props;
 const site = Astro.site!;
 const path = Astro.url.pathname;
@@ -29,10 +33,10 @@ const url = new URL(path.endsWith("/") ? path : `${path}/`, site).href;
     <title>{title}</title>
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="description" content={description} />
-    <meta name="author" content={NAME} />
+    <meta name="author" content={author} />
     <meta name="theme-color" content="#0c3540" />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
-    {!noindex && <Social title={socialTitle} description={socialDescription} type={type} published={published} url={url} />}
+    {!noindex && <Social title={socialTitle} description={socialDescription} type={type} published={published} url={url} image={image} imageAlt={imageAlt} tags={tags} />}
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

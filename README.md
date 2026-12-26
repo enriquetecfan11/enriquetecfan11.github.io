@@ -33,21 +33,34 @@ Toda la web se genera con [Astro](https://astro.build): la portada y el blog com
 
 `sitemap-index.xml`, `robots.txt`, `rss.xml` y `llms.txt` se generan solos en cada publicación.
 
-### Añadir una entrada
+### Publicar una entrada
 
-Crea un archivo en `content/blog/`. Su nombre será la dirección de la entrada.
+Crea un archivo en `content/blog/`. Su nombre será la dirección: `mi-entrada.md` se publica en `/blog/mi-entrada/`.
 
 ```markdown
 ---
 title: Título de la entrada
-description: Resumen de una frase.
+description: Resumen de una frase para el listado, los buscadores y las redes.
 date: 2026-12-26
+author: Enrique Rodríguez Vela
+tags: [agentes, n8n]
+image: /blog-imagenes/mi-entrada.webp
+imageAlt: Descripción de la imagen
+draft: true
 ---
 
 Texto en Markdown.
 ```
 
-Con `draft: true` la entrada no se publica.
+| Campo | Obligatorio | Uso |
+|---|---|---|
+| `title`, `description`, `date` | Sí | Sin ellos la web no se compila y el error indica el archivo |
+| `author` | No | Por defecto, Enrique Rodríguez Vela |
+| `tags` | No | Lista de etiquetas |
+| `image`, `imageAlt` | No | Imagen de cabecera y de vista previa al compartir. El archivo va en `public/blog-imagenes/`. Van siempre juntos |
+| `draft` | No | Con `true`, la entrada solo se ve en local con `npm run dev` |
+
+El listado, el sitemap, el RSS y `llms.txt` se actualizan solos. El RSS lleva el texto completo de cada entrada.
 
 ## Desarrollo
 
