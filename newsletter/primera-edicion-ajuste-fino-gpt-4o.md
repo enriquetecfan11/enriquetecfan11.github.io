@@ -7,7 +7,7 @@ tags: [newsletter, ia, openai, gpt-4o]
 draft: false
 ---
 
-> Este es el primer articulo como lo mejorarias el final para hacer un call to action para que la gente le me gusta lo comparta y todas estas cosas: Esta semana inauguro algo especial para todos los apasionados de la inteligencia artificial: "Mantente al día con la IA". Cada semana voy a seleccionar la noticia mas destacada de la semana y los avances más emocionantes del mundo de la IA, para que con solo una lectura puedas estar al día con lo que ocurre en esta fascinante industria. Ya sea que trabajes en tecnología, investigación o simplemente te interese la IA, este espacio está pensado para ti.
+Esta semana inauguro algo especial para todos los apasionados de la inteligencia artificial: "Mantente al día con la IA". Cada semana voy a seleccionar la noticia mas destacada de la semana y los avances más emocionantes del mundo de la IA, para que con solo una lectura puedas estar al día con lo que ocurre en esta fascinante industria. Ya sea que trabajes en tecnología, investigación o simplemente te interese la IA, este espacio está pensado para ti.
 
 ## OpenAI introduce ajuste fino para GPT-4o, el salto hacia la IA personalizada
 
