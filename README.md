@@ -24,7 +24,7 @@ La portada es una sola página en HTML, CSS y JavaScript, sin dependencias de Ja
 | Ruta | Contenido |
 |---|---|
 | `public/index.html` | Portada: textos, estilos y código |
-| `public/*.webp`, `public/og.jpg` | Avatar, capturas de los proyectos e imagen para redes |
+| `public/*.webp`, `public/preview.jpg` | Avatar, capturas de los proyectos e imagen para redes |
 | `content/blog/` | Entradas del blog en Markdown |
 | `src/` | Plantillas de Astro del blog y de la página de proyectos |
 
