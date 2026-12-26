@@ -14,7 +14,7 @@ export const get = ({ site }: APIContext) => ({
 - [Inteligencia artificial](${site}#ia): Diferencia entre un chat y un agente, y especialidades: estrategia y arquitectura, sistemas multiagente, MCP, RAG y memoria, automatización e IA local.
 - [Orquestación y automatización](${site}#automatizacion): Arquitectura de referencia con orquestador, agentes, MCP, supervisión humana y observabilidad, y cuatro tareas de ejemplo simuladas.
 - [AI Lab](${site}#lab): Experimentos personales con modelos en local, homelab, agentes, Raspberry Pi y ESP32.
-- [Publicaciones](${site}#publicaciones): Selección de publicaciones de LinkedIn sobre IA, con fecha y resumen.
+- [Newsletter](${site}#publicaciones): Últimas ediciones de «Mantente al día con la IA».
 - [Stack](${site}#stack): Tecnologías ordenadas por su papel en un sistema de IA.
 - [Contacto](${site}#contacto): Email, LinkedIn y GitHub.
 
