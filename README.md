@@ -27,6 +27,7 @@ Toda la web se genera con [Astro](https://astro.build): la portada y el blog com
 | `src/pages/blog/` | Listado y entradas del blog |
 | `src/pages/404.astro` | Página de error |
 | `src/layouts/`, `src/components/`, `src/styles/` | Metadatos, cabecera, pie y estilos comunes |
+| `src/styles/motion.css`, `src/components/Motion.astro` | Sistema de movimiento: duraciones, curvas, entradas y actividad |
 | `src/config.ts` | Nombre, menú, descripciones y perfiles |
 | `newsletter/` | Entradas del blog en Markdown y sus imágenes |
 | `public/` | Imágenes e iconos |

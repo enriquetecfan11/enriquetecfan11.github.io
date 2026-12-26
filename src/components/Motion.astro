@@ -1,0 +1,23 @@
+---
+// Entradas al hacer scroll y actividad de los diagramas. Ver styles/motion.css.
+---
+
+<script is:inline>
+{
+const quiet=matchMedia('(prefers-reduced-motion:reduce)');
+if('IntersectionObserver' in window){
+// Actividad: solo mientras se ve
+const live=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('viva',e.isIntersecting&&!quiet.matches)),{threshold:.25});
+document.querySelectorAll('[data-viva]').forEach(e=>live.observe(e));
+// Entradas: solo lo que aún no se ve
+if(!quiet.matches){
+const list='main section h2,.me>div,.likes li,.vs>div,#steps li,.do article,.always,.mara header,.arq-mara,.rasgos li,.mara blockquote p,.producto,.compacto,.canvas,.arq>div,.try,.lab article,.infra li,.pub article,.panel>div,.ways>div,.ficha:not(.principal),.anio,.firma';
+const show=e=>{e.classList.remove('entra');e.classList.add('visto')};
+const end=e=>{if(e.target===e.currentTarget){e.target.classList.remove('visto');e.target.style.removeProperty('--n');e.target.removeEventListener('animationend',end)}};
+const see=new IntersectionObserver(es=>{let n=0;es.forEach(({target:t,isIntersecting:i})=>{if(!i)return;see.unobserve(t);t.style.setProperty('--n',Math.min(n++,6));t.addEventListener('animationend',end);show(t)})},{rootMargin:'99999px 0px -7% 0px'});
+document.querySelectorAll(list).forEach(e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('entra');see.observe(e)}});
+const all=()=>document.querySelectorAll('.entra').forEach(e=>e.classList.remove('entra'));
+addEventListener('beforeprint',all);quiet.addEventListener('change',all);
+}}
+}
+</script>

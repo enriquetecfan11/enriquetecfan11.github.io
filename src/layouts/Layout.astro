@@ -1,6 +1,8 @@
 ---
 import "../styles/base.css";
+import "../styles/motion.css";
 import Header from "../components/Header.astro";
+import Motion from "../components/Motion.astro";
 import Social from "../components/Social.astro";
 import { NAME, NEWSLETTER } from "../config";
 
@@ -52,5 +54,6 @@ const url = new URL(path.endsWith("/") ? path : `${path}/`, site).href;
   <body>
     <Header />
     <slot />
+    <Motion />
   </body>
 </html>

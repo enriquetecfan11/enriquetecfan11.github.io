@@ -1,0 +1,67 @@
+---
+import "../styles/proyectos.css";
+import Mara from "./Mara.astro";
+import Tools from "./Tools.astro";
+---
+
+<section class="band" id="proyectos">
+  <div class="in"><h2>Proyectos destacados</h2>
+  <p class="intro">Productos que diseño, desarrollo y pongo en marcha, con la inteligencia artificial como hilo conductor.</p></div>
+
+  <article class="mara">
+    <div class="in">
+      <header>
+        <h3>Mara OS</h3>
+        <div>
+          <p class="lema">Mi sistema operativo personal basado en IA</p>
+          <p>Mara nace de una idea sencilla: una IA que me acompañe en el día a día, en lugar de otra herramienta que abrir y cerrar.</p>
+          <p>Conoce mi contexto, recuerda lo que importa e interactúa con mi ecosistema digital: mis mensajes, mi agenda, mis notas y mis sistemas.</p>
+        </div>
+      </header>
+      <Mara />
+      <ul class="rasgos">
+        <li><h4>Memoria persistente</h4><p>Cada conversación parte de lo que ya sabe de mí, no de cero.</p></li>
+        <li><h4>Orquestación multiagente</h4><p>Se coordina con otros agentes para repartir el trabajo.</p></li>
+        <li><h4>Integración</h4><p>Vive donde yo estoy y llega a mis herramientas por MCP.</p></li>
+        <li><h4>Autonomía supervisada</h4><p>Actúa por su cuenta, pero lo importante lo decido yo.</p></li>
+      </ul>
+    </div>
+    <blockquote><p class="in"><span>«No quiero tener que adaptarme a la inteligencia artificial.</span> <span>Quiero construir una inteligencia artificial que se adapte a mí».</span></p></blockquote>
+  </article>
+
+  <div class="in">
+    <div class="pareja">
+      <article class="producto">
+        <figure><img src="/agentdesk.webp" width="1440" height="900" loading="lazy" alt="Pantalla de actividad de AgentDesk: una cronología donde Enrique delega y aprueba una tarea y el agente Investigador abre una ejecución, adjunta un informe y comenta" /></figure>
+        <div class="ficha-p">
+          <h3>AgentDesk</h3>
+          <p class="lema">El centro de control para una persona y sus agentes</p>
+          <p>Los agentes reciben tareas, escriben notas y registran cada ejecución. Lo que no pueden hacer solos espera hasta que tú decides.</p>
+          <p>He diseñado y desarrollado la aplicación, su API y su servidor MCP, para que cualquier modelo pueda usarla.</p>
+          <Tools names="Next.js, TypeScript, PostgreSQL, MCP, Docker" />
+          <p class="pie-p"><a class="btn" href="https://github.com/enriquetecfan11/AgentDesk" aria-label="Ver AgentDesk en GitHub">Ver en GitHub</a><small>Interfaz real, con datos de ejemplo.</small></p>
+        </div>
+      </article>
+      <article class="producto claro">
+        <figure><img src="/meetfind.webp" width="1440" height="900" loading="lazy" alt="Pantalla de MeetFind: a la izquierda las reuniones, en el centro la transcripción con tiempos y a la derecha el resumen con decisiones y tareas" /></figure>
+        <div class="ficha-p">
+          <h3>MeetFind</h3>
+          <p class="lema">Reuniones resumidas sin salir de tu ordenador</p>
+          <p>Graba, transcribe y resume tus reuniones. Funciona con modelos locales: con ellos, ni el audio ni el texto salen de tu equipo.</p>
+          <p>Me encargo de la identidad, la interfaz, la versión en español y los instaladores, con ayuda de IA y sin telemetría.</p>
+          <Tools names="Tauri, Rust, React, Whisper, Parakeet" />
+          <p class="pie-p"><a class="btn" href="https://github.com/enriquetecfan11/MeetFind" aria-label="Ver MeetFind en GitHub">Ver en GitHub</a><small>Interfaz real, con una reunión de ejemplo.</small></p>
+        </div>
+      </article>
+    </div>
+
+    <article class="compacto">
+      <img src="/biavent.webp" width="1200" height="602" loading="lazy" alt="Portada de biavent.com con la aplicación en tres teléfonos" />
+      <div>
+        <h3>Biavent</h3>
+        <p>Networking para eventos: los asistentes conectan y chatean antes y después, y los organizadores miden las conexiones. Lo desarrollo y lo mantengo.</p>
+      </div>
+      <a class="btn" href="https://biavent.com">Visitar biavent.com</a>
+    </article>
+  </div>
+</section>

@@ -1,0 +1,57 @@
+/* Sistema de movimiento de toda la web.
+   - Duraciones y curvas: solo aquí. El resto de estilos usa estas variables.
+   - Entradas: components/Motion.astro marca con .entra lo que está por debajo de la pantalla y
+     lo muestra con .visto. Solo cambian opacidad y posición, así que nada se desplaza.
+   - Actividad: los diagramas con data-viva reciben .viva mientras se ven. Cada animación dura
+     unos 36 s y para; vuelve al entrar otra vez en pantalla.
+   - Con «reducir movimiento», base.css anula todo y Motion.astro no marca nada. */
+:root{
+--t1:.2s;   /* color, subrayado, pulsación */
+--t2:.32s;  /* menús, tarjetas */
+--t3:.6s;   /* entradas, imágenes */
+--curva:cubic-bezier(.2,.7,.2,1);
+--salto:16px;   /* distancia de entrada */
+--escala:55ms;  /* retraso entre elementos vecinos */
+}
+@media(max-width:760px){:root{--salto:10px;--escala:40ms}}
+
+/* Entradas */
+.entra{opacity:0}
+.visto{animation:entrar var(--t3) var(--curva) backwards;animation-delay:calc(var(--n,0)*var(--escala))}
+@keyframes entrar{from{opacity:0;translate:0 var(--salto)}}
+
+/* Paso de una página a otra */
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}.top{view-transition-name:menu}}
+::view-transition-old(root),::view-transition-new(root){animation-duration:var(--t2)}
+::view-transition-group(*){animation-duration:.45s;animation-timing-function:var(--curva)}
+
+/* Botones y enlaces */
+button,.btn{transition:background-color var(--t1),border-color var(--t1),color var(--t1),translate var(--t1) var(--curva)}
+button:active,.btn:active{translate:0 2px}
+main p a:not(.btn),main dd a,.pie a,.ways a{text-decoration-color:color-mix(in srgb,currentColor 55%,transparent);transition:text-decoration-color var(--t1),color var(--t1)}
+main p a:not(.btn):hover,main dd a:hover,.pie a:hover,.ways a:hover{text-decoration-color:var(--hot)}
+#contacto .ways a:hover{text-decoration-color:currentColor}
+@media(hover:hover){.btn:hover{translate:0 -2px}.btn:active{translate:0 1px}}
+
+/* Iconos y tarjetas */
+.likes svg,.lab article>svg{transition:translate var(--t2) var(--curva)}
+.likes li:hover svg,.lab article:hover>svg{translate:0 -5px}
+.do article h3,.arq h3,.me h3{transition:translate var(--t2) var(--curva)}
+.do article:hover h3{translate:6px 0}
+.panel li svg path:nth-child(2),.panel li svg path:nth-child(3){transition:translate var(--t2) var(--curva)}
+.panel li:hover svg path:nth-child(2),.panel li:hover svg path:nth-child(3){translate:0 2.5px}
+.me div,.arq div{position:relative}
+.me div::before,.arq div::before{content:"";position:absolute;left:0;top:-3px;width:100%;height:3px;background:var(--hot);transform:scaleX(0);transform-origin:0 50%;transition:transform var(--t2) var(--curva)}
+.me div:hover::before,.arq div:hover::before{transform:none}
+
+/* Actividad: pilotos, ventiladores, ojos y datos */
+.ojo{transform-box:fill-box;transform-origin:center}.aspas{transform-box:fill-box;transform-origin:center}
+.viva .ojo{animation:guino 4.5s 1.2s 8}
+.viva .aspas{animation:gira 6s linear 6}
+.viva .piloto,#rack.viva .on .led{animation:piloto 2.4s calc(var(--i,0)*.37s) steps(1) 15}
+.viva .dato{animation:dato 4s calc(var(--i,0)*.8s) linear 9}
+.dato{fill:none;stroke:#fff3ea;stroke-width:4;stroke-linecap:round;stroke-dasharray:7 300;opacity:0}
+@keyframes guino{0%,95%,100%{transform:none}97.5%{transform:scaleY(.1)}}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes piloto{0%,100%{opacity:1}62%{opacity:.35}70%{opacity:1}78%{opacity:.35}84%{opacity:1}}
+@keyframes dato{0%{stroke-dashoffset:7;opacity:0}4%,34%{opacity:.9}40%,100%{stroke-dashoffset:-100;opacity:0}}

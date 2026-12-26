@@ -1,6 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import Tools from "../components/Tools.astro";
+import Projects from "../components/Projects.astro";
 import { NAME, NEWSLETTER, LINKEDIN, HOME_DESCRIPTION } from "../config";
 import { posts, isoDate } from "../lib/posts";
 import { person, website } from "../lib/schema";
@@ -37,9 +38,9 @@ const schema = [
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 #rack{width:100%;max-width:520px;margin:auto;display:block;overflow:visible}
 #rack .u{cursor:pointer}#rack .u:focus-visible{outline:none}#rack .u:focus-visible .face{stroke:var(--hot);stroke-width:4}
-#rack .led{fill:#6d6a5c;transition:fill .2s}#rack .on .led{fill:var(--hot)}
-#rack .face{fill:var(--bone);transition:fill .25s}#rack .now .face{fill:#fff}
-#rack .cb{stroke:#8d3a29;transition:stroke .25s}#rack .cb.on{stroke:var(--hot)}
+#rack .led{fill:#6d6a5c;transition:fill var(--t1)}#rack .on .led{fill:var(--hot)}
+#rack .face{fill:var(--bone);transition:fill var(--t1)}#rack .now .face{fill:#fff}
+#rack .cb{stroke:#8d3a29;transition:stroke var(--t1)}#rack .cb.on{stroke:var(--hot)}
 #log{font:15px/1.5 var(--mono);background:var(--deep);border-radius:8px;padding:14px 16px;min-height:98px;margin-top:10px}
 #log b{color:var(--hot);font-weight:600}
 @media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}#rack{max-width:480px;margin:auto}}
@@ -51,7 +52,7 @@ const schema = [
 <p class="say">Construyo sistemas de inteligencia artificial que van más allá de responder.</p>
 <p class="desc">Lidero proyectos de IA generativa: defino la estrategia, diseño la arquitectura y dirijo el desarrollo de agentes y automatizaciones que conectan modelos, herramientas, datos e infraestructura real.</p>
 <div class="acts"><a class="btn main" href="#contacto">Hablemos</a><a class="btn" href="#proyectos">Ver proyectos</a></div></div>
-<div><svg id="rack" viewBox="0 0 540 590" role="group" aria-label="Rack con las seis capas de un agente: agentes, herramientas, MCP, memoria, automatización y acciones"></svg>
+<div><svg id="rack" data-viva viewBox="0 0 540 590" role="group" aria-label="Rack con las seis capas de un agente: agentes, herramientas, MCP, memoria, automatización y acciones"></svg>
 <div id="log" aria-live="polite"><b>Pulsa una unidad</b> para ver qué hace, o ejecuta la demostración completa.</div>
 <div class="demo"><button id="run" type="button">Ejecutar demostración</button><span>Demostración interactiva del funcionamiento de un agente (simulación)</span></div></div>
 </div></section>
@@ -102,7 +103,7 @@ const schema = [
 .do article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1.15fr);gap:10px 32px;align-items:center;padding:20px 0;border-top:1px solid #3d6670}
 .do ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px}
 .do li{display:inline-flex;align-items:center;gap:10px;font:600 15px/1.5 var(--mono);white-space:nowrap}
-.do li svg{flex:none;width:24px;height:24px;fill:var(--bone);transition:fill .2s}.do article:hover li svg{fill:var(--hot)}
+.do li svg{flex:none;width:24px;height:24px;fill:var(--bone);transition:fill var(--t1)}.do article:hover li svg{fill:var(--hot)}
 @media(max-width:760px){.vs,.do article{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="ia"><div class="in"><h2>Un chat responde. Un agente termina el trabajo.</h2>
@@ -119,65 +120,7 @@ const schema = [
 </div>
 <div class="always"><strong>En cada proyecto cuido</strong><span class="tag">seguridad</span><span class="tag">fiabilidad</span><span class="tag">observabilidad</span><span class="tag">evaluación</span><span class="tag">costes</span></div></div></section>
 
-<style is:inline>
-.pj{border-radius:14px;padding:clamp(20px,3vw,40px);margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px clamp(24px,4vw,56px);align-items:center;background:var(--deep);box-shadow:0 8px 0 #04151a}
-.pj.light{background:var(--bone);color:var(--dark);box-shadow:0 8px 0 var(--bone2)}
-.pj h3{font-size:clamp(30px,3.6vw,42px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
-.pj .sub{margin-top:8px;font-size:19px;line-height:1.35;font-weight:600}
-.pj dl{margin:18px 0 0;display:grid;gap:12px}.pj dt{font-weight:800}.pj dd{margin:0}
-.pj .btn{margin-top:22px}.pj.light .btn{border-color:var(--dark);color:var(--dark)}.pj.light .btn:hover{background:var(--dark);color:var(--ink)}
-.pj figure{margin:0}.pj figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
-.pj.light figcaption,.pj.light small{color:#4b5a5a}
-.pj img{display:block;width:100%;height:auto;border-radius:8px;border:6px solid var(--bone)}
-.pj.light img{border-color:var(--dark)}
-.pj small{display:block;margin-top:16px;font-size:15px;color:var(--soft)}
-#mara{display:block;width:100%;height:auto}#mara text{font-family:Chivo,system-ui,sans-serif;fill:#12282e}#mara .ink{fill:#f3efe2}
-.pj.mini{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.pj.mini h3{font-size:30px}
-@media(max-width:860px){.pj,.pj.mini{grid-template-columns:minmax(0,1fr)}}
-.star{background:var(--bone);color:var(--dark);border-radius:14px;box-shadow:0 8px 0 var(--bone2);margin-top:28px;overflow:hidden}
-.star .top2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px clamp(28px,5vw,72px);align-items:center;padding:clamp(24px,4vw,56px)}
-.star h3{font-size:clamp(46px,7vw,84px);line-height:.95;font-weight:800;letter-spacing:-.03em}
-.star .top2 p{margin-top:16px;font-size:18px}
-.star .top2 .sub{margin-top:14px;font-size:clamp(21px,2.3vw,27px);line-height:1.25;font-weight:800;text-wrap:balance}
-.star figure{margin:0}.star figcaption{margin-top:10px;font-size:15px;color:#4b5a5a}
-.star blockquote{margin:0;background:var(--hot);color:#1d0d08;padding:clamp(26px,4vw,52px) clamp(24px,4vw,56px);font-size:clamp(20px,2.35vw,29px);line-height:1.25;font-weight:800;letter-spacing:-.01em}
-.star blockquote span{display:block}
-.pil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px clamp(18px,2.4vw,32px);padding:clamp(24px,3.4vw,44px) clamp(24px,4vw,56px) clamp(28px,4vw,52px)}
-.pil div{border-top:3px solid var(--dark);padding-top:14px}.pil h4{margin:0;font-size:20px;line-height:1.2;font-weight:800}.pil p{margin-top:6px}
-@media(max-width:900px){.star .top2{grid-template-columns:minmax(0,1fr)}.pil{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.pil{grid-template-columns:minmax(0,1fr);gap:20px}}
-</style>
-<section class="band" id="proyectos"><div class="in"><h2>Proyectos destacados</h2>
-<article class="star"><div class="top2"><div><h3>Mara OS</h3><p class="sub">Mi sistema operativo personal basado en IA</p>
-<p>Mara nace de una idea sencilla: una IA que me acompañe en el día a día, en lugar de otra herramienta que abrir y cerrar.</p>
-<p>Conoce mi contexto, recuerda lo que importa e interactúa con mi ecosistema digital: mis mensajes, mi agenda, mis notas y mis sistemas.</p></div>
-<figure><svg id="mara" role="img" aria-label="Arquitectura de Mara OS: hablo con Mara por Telegram o por su pantalla; Mara usa un modelo, memoria persistente y herramientas MCP, y se coordina con AgentDesk, donde están las tareas, los agentes y las aprobaciones"></svg><figcaption>Arquitectura simplificada.</figcaption></figure></div>
-<blockquote><span>«No quiero tener que adaptarme a la inteligencia artificial.</span> <span>Quiero construir una inteligencia artificial que se adapte a mí».</span></blockquote>
-<div class="pil">
-<div><h4>Memoria persistente</h4><p>Cada conversación parte de lo que ya sabe de mí, no de cero.</p></div>
-<div><h4>Orquestación multiagente</h4><p>Se coordina con otros agentes para repartir el trabajo.</p></div>
-<div><h4>Integración</h4><p>Vive donde yo estoy y llega a mis herramientas por MCP.</p></div>
-<div><h4>Autonomía supervisada</h4><p>Actúa por su cuenta, pero lo importante lo decido yo.</p></div>
-</div></article>
-<article class="pj"><div><h3>AgentDesk</h3><p class="sub">El centro de control para una persona y sus agentes</p>
-<dl><div><dt>Problema</dt><dd>Cuando varios agentes trabajan por ti, cuesta saber qué hacen y frenarlos a tiempo.</dd></div>
-<div><dt>Solución</dt><dd>Un espacio de trabajo donde los agentes reciben tareas, escriben notas y registran cada ejecución. Lo que no pueden hacer solos espera en Aprobaciones hasta que tú decides.</dd></div>
-<div><dt>Mi parte</dt><dd>Diseño y desarrollo de la aplicación, su API y su servidor MCP, para que cualquier modelo pueda usarla. Funciona en tu propia máquina, sin telemetría.</dd></div></dl>
-<a class="btn" href="https://github.com/enriquetecfan11/AgentDesk">Ver en GitHub</a></div>
-<figure><img src="/agentdesk.webp" width="1440" height="900" loading="lazy" alt="Pantalla de actividad de AgentDesk: una cronología donde Enrique delega y aprueba una tarea y el agente Investigador abre una ejecución, adjunta un informe y comenta"><figcaption>Interfaz real, con datos de ejemplo.</figcaption></figure></article>
-<article class="pj light"><div><h3>MeetFind</h3><p class="sub">Reuniones resumidas sin salir de tu ordenador</p>
-<dl><div><dt>Problema</dt><dd>Los asistentes de reuniones suelen subir conversaciones privadas a servidores ajenos.</dd></div>
-<div><dt>Solución</dt><dd>Una app de escritorio que graba, transcribe con Parakeet o Whisper y resume la reunión. Funciona con modelos locales: con ellos, ni el audio ni el texto salen de tu ordenador.</dd></div>
-<div><dt>Mi parte</dt><dd>Identidad, diseño de la interfaz, versión en español e instaladores. Desarrollada con ayuda de IA y sin telemetría.</dd></div></dl>
-<a class="btn" href="https://github.com/enriquetecfan11/MeetFind">Ver en GitHub</a></div>
-<figure><img src="/meetfind.webp" width="1440" height="900" loading="lazy" alt="Pantalla de MeetFind: a la izquierda las reuniones, en el centro la transcripción con tiempos y a la derecha el resumen con decisiones y tareas"><figcaption>Interfaz real, con una reunión de ejemplo.</figcaption></figure></article>
-<article class="pj mini"><div><h3>Biavent</h3><p class="sub">Un producto SaaS de principio a fin</p>
-<dl><div><dt>Problema</dt><dd>Los contactos de un evento se pierden al terminar.</dd></div>
-<div><dt>Solución</dt><dd>Los asistentes descubren eventos, conectan y chatean antes y después. Los organizadores crean eventos y miden las conexiones.</dd></div>
-<div><dt>Mi parte</dt><dd>Lo desarrollo y lo mantengo. Aquí el foco es el producto, no la IA.</dd></div></dl>
-<a class="btn" href="https://biavent.com">Visitar biavent.com</a></div>
-<figure><img src="/biavent.webp" width="1200" height="602" loading="lazy" alt="Portada de biavent.com con la aplicación en tres teléfonos"><figcaption>Portada de biavent.com.</figcaption></figure></article>
-</div></section>
+<Projects />
 
 <style is:inline>
 #automatizacion{background:var(--deep)}
@@ -191,14 +134,15 @@ const schema = [
 #flow{display:block;width:100%;height:auto}
 #flow text{font-family:Chivo,system-ui,sans-serif;fill:#12282e}
 #flow .w{fill:none;stroke:#7d989b;stroke-width:4}#flow .d{stroke-dasharray:3 7;stroke-linecap:round}
-#flow .p{fill:none;stroke:var(--hot);stroke-width:7;stroke-linecap:round;stroke-dasharray:16 400;animation:run 3s linear infinite}
+#flow .p{opacity:0;fill:none;stroke:var(--hot);stroke-width:7;stroke-linecap:round;stroke-dasharray:16 400;}
+.viva #flow .p{opacity:1;animation:run 3s linear 12 both}
 @keyframes run{from{stroke-dashoffset:16}to{stroke-dashoffset:-400}}
 @media(prefers-reduced-motion:reduce){#flow .p{display:none}}
 #automatizacion .note{color:var(--soft)}
 </style>
 <section class="band" id="automatizacion"><div class="in"><h2>Orquestación de agentes y automatización inteligente</h2>
 <p>Diseño la arquitectura completa, no solo el flujo. Un orquestador planifica, reparte el trabajo entre agentes especializados y sabe cuándo necesita a una persona.</p>
-<div class="canvas"><svg id="flow" role="img" aria-label="Arquitectura de referencia: una petición llega a un orquestador central, que usa modelos y memoria, reparte el trabajo entre un agente de análisis, uno de contenido y uno de ejecución, y pide aprobación a una persona en las acciones sensibles. Los agentes llegan por MCP a herramientas, sistemas externos y datos. La observabilidad cubre todo el proceso"></svg></div><p class="note">Arquitectura de referencia.</p>
+<div class="canvas" data-viva><svg id="flow" role="img" aria-label="Arquitectura de referencia: una petición llega a un orquestador central, que usa modelos y memoria, reparte el trabajo entre un agente de análisis, uno de contenido y uno de ejecución, y pide aprobación a una persona en las acciones sensibles. Los agentes llegan por MCP a herramientas, sistemas externos y datos. La observabilidad cubre todo el proceso"></svg></div><p class="note">Arquitectura de referencia, con flujo de datos ilustrativo.</p>
 <div class="arq">
 <div><h3>Multiagente</h3><p>Cada agente tiene un rol, sus herramientas y sus permisos.</p></div>
 <div><h3>Supervisión humana</h3><p>Las acciones sensibles se detienen hasta que alguien las aprueba.</p></div>
@@ -244,10 +188,10 @@ const schema = [
 @media(max-width:860px){.lab{grid-template-columns:repeat(2,minmax(0,1fr))}.lab article>div{padding-right:14px}.lab h3{font-size:19px}.infra ol{flex-direction:column;gap:4px}.infra li,.infra li:first-child{clip-path:none;margin:0;padding:13px 16px;border-radius:6px}}
 </style>
 <section class="band" id="lab"><div class="in"><h2>AI Lab</h2><p>Mi espacio para experimentar con IA local, por el placer de aprender.</p><div class="lab">
-<article><svg viewBox="0 0 200 190" aria-hidden="true"><path d="M14 60h84v130H14z" fill="#2b5059"/><path d="M14 60h84v14H14z" fill="#e9e3d0"/><path d="M26 92h60M26 112h60M26 132h60M26 152h60M26 172h60" stroke="#e9e3d0" stroke-width="9" stroke-dasharray="9 5"/><path d="M106 128h26M122 116l12 12-12 12" stroke="#ff6242" stroke-width="7" fill="none"/><path d="M144 134h44v56h-44z" fill="#e9e3d0"/><path d="M144 134h44v10h-44z" fill="#ff6242"/><path d="M153 158h26M153 174h26" stroke="#12282e" stroke-width="7" stroke-dasharray="6 4"/></svg><div><h3>Modelos en local</h3><p>Qwen en formato GGUF, cuantizado para que quepa en mi equipo, con llama.cpp y Ollama.</p></div></article>
-<article><svg viewBox="0 0 200 190" aria-hidden="true"><path d="M30 34h140v156H30z" fill="#2b5059"/><path d="M42 178h12v12H42zM146 178h12v12h-12z" fill="#0c3540"/><g fill="#e9e3d0"><path d="M40 46h120v36H40zM40 90h120v36H40zM40 134h120v36H40z"/></g><path d="M88 64h60M88 108h60M88 152h60" stroke="#12282e" stroke-width="14" stroke-dasharray="6 5"/><g fill="#ff6242"><circle cx="58" cy="64" r="6"/><circle cx="58" cy="108" r="6"/><circle cx="58" cy="152" r="6"/></g><path d="M60 34V20q0-10 10-10h60q10 0 10 10v14" fill="none" stroke="#ff6242" stroke-width="7"/></svg><div><h3>Homelab</h3><p>Proxmox, almacenamiento y servicios propios para la IA. Con <a href="https://github.com/enriquetecfan11/proxmox-mcp">Proxmox MCP</a>, los agentes hablan con los servidores.</p></div></article>
-<article><svg viewBox="0 0 200 190" aria-hidden="true"><path d="M100 46V22" stroke="#c4bca4" stroke-width="7"/><circle cx="100" cy="17" r="9" fill="#ff6242"/><rect x="42" y="46" width="116" height="84" rx="14" fill="#e9e3d0"/><rect x="56" y="60" width="88" height="56" rx="8" fill="#12282e"/><circle cx="80" cy="84" r="8" fill="#ff6242"/><circle cx="120" cy="84" r="8" fill="#ff6242"/><path d="M82 100q18 10 36 0" stroke="#ff6242" stroke-width="4" fill="none"/><path d="M58 138h84v52H58z" fill="#2b5059"/><path d="M72 152l6 6 11-12M72 174l6 6 11-12" stroke="#ff6242" stroke-width="5" fill="none"/><path d="M100 154h30M100 176h30" stroke="#e9e3d0" stroke-width="6"/></svg><div><h3>Agentes a prueba</h3><p>Experimentos con memoria, MCP y evaluación de modelos.</p></div></article>
-<article><svg viewBox="0 0 200 190" aria-hidden="true"><path d="M52 122C40 60 96 40 92 96M130 124c-6-70 40-70 34-34" fill="none" stroke="#ff6242" stroke-width="6"/><path d="M150 92a14 14 0 0 1 28 0v18h-28z" fill="#ff6242"/><path d="M146 108h36v8h-36z" fill="#b83f27"/><path d="M157 116v14M171 116v14" stroke="#c4bca4" stroke-width="4"/><path d="M10 128h180v50H10z" fill="#e9e3d0"/><path d="M10 170h180v20H10z" fill="#c4bca4"/><path d="M22 140h156M22 158h156" stroke="#8f8870" stroke-width="5" stroke-dasharray="5 7"/><path d="M66 92h66v32H66z" fill="#2b5059"/><path d="M80 98h26v20H80z" fill="#c4bca4"/><path d="M74 124v10M86 124v10M98 124v10M110 124v10M122 124v10" stroke="#c4bca4" stroke-width="4"/></svg><div><h3>Raspberry Pi y ESP32</h3><p>Sensores, luces y pantallas LED controlados desde n8n y Telegram.</p></div></article>
+<article><svg data-viva viewBox="0 0 200 190" aria-hidden="true"><path d="M14 60h84v130H14z" fill="#2b5059"/><path d="M14 60h84v14H14z" fill="#e9e3d0"/><path d="M26 92h60M26 112h60M26 132h60M26 152h60M26 172h60" stroke="#e9e3d0" stroke-width="9" stroke-dasharray="9 5"/><path d="M106 128h26M122 116l12 12-12 12" stroke="#ff6242" stroke-width="7" fill="none"/><path d="M144 134h44v56h-44z" fill="#e9e3d0"/><path d="M144 134h44v10h-44z" fill="#ff6242"/><path d="M153 158h26M153 174h26" stroke="#12282e" stroke-width="7" stroke-dasharray="6 4"/></svg><div><h3>Modelos en local</h3><p>Qwen en formato GGUF, cuantizado para que quepa en mi equipo, con llama.cpp y Ollama.</p></div></article>
+<article><svg data-viva viewBox="0 0 200 190" aria-hidden="true"><path d="M30 34h140v156H30z" fill="#2b5059"/><path d="M42 178h12v12H42zM146 178h12v12h-12z" fill="#0c3540"/><g fill="#e9e3d0"><path d="M40 46h120v36H40zM40 90h120v36H40zM40 134h120v36H40z"/></g><path d="M88 64h60M88 108h60M88 152h60" stroke="#12282e" stroke-width="14" stroke-dasharray="6 5"/><g fill="#ff6242"><circle class="piloto" style="--i:0" cx="58" cy="64" r="6"/><circle class="piloto" style="--i:1" cx="58" cy="108" r="6"/><circle class="piloto" style="--i:2" cx="58" cy="152" r="6"/></g><path d="M60 34V20q0-10 10-10h60q10 0 10 10v14" fill="none" stroke="#ff6242" stroke-width="7"/></svg><div><h3>Homelab</h3><p>Proxmox, almacenamiento y servicios propios para la IA. Con <a href="https://github.com/enriquetecfan11/proxmox-mcp">Proxmox MCP</a>, los agentes hablan con los servidores.</p></div></article>
+<article><svg data-viva viewBox="0 0 200 190" aria-hidden="true"><path d="M100 46V22" stroke="#c4bca4" stroke-width="7"/><circle class="piloto" cx="100" cy="17" r="9" fill="#ff6242"/><rect x="42" y="46" width="116" height="84" rx="14" fill="#e9e3d0"/><rect x="56" y="60" width="88" height="56" rx="8" fill="#12282e"/><circle class="ojo" cx="80" cy="84" r="8" fill="#ff6242"/><circle class="ojo" cx="120" cy="84" r="8" fill="#ff6242"/><path d="M82 100q18 10 36 0" stroke="#ff6242" stroke-width="4" fill="none"/><path d="M58 138h84v52H58z" fill="#2b5059"/><path d="M72 152l6 6 11-12M72 174l6 6 11-12" stroke="#ff6242" stroke-width="5" fill="none"/><path d="M100 154h30M100 176h30" stroke="#e9e3d0" stroke-width="6"/></svg><div><h3>Agentes a prueba</h3><p>Experimentos con memoria, MCP y evaluación de modelos.</p></div></article>
+<article><svg data-viva viewBox="0 0 200 190" aria-hidden="true"><path d="M52 122C40 60 96 40 92 96M130 124c-6-70 40-70 34-34" fill="none" stroke="#ff6242" stroke-width="6"/><path d="M150 92a14 14 0 0 1 28 0v18h-28z" fill="#ff6242"/><path d="M146 108h36v8h-36z" fill="#b83f27"/><path d="M157 116v14M171 116v14" stroke="#c4bca4" stroke-width="4"/><path d="M10 128h180v50H10z" fill="#e9e3d0"/><path d="M10 170h180v20H10z" fill="#c4bca4"/><path d="M22 140h156M22 158h156" stroke="#8f8870" stroke-width="5" stroke-dasharray="5 7"/><path d="M66 92h66v32H66z" fill="#2b5059"/><path d="M80 98h26v20H80z" fill="#c4bca4"/><path d="M74 124v10M86 124v10M98 124v10M110 124v10M122 124v10" stroke="#c4bca4" stroke-width="4"/></svg><div><h3>Raspberry Pi y ESP32</h3><p>Sensores, luces y pantallas LED controlados desde n8n y Telegram.</p></div></article>
 </div>
 <div class="infra"><h3>Cómo encaja todo</h3><ol><li>Hardware propio</li><li>Proxmox</li><li>Contenedores y servicios</li><li>Modelos locales</li><li>Agentes</li></ol></div></div></section>
 
@@ -258,7 +202,7 @@ const schema = [
 .pub article p:first-child{font:600 15px/1.5 var(--mono);color:var(--soft)}.pub h3{margin:0;font-size:21px;line-height:1.25;font-weight:800}
 .que{margin-top:14px;font-size:19px;color:var(--soft);max-width:36em}
 .pub article{position:relative}.pub h3 a{text-decoration:none}.pub h3 a::after{content:"";position:absolute;inset:0}
-.pub article::before{content:"";position:absolute;left:0;top:-1px;width:100%;height:3px;background:var(--hot);transform:scaleX(0);transform-origin:0 50%;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.pub article::before{content:"";position:absolute;left:0;top:-1px;width:100%;height:3px;background:var(--hot);transform:scaleX(0);transform-origin:0 50%;transition:transform var(--t2) var(--curva)}
 .pub article:hover::before,.pub article:focus-within::before{transform:none}
 @media(max-width:760px){.pub article{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -330,16 +274,16 @@ const U=[
 const rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
 const D='#12282e',S='#c4bca4';
 const art=[
-y=>`<rect x="262" y="${y+14}" width="112" height="46" rx="5" fill="${D}"/><circle cx="296" cy="${y+34}" r="6" fill="#ff6242"/><circle cx="340" cy="${y+34}" r="6" fill="#ff6242"/><path d="M306 ${y+46}q12 7 24 0" stroke="#ff6242" stroke-width="3" fill="none"/>`,
+y=>`<rect x="262" y="${y+14}" width="112" height="46" rx="5" fill="${D}"/><circle class="ojo" cx="296" cy="${y+34}" r="6" fill="#ff6242"/><circle class="ojo" cx="340" cy="${y+34}" r="6" fill="#ff6242"/><path d="M306 ${y+46}q12 7 24 0" stroke="#ff6242" stroke-width="3" fill="none"/>`,
 y=>rep(4,i=>`<rect x="${264+i*29}" y="${y+16}" width="18" height="42" rx="9" fill="${S}"/><circle cx="${273+i*29}" cy="${y+(i%2?48:26)}" r="8" fill="${D}"/>`),
 y=>rep(8,i=>`<path d="M${262+i%4*29} ${y+15+(i>3)*24}h22v18h-6v3h-10v-3h-6z" fill="${D}"/>`),
 y=>rep(5,i=>`<rect x="${262+i*23}" y="${y+13}" width="18" height="48" rx="2" fill="${S}"/><path d="M${266+i*23} ${y+20}h10M${266+i*23} ${y+26}h10" stroke="${D}" stroke-width="2"/><rect x="${267+i*23}" y="${y+48}" width="8" height="6" fill="${D}"/>`),
-y=>rep(2,i=>`<g transform="translate(${291+i*56} ${y+37})"><circle r="24" fill="${S}"/><circle r="20" fill="${D}"/>${rep(5,j=>`<path d="M0 0C4-8 12-14 14-12 18-6 10 0 0 0" fill="${S}" transform="rotate(${j*72})"/>`)}<circle r="5" fill="#e9e3d0"/></g>`),
+y=>rep(2,i=>`<g transform="translate(${291+i*56} ${y+37})"><circle r="24" fill="${S}"/><circle r="20" fill="${D}"/><g class="aspas"><circle r="18" fill="none"/>${rep(5,j=>`<path d="M0 0C4-8 12-14 14-12 18-6 10 0 0 0" fill="${S}" transform="rotate(${j*72})"/>`)}</g><circle r="5" fill="#e9e3d0"/></g>`),
 y=>`<rect x="262" y="${y+16}" width="112" height="42" rx="4" fill="${S}"/>`+rep(11,i=>`<path d="M${270+i*9.6} ${y+22}v30" stroke="${D}" stroke-width="4"/>`)];
 const H=74,G=88,Y=i=>30+i*G;
 $('rack').innerHTML=`<path d="M10 572h470l24 14H0z" fill="#072129"/><rect x="8" y="6" width="464" height="566" rx="8" fill="#072129"/><path d="M20 16h14v546h-14zM446 16h14v546h-14z" fill="#2b5059"/>${rep(18,i=>`<path d="M24 ${26+i*30}h6v8h-6zM450 ${26+i*30}h6v8h-6z" fill="#072129"/>`)}`
-+U.map((u,i)=>{const y=Y(i);return `<g class="u on" data-i="${i}" tabindex="0" role="button" aria-label="${u[0]}: ${u[1]}"><rect x="20" y="${y+5}" width="440" height="${H}" rx="4" fill="#8f8870"/><rect class="face" x="20" y="${y}" width="440" height="${H}" rx="4"/><path d="M24 ${y+1.5}h432" stroke="#fff" stroke-width="2" opacity=".7"/><circle cx="32" cy="${y+14}" r="4" fill="${S}"/><circle cx="32" cy="${y+60}" r="4" fill="${S}"/><circle class="led" cx="56" cy="${y+37}" r="6"/><text x="74" y="${y+45}" font-family="Chivo Mono,monospace" font-weight="600" font-size="${u[0].length>12?20:23}" fill="${D}">${u[0]}</text>${art[i](y)}<path d="M402 ${y+10}h28v22h-28zM402 ${y+42}h28v22h-28z" fill="${D}"/></g>`}).join('')
-+rep(5,i=>{const a=Y(i)+53,b=Y(i+1)+21;return `<g pointer-events="none"><path d="M416 ${a+5}C560 ${a-6} 560 ${b+20} 416 ${b+5}" fill="none" stroke="#04151a" stroke-opacity=".35" stroke-width="9"/><path class="cb on" d="M416 ${a}C560 ${a-12} 560 ${b+12} 416 ${b}" fill="none" stroke-width="9" stroke-linecap="round"/><rect x="408" y="${a-7}" width="18" height="14" rx="2" fill="#f3efe2"/><rect x="408" y="${b-7}" width="18" height="14" rx="2" fill="#f3efe2"/></g>`});
++U.map((u,i)=>{const y=Y(i);return `<g class="u on" data-i="${i}" tabindex="0" role="button" aria-label="${u[0]}: ${u[1]}"><rect x="20" y="${y+5}" width="440" height="${H}" rx="4" fill="#8f8870"/><rect class="face" x="20" y="${y}" width="440" height="${H}" rx="4"/><path d="M24 ${y+1.5}h432" stroke="#fff" stroke-width="2" opacity=".7"/><circle cx="32" cy="${y+14}" r="4" fill="${S}"/><circle cx="32" cy="${y+60}" r="4" fill="${S}"/><circle class="led" style="--i:${i}" cx="56" cy="${y+37}" r="6"/><text x="74" y="${y+45}" font-family="Chivo Mono,monospace" font-weight="600" font-size="${u[0].length>12?20:23}" fill="${D}">${u[0]}</text>${art[i](y)}<path d="M402 ${y+10}h28v22h-28zM402 ${y+42}h28v22h-28z" fill="${D}"/></g>`}).join('')
++rep(5,i=>{const a=Y(i)+53,b=Y(i+1)+21;return `<g pointer-events="none"><path d="M416 ${a+5}C560 ${a-6} 560 ${b+20} 416 ${b+5}" fill="none" stroke="#04151a" stroke-opacity=".35" stroke-width="9"/><path class="cb on" d="M416 ${a}C560 ${a-12} 560 ${b+12} 416 ${b}" fill="none" stroke-width="9" stroke-linecap="round"/><path class="dato" pathLength="100" style="--i:${i}" d="M416 ${a}C560 ${a-12} 560 ${b+12} 416 ${b}"/><rect x="408" y="${a-7}" width="18" height="14" rx="2" fill="#f3efe2"/><rect x="408" y="${b-7}" width="18" height="14" rx="2" fill="#f3efe2"/></g>`});
 const us=[...document.querySelectorAll('.u')],cs=[...document.querySelectorAll('.cb')];let tm;
 const light=(n,now)=>{us.forEach((u,i)=>{u.classList.toggle('on',i<=n);u.classList.toggle('now',i===now)});cs.forEach((c,i)=>c.classList.toggle('on',i<n))};
 const say=(t,s)=>{$('log').innerHTML=`<b>${t}.</b> ${s}`};
@@ -368,15 +312,10 @@ $('term').onclick=e=>{if(e.target===$('term'))$('term').close()};
 
 const ic={bolt:'M15 3L5 17h7l-3 12 13-16h-8z',code:'M10 7l-7 9 7 9M20 7l7 9-7 9',db:'M4 8c0-6 22-6 22 0v16c0 6-22 6-22 0zM4 8c0 6 22 6 22 0M4 16c0 6 22 6 22 0',msg:'M3 6h24v17H14l-7 6v-6H3z'};
 const box=(x,y,w,h,t,u,i)=>`<rect x="${x}" y="${y+5}" width="${w}" height="${h}" rx="10" fill="#8f8870"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#e9e3d0"/>${i?`<path d="${ic[i]}" transform="translate(${x+14} ${y+h/2-16})" fill="${i==='bolt'?'#ff6242':'none'}" stroke="#ff6242" stroke-width="3.5" stroke-linejoin="round"/>`:''}<text x="${x+(i?56:14)}" y="${y+h/2-(u?3:-6)}" font-size="17" font-weight="800">${t}</text>${u?`<text x="${x+56}" y="${y+h/2+17}" font-size="15">${u}</text>`:''}`;
-const agent=(x,y,w,h)=>`<rect x="${x}" y="${y+6}" width="${w}" height="${h}" rx="14" fill="#a83a24"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="#ff6242"/><rect x="${x+16}" y="${y+h/2-22}" width="58" height="44" rx="8" fill="#12282e"/><circle cx="${x+34}" cy="${y+h/2-4}" r="5" fill="#e9e3d0"/><circle cx="${x+56}" cy="${y+h/2-4}" r="5" fill="#e9e3d0"/><path d="M${x+36} ${y+h/2+9}q9 6 18 0" stroke="#e9e3d0" stroke-width="3" fill="none"/><text x="${x+88}" y="${y+h/2-2}" font-size="20" font-weight="800">Agente IA</text><text x="${x+88}" y="${y+h/2+19}" font-size="15">Decide y actúa</text>`;
+const agent=(x,y,w,h)=>`<rect x="${x}" y="${y+6}" width="${w}" height="${h}" rx="14" fill="#a83a24"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="#ff6242"/><rect x="${x+16}" y="${y+h/2-22}" width="58" height="44" rx="8" fill="#12282e"/><circle class="ojo" cx="${x+34}" cy="${y+h/2-4}" r="5" fill="#e9e3d0"/><circle class="ojo" cx="${x+56}" cy="${y+h/2-4}" r="5" fill="#e9e3d0"/><path d="M${x+36} ${y+h/2+9}q9 6 18 0" stroke="#e9e3d0" stroke-width="3" fill="none"/><text x="${x+88}" y="${y+h/2-2}" font-size="20" font-weight="800">Agente IA</text><text x="${x+88}" y="${y+h/2+19}" font-size="15">Decide y actúa</text>`;
 const wire=(d,l=0)=>`<path class="w" d="${d}"/><path class="p" style="animation-delay:${l}s" d="${d}"/>`,dot=d=>`<path class="w d" d="${d}"/>`;
-const mq=matchMedia('(max-width:760px)');
-const ln=d=>`<path d="${d}" fill="none" stroke="#12282e" stroke-width="4"/>`;
 const cell=(x,y,w,h,f,t,u,c='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${f}"/><text class="${c}" x="${x+w/2}" y="${y+h/2+(u?-4:6)}" font-size="17" font-weight="800" text-anchor="middle">${t}</text>${u?`<text class="${c}" x="${x+w/2}" y="${y+h/2+17}" font-size="15" text-anchor="middle">${u}</text>`:''}`;
-const mara=()=>{const m=$('mara');m.setAttribute('viewBox',mq.matches?'0 0 320 448':'0 0 560 430');
-m.innerHTML=mq.matches?ln('M78 56V78H242V56M160 78V96M160 186V198M78 210V198H242V210M78 268V281H242V268M160 280V296M160 352V376')+cell(4,6,148,50,'#fff','Telegram')+cell(168,6,148,50,'#fff','Pantalla propia')+agent(50,94,220,90).replace('Agente IA','Mara OS').replace('Decide y actúa','Asistente')+cell(4,210,148,58,D,'Modelo','local o nube','ink')+cell(168,210,148,58,D,'Memoria','persistente','ink')+cell(50,294,220,58,D,'Herramientas','por MCP','ink')+cell(4,376,312,66,'#ff6242','AgentDesk','Tareas, agentes y aprobaciones'):ln('M135 66V112H280V150M425 66V112H280M280 240V282M92 306V282H468V306M280 282V306')+`<g><rect x="30" y="8" width="210" height="58" rx="10" fill="#fff"/><text x="135" y="44" font-size="19" font-weight="800" text-anchor="middle">Telegram</text><rect x="320" y="8" width="210" height="58" rx="10" fill="#fff"/><text x="425" y="44" font-size="19" font-weight="800" text-anchor="middle">Pantalla propia</text></g>`+agent(160,148,240,92).replace('Agente IA','Mara OS').replace('Decide y actúa','Asistente')+[['Modelo','local o nube',8],['Memoria','persistente',196],['Herramientas','por MCP',384]].map(([a,b,x])=>`<rect x="${x}" y="306" width="168" height="66" rx="10" fill="#12282e"/><text class="ink" x="${x+84}" y="335" font-size="19" font-weight="800" text-anchor="middle">${a}</text><text class="ink" x="${x+84}" y="358" font-size="16" text-anchor="middle">${b}</text>`).join('')+ln('M468 372V392')+`<rect x="8" y="388" width="544" height="42" rx="10" fill="#ff6242"/><text x="280" y="415" font-size="18" font-weight="800" text-anchor="middle">AgentDesk: tareas, agentes y aprobaciones</text>`};
-mara();mq.addEventListener('change',mara);
-const mini=(x,y,w,h,t,u)=>box(x,y,w,h,'','')+`<rect x="${x+12}" y="${y+h/2-15}" width="38" height="30" rx="6" fill="#12282e"/><circle cx="${x+24}" cy="${y+h/2-3}" r="3.5" fill="#ff6242"/><circle cx="${x+38}" cy="${y+h/2-3}" r="3.5" fill="#ff6242"/><path d="M${x+25} ${y+h/2+5}q6 4 12 0" stroke="#ff6242" stroke-width="2" fill="none"/><text x="${x+60}" y="${y+h/2-3}" font-size="17" font-weight="800">${t}</text><text x="${x+60}" y="${y+h/2+17}" font-size="15">${u}</text>`;
+const mini=(x,y,w,h,t,u)=>box(x,y,w,h,'','')+`<rect x="${x+12}" y="${y+h/2-15}" width="38" height="30" rx="6" fill="#12282e"/><circle class="ojo" cx="${x+24}" cy="${y+h/2-3}" r="3.5" fill="#ff6242"/><circle class="ojo" cx="${x+38}" cy="${y+h/2-3}" r="3.5" fill="#ff6242"/><path d="M${x+25} ${y+h/2+5}q6 4 12 0" stroke="#ff6242" stroke-width="2" fill="none"/><text x="${x+60}" y="${y+h/2-3}" font-size="17" font-weight="800">${t}</text><text x="${x+60}" y="${y+h/2+17}" font-size="15">${u}</text>`;
 const orq=(x,y,w,h)=>agent(x,y,w,h).replace('Agente IA','Orquestador').replace('Decide y actúa','Reparte y decide');
 const hum=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#12282e" stroke="#ff6242" stroke-width="3"/><circle cx="${x+30}" cy="${y+h/2-9}" r="8" fill="#ff6242"/><path d="M${x+14} ${y+h/2+18}a16 14 0 0 1 32 0z" fill="#ff6242"/><text x="${x+58}" y="${y+h/2-3}" font-size="17" font-weight="800" style="fill:#f3efe2">Supervisión humana</text><text x="${x+58}" y="${y+h/2+17}" font-size="15" style="fill:#f3efe2">Aprueba lo sensible</text>`;
 const obs=(x,y,w,h,t,u)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="none" stroke="#7d989b" stroke-width="3"/><path d="M${x+16} ${y+h/2}h12l7-13 10 26 8-13h12" fill="none" stroke="#ff6242" stroke-width="3.5" stroke-linejoin="round"/><text x="${x+82}" y="${y+h/2+(u?-3:6)}" font-size="17" font-weight="800" style="fill:#f3efe2">${t}</text>${u?`<text x="${x+82}" y="${y+h/2+17}" font-size="15" style="fill:#f3efe2">${u}</text>`:''}`;
