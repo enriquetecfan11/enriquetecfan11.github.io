@@ -1,6 +1,6 @@
 # Portfolio de Enrique Rodríguez
 
-Dirijo y desarrollo proyectos de inteligencia artificial y software. Este repositorio contiene mi web personal.
+Director de proyectos de IA y especialista en inteligencia artificial generativa. Este repositorio contiene mi web personal.
 
 **Ver la web:** https://enriquetecfan11.github.io/PersonalWebPage/
 
@@ -11,6 +11,7 @@ Dirijo y desarrollo proyectos de inteligencia artificial y software. Este reposi
 - **Proyectos destacados**: Mara OS, [AgentDesk](https://github.com/enriquetecfan11/AgentDesk), [MeetFind](https://github.com/enriquetecfan11/MeetFind) y [Biavent](https://biavent.com).
 - **Automatización**: un flujo de n8n y cuatro tareas de ejemplo, con validación humana.
 - **AI Lab**: modelos en local, homelab, agentes a prueba, Raspberry Pi y ESP32.
+- **Publicaciones**: selección de LinkedIn sobre IA.
 - **Stack**: tecnologías según su papel en un sistema de IA.
 - **Blog**: en [`/blog`](https://enriquetecfan11.github.io/PersonalWebPage/blog/).
 
@@ -40,6 +41,14 @@ npm run preview
 ## Publicación
 
 Cada cambio en `main` se publica en GitHub Pages con GitHub Actions.
+
+## Usar un dominio propio
+
+La portada usa rutas relativas, así que funciona igual en un dominio propio. Pasos, cuando exista:
+
+1. En el proveedor del dominio, crear los registros DNS que indica la [guía de GitHub Pages](https://docs.github.com/es/pages/configuring-a-custom-domain-for-your-github-pages-site).
+2. En el repositorio, ir a Settings > Pages, escribir el dominio en Custom domain y activar Enforce HTTPS.
+3. Actualizar los metadatos con `npm run domain -- https://tudominio.com` y subir el cambio a `main`.
 
 ## Contacto
 

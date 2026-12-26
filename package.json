@@ -10,7 +10,8 @@
     "preview": "astro preview",
     "astro": "astro",
     "clean": "rm -rf dist",
-    "deploy": "npm run build && gh-pages -d dist"
+    "deploy": "npm run build && gh-pages -d dist",
+    "domain": "node scripts/set-domain.mjs"
   },
   "dependencies": {
     "@astrojs/prism": "^1.0.2",
