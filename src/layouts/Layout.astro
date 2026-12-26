@@ -2,7 +2,7 @@
 import "../styles/base.css";
 import Header from "../components/Header.astro";
 import Social from "../components/Social.astro";
-import { NAME } from "../config";
+import { NAME, NEWSLETTER } from "../config";
 
 export interface Props {
   title: string;
@@ -40,7 +40,7 @@ const url = new URL(path.endsWith("/") ? path : `${path}/`, site).href;
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="alternate" type="application/rss+xml" title={`Blog de ${NAME}`} href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title={NEWSLETTER} href="/rss.xml" />
     <link rel="describedby" type="text/plain" href="/llms.txt" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

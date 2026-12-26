@@ -1,4 +1,4 @@
-import { NAME, ROLE, GITHUB, LINKEDIN, HOME_DESCRIPTION, BLOG_DESCRIPTION } from "../config";
+import { NAME, ROLE, GITHUB, LINKEDIN, NEWSLETTER, HOME_DESCRIPTION, BLOG_DESCRIPTION } from "../config";
 
 // Datos estructurados (Schema.org). Las páginas se enlazan entre sí por @id.
 export const person = (site: URL) => ({
@@ -34,7 +34,8 @@ export const blog = (site: URL) => ({
   "@type": "Blog",
   "@id": `${site}blog/#blog`,
   url: `${site}blog/`,
-  name: `Blog de ${NAME}`,
+  name: NEWSLETTER,
+  alternateName: `Blog de ${NAME}`,
   description: BLOG_DESCRIPTION,
   inLanguage: "es",
   isPartOf: { "@id": `${site}#web` },

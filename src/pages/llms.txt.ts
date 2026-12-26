@@ -28,7 +28,7 @@ export const get = ({ site }: APIContext) => ({
 
 ## Blog
 
-- [Blog](${site}blog/): Listado de entradas sobre tecnología, programación e inteligencia artificial.
+- [Blog](${site}blog/): «Mantente al día con la IA», newsletter sobre agentes, automatización y modelos en local. Listado de entradas.
 ${posts.map((p) => `- [${p.title}](${site}blog/${p.slug}/): ${p.description.replace(/\.$/, "")} (${formatDate(p.date)}).`).join("\n")}
 - [RSS](${site}rss.xml): Canal de novedades del blog.
 

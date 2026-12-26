@@ -1,6 +1,6 @@
 ---
 title: "Hola mundo: estoy preparando una newsletter"
-description: Bienvenida al blog y a la newsletter sobre inteligencia artificial que estoy preparando.
+description: Bienvenida al blog y a «Mantente al día con la IA», la newsletter que estoy preparando.
 date: 2026-12-26
 author: Enrique Rodríguez Vela
 tags: [newsletter, inteligencia artificial]
@@ -9,7 +9,7 @@ imageAlt: "Ilustración de un sobre abierto del que sale una carta con la cara d
 draft: false
 ---
 
-Todo programador empieza por un «hola mundo». Este es el mío, y viene con una noticia: estoy preparando una newsletter sobre inteligencia artificial.
+Todo programador empieza por un «hola mundo». Este es el mío, y viene con una noticia: estoy preparando una newsletter. Se llama **Mantente al día con la IA**.
 
 Soy Enrique. Empecé desarrollando software y hoy dirijo proyectos de IA. Por el camino pruebo muchas cosas: algunas funcionan, otras no, y de casi todas se aprende algo. Quiero contarlo por escrito, con más calma que en una publicación de LinkedIn.
 

@@ -1,6 +1,6 @@
 import rss from "@astrojs/rss";
 import type { APIContext } from "astro";
-import { NAME, BLOG_DESCRIPTION } from "../config";
+import { NEWSLETTER, BLOG_DESCRIPTION } from "../config";
 import { posts } from "../lib/posts";
 
 const escape = (text: string) =>
@@ -10,7 +10,7 @@ const escape = (text: string) =>
 // para que un lector o un servicio de newsletter pueda enviarlo tal cual.
 export const get = ({ site }: APIContext) =>
   rss({
-    title: `Blog de ${NAME}`,
+    title: NEWSLETTER,
     description: BLOG_DESCRIPTION,
     site: new URL("blog/", site).href,
     xmlns: {

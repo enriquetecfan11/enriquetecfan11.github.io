@@ -4,7 +4,7 @@ import Layout from "../../layouts/Layout.astro";
 import Footer from "../../components/Footer.astro";
 import Printer from "../../components/Printer.astro";
 import PostCard from "../../components/PostCard.astro";
-import { NAME, BLOG_DESCRIPTION, LINKEDIN } from "../../config";
+import { NAME, NEWSLETTER, BLOG_DESCRIPTION, LINKEDIN } from "../../config";
 import { posts } from "../../lib/posts";
 import { person, website, blog, breadcrumbs } from "../../lib/schema";
 const site = Astro.site!;
@@ -17,12 +17,12 @@ const schema = [
 ];
 ---
 
-<Layout title={`Blog | ${NAME}`} description={BLOG_DESCRIPTION} schema={schema}>
+<Layout title={`${NEWSLETTER} | Blog de ${NAME}`} socialTitle={NEWSLETTER} description={BLOG_DESCRIPTION} schema={schema}>
   <main id="contenido" class="indice">
     <section class="band cabecera"><div class="in">
       <div class="lema">
-        <h1>Lo que aprendo construyendo con IA</h1>
-        <p>Un blog sobre agentes, automatización y modelos en local. Lo que funciona y lo que no.</p>
+        <h1>{NEWSLETTER}</h1>
+        <p>Mi newsletter sobre agentes, automatización y modelos en local. De momento, se lee aquí, en el blog.</p>
         <p class="seguir">Síguelo por <a href="/rss.xml">RSS</a> o en <a href={LINKEDIN}>LinkedIn</a></p>
       </div>
       <Printer />

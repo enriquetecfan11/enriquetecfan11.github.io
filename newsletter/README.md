@@ -1,6 +1,6 @@
-# Entradas de la newsletter
+# Mantente al día con la IA
 
-Cada archivo Markdown (`.md`) de esta carpeta es una entrada del [blog](https://enriquetecfan11.github.io/blog/).
+Cada archivo Markdown (`.md`) de esta carpeta es una entrada de la newsletter y se publica en el [blog](https://enriquetecfan11.github.io/blog/).
 
 **[Subir archivos](https://github.com/enriquetecfan11/enriquetecfan11.github.io/upload/main/newsletter)** · **[Escribir una entrada aquí](https://github.com/enriquetecfan11/enriquetecfan11.github.io/new/main/newsletter?filename=mi-entrada.md&value=---%0Atitle%3A%20%22T%C3%ADtulo%20de%20la%20entrada%22%0Adescription%3A%20%22Resumen%20de%20una%20frase.%22%0Atags%3A%20%5Bia%5D%0Adraft%3A%20false%0A---%0A%0AEscribe%20aqu%C3%AD.%0A)**
 
