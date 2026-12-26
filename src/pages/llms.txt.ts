@@ -22,7 +22,7 @@ export const get = ({ site }: APIContext) => ({
 
 - [Proyectos destacados](${site}#proyectos): Mara OS, su sistema operativo personal basado en IA, junto con AgentDesk, MeetFind y Biavent.
 - [AgentDesk](https://github.com/enriquetecfan11/AgentDesk): Código del centro de control donde los agentes de IA reciben tareas, registran sus ejecuciones y piden aprobación.
-- [MeetFind](https://github.com/enriquetecfan11/MeetFind): Código de la app de escritorio que graba, transcribe y resume reuniones con modelos locales. Parte del proyecto de código abierto Meetily.
+- [MeetFind](https://github.com/enriquetecfan11/MeetFind): Código de la app de escritorio que graba, transcribe y resume reuniones con modelos locales.
 - [Proxmox MCP](https://github.com/enriquetecfan11/proxmox-mcp): Código del proyecto personal que conecta agentes de IA con infraestructura Proxmox mediante MCP.
 - [Biavent](https://biavent.com): Plataforma SaaS de networking para eventos que desarrolla y mantiene.
 

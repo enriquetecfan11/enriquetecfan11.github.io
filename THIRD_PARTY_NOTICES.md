@@ -28,10 +28,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## Meetily
-
-MeetFind, uno de los proyectos que aparecen en la web, parte de [Meetily](https://github.com/Zackriya-Solutions/meetily), de código abierto. La portada lo cita junto al proyecto.
-
 ## Chivo y Chivo Mono
 
 Tipografías de Omnibus-Type con licencia SIL Open Font License 1.1, cargadas desde Google Fonts.
