@@ -19,12 +19,11 @@ main{flex:1;display:flex;flex-direction:column}
 .lema .seguir{margin-top:22px;max-width:34em;font:600 15px/1.5 var(--mono)}.seguir a{color:var(--ink);display:inline-block;padding:6px 0}.seguir a:hover{color:#ff8468}
 .maquina{display:block;width:100%;max-width:520px;height:auto;margin:0 auto -1px}
 .papel{animation:sale 1.1s cubic-bezier(.3,.7,.3,1) both}
-.linea{animation:teclea .45s steps(9) both}
+.letra{animation:surge .01s both}
 .cursor{animation:surge .01s 2.6s both,late 1.1s steps(1) 2.6s 8}
 .luz{animation:late .7s steps(1) 4}
 .ojos{transform-origin:181px 142px;animation:parpadeo 5s 1.5s 4}
 @keyframes sale{from{transform:translateY(-172px)}}
-@keyframes teclea{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 @keyframes surge{from{opacity:0}}
 @keyframes late{50%{opacity:.25}}
 @keyframes parpadeo{0%,94%,100%{transform:none}97%{transform:scaleY(.1)}}

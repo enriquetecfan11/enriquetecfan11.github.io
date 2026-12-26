@@ -1,6 +1,13 @@
 ---
 // Ilustración de la cabecera del blog: un agente que imprime el papel sobre el que va el listado.
-const lines = ["> probar", "> romper", "> contarlo"];
+// Cada letra es un texto aparte: así aparecen una a una sin recortes, que en Safari cortaban la última.
+const lines = ["> probar", "> construir", "> contar"];
+const step = 17.4; // ancho de una letra
+let n = 0;
+const letters = lines.flatMap((line, row) =>
+  [...line].map((char, col) => ({ char, x: 158 + col * step, y: 296 + row * 42, delay: 1 + n++ * 0.055 }))
+);
+const end = 158 + lines[2].length * step + 6;
 ---
 
 <svg class="maquina" viewBox="0 0 560 412" aria-hidden="true">
@@ -21,8 +28,10 @@ const lines = ["> probar", "> romper", "> contarlo"];
     <g class="papel">
       <path d="M112 240h306v174H112z" fill="#e9e3d0" />
       {Array.from({ length: 6 }, (_, i) => <Fragment><circle cx="127" cy={264 + i * 27} r="5" fill="#0c3540" /><circle cx="403" cy={264 + i * 27} r="5" fill="#0c3540" /></Fragment>)}
-      {lines.map((text, i) => <text class="linea" style={`animation-delay:${1 + i * 0.55}s`} x="158" y={296 + i * 42} font-family="Chivo Mono,monospace" font-weight="600" font-size="29" fill="#12282e">{text}</text>)}
-      <rect class="cursor" x="342" y="358" width="16" height="28" fill="#ff6242" />
+      <g font-family="Chivo Mono,monospace" font-weight="600" font-size="29" fill="#12282e">
+        {letters.filter(({ char }) => char !== " ").map(({ char, x, y, delay }) => <text class="letra" style={`animation-delay:${delay.toFixed(2)}s`} x={x.toFixed(1)} y={y}>{char}</text>)}
+      </g>
+      <rect class="cursor" x={end.toFixed(1)} y="358" width="16" height="28" fill="#ff6242" />
     </g>
     <path d="M112 240h306v9H112z" fill="#12282e" opacity=".28" />
   </g>
