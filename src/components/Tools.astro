@@ -1,0 +1,12 @@
+---
+// Lista de herramientas con su logotipo. Las que no tienen (API, llama.cpp) van solo con el nombre.
+import logos from "../lib/logos.json";
+export interface Props { names: string }
+const names = Astro.props.names.split(", ");
+---
+
+<ul>
+  {names.map((name) => (
+    <li>{name in logos && <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d={(logos as Record<string, string>)[name]} /></svg>}{name}</li>
+  ))}
+</ul>

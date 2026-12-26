@@ -1,5 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import Tools from "../components/Tools.astro";
 import { NAME, NEWSLETTER, LINKEDIN, HOME_DESCRIPTION } from "../config";
 import { posts, isoDate } from "../lib/posts";
 import { person, website } from "../lib/schema";
@@ -98,8 +99,10 @@ const schema = [
 .vs .end{margin-top:14px;font-weight:600}.note{margin-top:12px;font-size:15px}
 .always{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:28px}.always strong{margin-right:8px}
 .do{margin-top:clamp(44px,6vw,72px)}.do>h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:24px}
-.do article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,.9fr);gap:6px 32px;align-items:baseline;padding:20px 0;border-top:1px solid #3d6670}
-.do article p+p{font:600 15px/1.5 var(--mono)}
+.do article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1.15fr);gap:10px 32px;align-items:center;padding:20px 0;border-top:1px solid #3d6670}
+.do ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px}
+.do li{display:inline-flex;align-items:center;gap:10px;font:600 15px/1.5 var(--mono);white-space:nowrap}
+.do li svg{flex:none;width:24px;height:24px;fill:var(--bone);transition:fill .2s}.do article:hover li svg{fill:var(--hot)}
 @media(max-width:760px){.vs,.do article{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="ia"><div class="in"><h2>Un chat responde. Un agente termina el trabajo.</h2>
@@ -107,12 +110,12 @@ const schema = [
 <div class="vs"><div class="ch"><h3>Chat</h3><p class="ask">Avisa a los clientes que tienen cita mañana</p><p>Claro, aquí tienes un texto que puedes enviarles: «Hola, te recordamos tu cita de mañana…»</p><p class="end">El resto te toca a ti.</p></div>
 <div class="ag"><h3>Agente</h3><p class="ask">Avisa a los clientes que tienen cita mañana</p><ol id="steps"></ol><p class="end">Trabajo hecho.</p></div></div><p class="note">Ejemplo ilustrativo.</p>
 <div class="do"><h2>En qué estoy especializado</h2>
-<article><h3>Estrategia y arquitectura de IA</h3><p>Elegir los modelos, diseñar el sistema y liderar su adopción en la empresa.</p><p>OpenAI, Qwen, Groq</p></article>
-<article><h3>Agentes y sistemas multiagente</h3><p>Planificación, orquestación y herramientas, con supervisión humana.</p><p>Python, TypeScript</p></article>
-<article><h3>MCP e integraciones</h3><p>Modelos conectados con API, aplicaciones y sistemas externos.</p><p>MCP, FastAPI, Node.js</p></article>
-<article><h3>RAG y memoria persistente</h3><p>Agentes que recuperan conocimiento y recuerdan el contexto.</p><p>Qdrant, PostgreSQL</p></article>
-<article><h3>Automatización inteligente</h3><p>Procesos de empresa que combinan IA, herramientas y reglas de negocio.</p><p>n8n, API</p></article>
-<article><h3>IA local e infraestructura</h3><p>Inferencia en servidores propios, con privacidad y control de los datos.</p><p>Ollama, llama.cpp, Proxmox</p></article>
+<article><h3>Estrategia y arquitectura de IA</h3><p>Elegir los modelos, diseñar el sistema y liderar su adopción en la empresa.</p><Tools names="OpenAI, Qwen, Groq" /></article>
+<article><h3>Agentes y sistemas multiagente</h3><p>Planificación, orquestación y herramientas, con supervisión humana.</p><Tools names="Python, TypeScript" /></article>
+<article><h3>MCP e integraciones</h3><p>Modelos conectados con API, aplicaciones y sistemas externos.</p><Tools names="MCP, FastAPI, Node.js" /></article>
+<article><h3>RAG y memoria persistente</h3><p>Agentes que recuperan conocimiento y recuerdan el contexto.</p><Tools names="Qdrant, PostgreSQL" /></article>
+<article><h3>Automatización inteligente</h3><p>Procesos de empresa que combinan IA, herramientas y reglas de negocio.</p><Tools names="n8n, API" /></article>
+<article><h3>IA local e infraestructura</h3><p>Inferencia en servidores propios, con privacidad y control de los datos.</p><Tools names="Ollama, llama.cpp, Proxmox" /></article>
 </div>
 <div class="always"><strong>En cada proyecto cuido</strong><span class="tag">seguridad</span><span class="tag">fiabilidad</span><span class="tag">observabilidad</span><span class="tag">evaluación</span><span class="tag">costes</span></div></div></section>
 

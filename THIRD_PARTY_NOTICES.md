@@ -31,3 +31,7 @@ SOFTWARE.
 ## Chivo y Chivo Mono
 
 Tipografías de Omnibus-Type con licencia SIL Open Font License 1.1, cargadas desde Google Fonts.
+
+## Logotipos
+
+Los logotipos de herramientas de la portada proceden de [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0 1.0) y, en el caso de OpenAI, Groq y n8n, de [LobeHub Icons](https://github.com/lobehub/lobe-icons) (licencia MIT, Copyright (c) 2023 LobeHub). Son marcas de sus propietarios y se usan solo para indicar con qué trabajo.
