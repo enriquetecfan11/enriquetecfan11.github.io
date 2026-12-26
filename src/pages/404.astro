@@ -6,10 +6,6 @@ import { NAME } from "../config";
 ---
 
 <Layout title={`Página no encontrada | ${NAME}`} description="Esta dirección no existe o ha cambiado de sitio." noindex>
-  <script is:inline>
-    // Cualquier dirección de la web antigua (/PersonalWebPage/...) pasa a la raíz.
-    {const old=/^\/PersonalWebPage(?=\/|$)/i;if(old.test(location.pathname))location.replace(location.pathname.replace(old,'').replace(/^\/*/,'/')+location.search+location.hash)}
-  </script>
   <main id="contenido">
     <section class="band portada perdida"><div class="in">
       <div>

@@ -5,8 +5,8 @@ import sitemap from "@astrojs/sitemap";
 // canonical, Open Graph, Schema.org, sitemap, robots.txt, RSS y llms.txt salen de aquí.
 const site = "https://enriquetecfan11.github.io";
 
-// Páginas que solo redirigen o que no deben aparecer en buscadores.
-const hidden = /\/(projects|PersonalWebPage|404|rss\.xml|robots\.txt|llms\.txt)(\/|$)/;
+// Rutas que no deben aparecer en buscadores.
+const hidden = /\/(404|rss\.xml|robots\.txt|llms\.txt)(\/|$)/;
 
 export default defineConfig({
   site,

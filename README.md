@@ -49,10 +49,6 @@ Texto en Markdown.
 
 Con `draft: true` la entrada no se publica.
 
-### Direcciones antiguas
-
-`/projects/` lleva a `/#proyectos`, y las direcciones que empiezan por `/PersonalWebPage/` llevan a la misma página en la raíz.
-
 ## Desarrollo
 
 Requiere Node.js 20 o superior.
