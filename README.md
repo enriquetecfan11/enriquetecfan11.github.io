@@ -2,7 +2,7 @@
 
 Director de proyectos de IA y especialista en inteligencia artificial generativa. Este repositorio contiene mi web personal.
 
-**Ver la web:** https://enriquetecfan11.github.io/PersonalWebPage/
+**Ver la web:** https://enriquetecfan11.github.io/
 
 ## Qué hay en la web
 
@@ -13,9 +13,9 @@ Director de proyectos de IA y especialista en inteligencia artificial generativa
 - **AI Lab**: modelos en local, homelab, agentes a prueba, Raspberry Pi y ESP32.
 - **Publicaciones**: selección de LinkedIn sobre IA.
 - **Stack**: tecnologías según su papel en un sistema de IA.
-- **Blog**: en [`/blog`](https://enriquetecfan11.github.io/PersonalWebPage/blog/).
+- **Blog**: en [`/blog`](https://enriquetecfan11.github.io/blog/).
 
-Hay una terminal escondida. Pista: pulsa mi usuario, arriba a la izquierda.
+Hay una terminal escondida. Pista: pulsa mi nombre, arriba a la izquierda.
 
 ## Cómo está hecha
 

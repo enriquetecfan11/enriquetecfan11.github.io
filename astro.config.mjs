@@ -29,8 +29,7 @@ if (isBuild) {
 
 export default defineConfig({
   server: { port: SERVER_PORT },
-  site: 'https://github.com/enriquetecfan11/PersonalWebPage',
-  base: 'src',
+  site: 'https://enriquetecfan11.github.io',
   integrations: [
     sitemap(),
     tailwind({
