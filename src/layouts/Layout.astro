@@ -1,0 +1,52 @@
+---
+import "../styles/base.css";
+import Header from "../components/Header.astro";
+import Social from "../components/Social.astro";
+import { NAME } from "../config";
+
+export interface Props {
+  title: string;
+  socialTitle?: string;
+  description: string;
+  socialDescription?: string;
+  type?: "website" | "article";
+  published?: Date;
+  schema?: object[];
+  noindex?: boolean;
+}
+
+const { title, description, type = "website", published, schema, noindex } = Astro.props;
+const { socialTitle = title, socialDescription = description } = Astro.props;
+const site = Astro.site!;
+const path = Astro.url.pathname;
+const url = new URL(path.endsWith("/") ? path : `${path}/`, site).href;
+---
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>{title}</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="author" content={NAME} />
+    <meta name="theme-color" content="#0c3540" />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
+    {!noindex && <Social title={socialTitle} description={socialDescription} type={type} published={published} url={url} />}
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="alternate" type="application/rss+xml" title={`Blog de ${NAME}`} href="/rss.xml" />
+    <link rel="describedby" type="text/plain" href="/llms.txt" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;800&family=Chivo+Mono:wght@400;600&display=swap" />
+    {schema && (
+      <script is:inline type="application/ld+json" set:html={JSON.stringify({ "@context": "https://schema.org", "@graph": schema }).replace(/</g, "\\u003c")} />
+    )}
+  </head>
+  <body>
+    <Header />
+    <slot />
+  </body>
+</html>

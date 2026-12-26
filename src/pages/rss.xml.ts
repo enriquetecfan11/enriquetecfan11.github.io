@@ -1,57 +1,19 @@
 import rss from "@astrojs/rss";
-import { blog } from "../lib/markdoc/frontmatter.schema";
-import { readAll } from "../lib/markdoc/read";
-import { SITE_TITLE, SITE_DESCRIPTION, SITE_URL } from "../config";
+import type { APIContext } from "astro";
+import { NAME, BLOG_DESCRIPTION } from "../config";
+import { posts } from "../lib/posts";
 
-export const get = async () => {
-  const posts = await readAll({
-    directory: "blog",
-    frontmatterSchema: blog,
+export const get = ({ site }: APIContext) =>
+  rss({
+    title: `Blog de ${NAME}`,
+    description: BLOG_DESCRIPTION,
+    site: new URL("blog/", site).href,
+    xmlns: { atom: "http://www.w3.org/2005/Atom" },
+    customData: `<language>es</language><atom:link href="${site}rss.xml" rel="self" type="application/rss+xml"/>`,
+    items: posts.map((post) => ({
+      title: post.title,
+      description: post.description,
+      pubDate: post.date,
+      link: `${site}blog/${post.slug}/`,
+    })),
   });
-
-  const sortedPosts = posts
-    .filter((p) => p.frontmatter.draft !== true)
-    .sort(
-      (a, b) =>
-        new Date(b.frontmatter.date).valueOf() -
-        new Date(a.frontmatter.date).valueOf()
-    );
-
-  let baseUrl = SITE_URL;
-  // removing trailing slash if found
-  // https://example.com/ => https://example.com
-  baseUrl = baseUrl.replace(/\/+$/g, "");
-
-  const rssItems = sortedPosts.map(({ frontmatter, slug }) => {
-    if (frontmatter.external) {
-      const title = frontmatter.title;
-      const pubDate = frontmatter.date;
-      const link = frontmatter.url;
-
-      return {
-        title,
-        pubDate,
-        link,
-      };
-    }
-
-    const title = frontmatter.title;
-    const pubDate = frontmatter.date;
-    const description = frontmatter.description;
-    const link = `${baseUrl}/blog/${slug}`;
-
-    return {
-      title,
-      pubDate,
-      description,
-      link,
-    };
-  });
-
-  return rss({
-    title: SITE_TITLE,
-    description: SITE_DESCRIPTION,
-    site: baseUrl,
-    items: rssItems,
-  });
-};

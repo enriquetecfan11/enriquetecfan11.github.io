@@ -19,14 +19,39 @@ Hay una terminal escondida. Pista: pulsa mi nombre, arriba a la izquierda.
 
 ## Cómo está hecha
 
-La portada es una sola página en HTML, CSS y JavaScript, sin dependencias de JavaScript. El blog y la página de proyectos usan [Astro](https://astro.build) y Tailwind CSS.
+Toda la web se genera con [Astro](https://astro.build): la portada y el blog comparten cabecera, estilos y metadatos. El resultado es HTML estático y la portada no usa librerías de JavaScript.
 
 | Ruta | Contenido |
 |---|---|
-| `public/index.html` | Portada: textos, estilos y código |
-| `public/*.webp`, `public/preview.jpg` | Avatar, capturas de los proyectos e imagen para redes |
+| `src/pages/index.astro` | Portada: textos, estilos y código |
+| `src/pages/blog/` | Listado y entradas del blog |
+| `src/pages/404.astro` | Página de error |
+| `src/layouts/`, `src/components/`, `src/styles/` | Metadatos, cabecera, pie y estilos comunes |
+| `src/config.ts` | Nombre, menú, descripciones y perfiles |
 | `content/blog/` | Entradas del blog en Markdown |
-| `src/` | Plantillas de Astro del blog y de la página de proyectos |
+| `public/` | Imágenes e iconos |
+
+`sitemap-index.xml`, `robots.txt`, `rss.xml` y `llms.txt` se generan solos en cada publicación.
+
+### Añadir una entrada
+
+Crea un archivo en `content/blog/`. Su nombre será la dirección de la entrada.
+
+```markdown
+---
+title: Título de la entrada
+description: Resumen de una frase.
+date: 2026-12-26
+---
+
+Texto en Markdown.
+```
+
+Con `draft: true` la entrada no se publica.
+
+### Direcciones antiguas
+
+`/projects/` lleva a `/#proyectos`, y las direcciones que empiezan por `/PersonalWebPage/` llevan a la misma página en la raíz.
 
 ## Desarrollo
 
@@ -44,11 +69,13 @@ Cada cambio en `main` se publica en GitHub Pages con GitHub Actions.
 
 ## Usar un dominio propio
 
-La portada usa rutas relativas, así que funciona igual en un dominio propio. Pasos, cuando exista:
-
 1. En el proveedor del dominio, crear los registros DNS que indica la [guía de GitHub Pages](https://docs.github.com/es/pages/configuring-a-custom-domain-for-your-github-pages-site).
 2. En el repositorio, ir a Settings > Pages, escribir el dominio en Custom domain y activar Enforce HTTPS.
-3. Actualizar los metadatos con `npm run domain -- https://tudominio.com` y subir el cambio a `main`.
+3. Cambiar la constante `site` de `astro.config.mjs` y subir el cambio a `main`. Las demás direcciones salen de ahí.
+
+## Licencias de terceros
+
+En [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Contacto
 

@@ -1,5 +1,4 @@
 ---
-external: false
 title: Hola Mundo
 description: Bienvenido a mi blog.
 date: 2024-03-11

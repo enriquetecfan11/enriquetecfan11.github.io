@@ -1,44 +1,31 @@
 ---
-import Nav from "./Nav.astro";
-import DarkModeToggle from "./DarkModeToggle.astro";
+import { NAME, MENU } from "../config";
+const path = Astro.url.pathname;
+const home = path === "/";
+const inBlog = path.startsWith("/blog");
 ---
 
-<header class="">
-  <a
-    class="unset absolute z-10 left-[50%] -top-[100rem] translate-x-[-50%] bg-white text-black px-8 py-2 focus:top-[initial]"
-    href="#main"
-  >
-    Saltar al contenido principal
-  </a>
-  <Nav />
-  <div
-    class="justify-self-end py-2 flex items-center content-center text-text-bold"
-  >
-    <a
-      class="unset ml-4 rounded-sm transition-[background-size] duration-150 ease-in-out bg-left-bottom bg-[length:0%_55%] hover:bg-[length:100%_55%] bg-no-repeat bg-gradient-to-r from-primary-yellow to-primary-yellow dark:bg-none dark:hover:text-primary-yellow"
-      href="https://github.com/enriquetecfan11"
-    >
-      <i class="fa-brands fa-github" aria-hidden="true" title="Blogster on GitHub"></i>
-      <span>GitHub</span>
-    </a>
-    <a
-      class="unset ml-4 rounded-sm transition-[background-size] duration-150 bg-left-bottom bg-[length:0%_55%] hover:bg-[length:100%_55%] bg-no-repeat bg-gradient-to-r from-primary-blue to-primary-blue dark:bg-none dark:hover:text-primary-blue"
-      href="https://twitter.com/kikerodrivela"
-    >
-      <i class="fa-brands fa-twitter" aria-hidden="true" title="Dinesh on Twitter"></i>
-      <span>Twitter</span>
-    </a>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><nav class="in" aria-label="Principal">
+  {home
+    ? <button id="user" type="button" title="Abrir terminal">{NAME}</button>
+    : <a id="user" href="/">{NAME}</a>}
+  <button id="burger" type="button" aria-expanded="false" aria-controls="links">Menú</button>
+  <div id="links">
+    {MENU.map(([text, href]) => (
+      <a
+        href={home ? href.replace("/#", "#") : href}
+        aria-current={inBlog && href === "/blog/" ? "true" : undefined}
+      >{text}</a>
+    ))}
   </div>
-  <DarkModeToggle />
-</header>
-<style>
-  header {
-    grid-area: header;
-    display: grid;
-    align-items: center;
-    grid-template-columns: minmax(0, 1fr) minmax(0, max-content) minmax(
-        0,
-        max-content
-      );
-  }
-</style>
+</nav></header>
+<script is:inline>
+{
+const l=document.getElementById('links'),b=document.getElementById('burger');
+const menu=o=>{l.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+b.onclick=()=>menu(!l.classList.contains('open'));
+l.onclick=e=>{if(e.target.matches('a'))menu(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){menu(false);b.focus()}});
+}
+</script>

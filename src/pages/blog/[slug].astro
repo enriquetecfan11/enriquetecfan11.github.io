@@ -1,52 +1,54 @@
 ---
-import { readOne, readAll } from "../../lib/markdoc/read";
-import { blog } from "../../lib/markdoc/frontmatter.schema";
-import Renderer from "../../components/Renderer.astro";
-import BlogPostMeta from "../../components/BlogPostMeta.astro";
-import ContentLayout from "../../layouts/ContentLayout.astro";
-import { SITE_URL } from "../../config";
+import "../../styles/blog.css";
+import Layout from "../../layouts/Layout.astro";
+import Footer from "../../components/Footer.astro";
+import { NAME } from "../../config";
+import { posts, formatDate } from "../../lib/posts";
+import { person, website, blog, breadcrumbs } from "../../lib/schema";
 
-export async function getStaticPaths() {
-  const posts = await readAll({
-    directory: "blog",
-    frontmatterSchema: blog,
-  });
+export const getStaticPaths = () =>
+  posts.map((post) => ({ params: { slug: post.slug } }));
 
-  // we don't want to generate pages for posts that link to external websites
-  const filteredPosts = posts
-    .filter((p) => p.frontmatter.draft !== true)
-    .filter(({ frontmatter }) => !frontmatter.external);
-
-  return filteredPosts.map((post) => {
-    return { params: { slug: post.slug } };
-  });
-}
-
-const { slug } = Astro.params;
-if (typeof slug !== "string") {
-  throw Error(`slug should be string. Received: ${slug}`);
-}
-
-const { content, frontmatter } = await readOne({
-  directory: "blog",
-  slug,
-  frontmatterSchema: blog,
-});
-
-const ogImageAbsoluteUrl =
-  frontmatter.external !== true && frontmatter.ogImagePath
-    ? new URL(frontmatter.ogImagePath, SITE_URL).toString()
-    : undefined;
+const post = posts.find((p) => p.slug === Astro.params.slug)!;
+const { Content } = post;
+const site = Astro.site!;
+const url = `${site}blog/${post.slug}/`;
+const schema = [
+  website(site),
+  person(site),
+  blog(site),
+  {
+    "@type": "BlogPosting",
+    "@id": `${url}#entrada`,
+    url,
+    mainEntityOfPage: url,
+    headline: post.title,
+    description: post.description,
+    datePublished: post.date.toISOString().slice(0, 10),
+    inLanguage: "es",
+    image: `${site}preview.jpg`,
+    author: { "@id": `${site}#persona` },
+    publisher: { "@id": `${site}#persona` },
+    isPartOf: { "@id": `${site}blog/#blog` },
+  },
+  breadcrumbs(site, [["Inicio", "/"], ["Blog", "/blog/"], [post.title, `/blog/${post.slug}/`]]),
+];
 ---
 
-<ContentLayout title={frontmatter.title} date={frontmatter.date}>
-  <BlogPostMeta
-    title={frontmatter.title}
-    description={frontmatter.external ? undefined : frontmatter.description}
-    publishDate={frontmatter.date.toISOString()}
-    pagePath={`/blog/${slug}`}
-    ogImageAbsoluteUrl={ogImageAbsoluteUrl}
-    slot="meta"
-  />
-  <Renderer content={content} slot="content" />
-</ContentLayout>
+<Layout title={`${post.title} | ${NAME}`} socialTitle={post.title} description={post.description} type="article" published={post.date} schema={schema}>
+  <main id="contenido">
+    <article>
+      <header class="band portada"><div class="in">
+        <p class="miga"><a href="/blog/">Blog</a></p>
+        <h1>{post.title}</h1>
+        <p class="dato"><time datetime={post.date.toISOString().slice(0, 10)}>{formatDate(post.date)}</time>, {post.minutes} min de lectura</p>
+      </div></header>
+      <div class="band hoja"><div class="in"><div class="texto"><Content /></div></div></div>
+    </article>
+    <section class="band mas"><div class="in">
+      <h2>¿Seguimos la conversación?</h2>
+      <div class="acts"><a class="btn main" href="/#contacto">Hablemos</a><a class="btn" href="/blog/">Volver al blog</a></div>
+    </div></section>
+  </main>
+  <Footer />
+</Layout>

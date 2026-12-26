@@ -1,0 +1,33 @@
+---
+// Open Graph y tarjeta de Twitter/X: la vista previa al compartir un enlace.
+import { NAME } from "../config";
+
+export interface Props {
+  title: string;
+  description: string;
+  type: string;
+  url: string;
+  published?: Date;
+}
+
+const { title, description, type, url, published } = Astro.props;
+const image = new URL("preview.jpg", Astro.site).href;
+---
+
+<meta property="og:type" content={type} />
+<meta property="og:locale" content="es_ES" />
+<meta property="og:site_name" content={NAME} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={url} />
+<meta property="og:image" content={image} />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Avatar de Enrique Rodríguez Vela junto a su nombre y el texto: Construyo sistemas de IA que van más allá de responder" />
+{published && <meta property="article:published_time" content={published.toISOString()} />}
+{published && <meta property="article:author" content={new URL("/", Astro.site).href} />}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={image} />

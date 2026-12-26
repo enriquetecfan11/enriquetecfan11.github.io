@@ -1,12 +1,21 @@
-// Place any global data in this file.
-// You can import this data from anywhere in your site by using the `import` keyword.
+export const NAME = "Enrique Rodríguez Vela";
+export const ROLE =
+  "Director de proyectos de IA y especialista en inteligencia artificial generativa";
+export const HOME_DESCRIPTION =
+  "Lidero proyectos de IA generativa: defino la estrategia, diseño la arquitectura y dirijo el desarrollo de agentes y automatizaciones que conectan modelos, herramientas, datos e infraestructura real.";
+export const BLOG_DESCRIPTION =
+  "Blog personal de Enrique Rodríguez Vela sobre tecnología, programación e inteligencia artificial.";
+export const GITHUB = "https://github.com/enriquetecfan11";
+export const LINKEDIN = "https://www.linkedin.com/in/enrique-rodriguez-vela/";
 
-export const SITE_TITLE = "Enrique Rodriguez Vela";
-export const SITE_DESCRIPTION =
-  "Bienvenido a mi sitio web personal. Aquí encontrarás información sobre mi trabajo, proyectos y artículos sobre tecnología y desarrollo web.";
-export const TWITTER_HANDLE = "@kikerodrivela";
-export const MY_NAME = "Enrique Rodríguez Vela";
-
-// setup in astro.config.mjs
-const BASE_URL = new URL(import.meta.env.SITE);
-export const SITE_URL = BASE_URL.origin;
+export const MENU = [
+  ["Sobre mí", "/#sobre"],
+  ["IA", "/#ia"],
+  ["Proyectos", "/#proyectos"],
+  ["Automatización", "/#automatizacion"],
+  ["AI Lab", "/#lab"],
+  ["Publicaciones", "/#publicaciones"],
+  ["Stack", "/#stack"],
+  ["Blog", "/blog/"],
+  ["Contacto", "/#contacto"],
+];

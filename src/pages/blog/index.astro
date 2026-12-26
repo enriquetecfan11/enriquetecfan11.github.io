@@ -1,0 +1,41 @@
+---
+import "../../styles/blog.css";
+import Layout from "../../layouts/Layout.astro";
+import Footer from "../../components/Footer.astro";
+import { NAME, BLOG_DESCRIPTION, LINKEDIN } from "../../config";
+import { posts, formatDate } from "../../lib/posts";
+import { person, website, blog, breadcrumbs } from "../../lib/schema";
+const site = Astro.site!;
+const schema = [
+  website(site),
+  person(site),
+  blog(site),
+  breadcrumbs(site, [["Inicio", "/"], ["Blog", "/blog/"]]),
+];
+---
+
+<Layout title={`Blog | ${NAME}`} description={BLOG_DESCRIPTION} schema={schema}>
+  <main id="contenido">
+    <section class="band portada"><div class="in">
+      <h1>Blog</h1>
+      <p>Tecnología, programación e inteligencia artificial.</p>
+    </div></section>
+    <section class="band lista"><div class="in">
+      {posts.map((post) => (
+        <article>
+          <time datetime={post.date.toISOString().slice(0, 10)}>{formatDate(post.date)}</time>
+          <div>
+            <h2><a href={`/blog/${post.slug}/`}>{post.title}</a></h2>
+            <p>{post.description}</p>
+          </div>
+          <svg viewBox="0 0 34 24" aria-hidden="true"><path d="M0 12h28M19 3l10 9-10 9" fill="none" stroke="currentColor" stroke-width="4"/></svg>
+        </article>
+      ))}
+    </div></section>
+    <section class="band mas"><div class="in">
+      <h2>También publico en LinkedIn</h2>
+      <div class="acts"><a class="btn main" href={LINKEDIN}>Ver mi perfil</a><a class="btn" href="/rss.xml">Suscribirse por RSS</a></div>
+    </div></section>
+  </main>
+  <Footer />
+</Layout>

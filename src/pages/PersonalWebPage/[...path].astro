@@ -1,0 +1,17 @@
+---
+// Direcciones de cuando la web vivía en /PersonalWebPage/. El resto las resuelve 404.astro.
+import Redirect from "../../layouts/Redirect.astro";
+import { posts } from "../../lib/posts";
+
+export const getStaticPaths = () => [
+  { params: { path: undefined }, props: { to: "/" } },
+  { params: { path: "projects" }, props: { to: "/#proyectos" } },
+  { params: { path: "blog" }, props: { to: "/blog/" } },
+  ...posts.map(({ slug }) => ({
+    params: { path: `blog/${slug}` },
+    props: { to: `/blog/${slug}/` },
+  })),
+];
+---
+
+<Redirect to={Astro.props.to} />
