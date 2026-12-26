@@ -4,6 +4,8 @@ description: Bienvenida al blog y a la newsletter sobre inteligencia artificial 
 date: 2026-12-26
 author: Enrique Rodríguez Vela
 tags: [newsletter, inteligencia artificial]
+image: /blog-imagenes/hello-world.png
+imageAlt: "Ilustración de un sobre abierto del que sale una carta con la cara de un agente y el texto «hola mundo»"
 draft: false
 ---
 

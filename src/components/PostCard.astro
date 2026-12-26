@@ -1,0 +1,19 @@
+---
+import Cover from "./Cover.astro";
+import { formatDate, isoDate } from "../lib/posts";
+export interface Props { post: any; featured?: boolean; level?: "h2" | "h3" }
+const { post, featured = false, level = "h3" } = Astro.props;
+const Title = level;
+---
+
+<article class={featured ? "ficha principal" : "ficha"}>
+  <Cover post={post} eager={featured} />
+  <div class="ficha-texto">
+    <p class="dato"><time datetime={isoDate(post.date)}>{formatDate(post.date)}</time><span>{post.minutes} min de lectura</span></p>
+    <Title><a href={`/blog/${post.slug}/`}>{post.title}</a></Title>
+    <p class="resumen">{post.description}</p>
+    {(post.draft || post.tags.length > 0) && (
+      <p class="etiquetas">{post.draft && <strong>Borrador</strong>}{post.tags.map((tag: string) => <span>{tag}</span>)}</p>
+    )}
+  </div>
+</article>

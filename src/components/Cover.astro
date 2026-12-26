@@ -1,0 +1,11 @@
+---
+import PunchCard from "./PunchCard.astro";
+export interface Props { post: any; eager?: boolean }
+const { post, eager } = Astro.props;
+---
+
+<div class="portada-img" style={`view-transition-name:entrada-${post.slug.replace(/[^\w-]/g, "")}`}>
+  {post.image
+    ? <img src={post.image} alt={post.imageAlt} width="1600" height="840" loading={eager ? "eager" : "lazy"} />
+    : <PunchCard title={post.title} />}
+</div>

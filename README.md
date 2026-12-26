@@ -57,7 +57,7 @@ Texto en Markdown.
 | `title`, `description`, `date` | Sí | Sin ellos la web no se compila y el error indica el archivo |
 | `author` | No | Por defecto, Enrique Rodríguez Vela |
 | `tags` | No | Lista de etiquetas |
-| `image`, `imageAlt` | No | Imagen de cabecera y de vista previa al compartir. El archivo va en `public/blog-imagenes/`. Van siempre juntos |
+| `image`, `imageAlt` | No | Imagen de cabecera y de vista previa al compartir. El archivo va en `public/blog-imagenes/`, mejor a 1600 × 840 px. Van siempre juntos. Sin imagen, la portada es una tarjeta perforada con el título |
 | `draft` | No | Con `true`, la entrada solo se ve en local con `npm run dev` |
 
 El listado, el sitemap, el RSS y `llms.txt` se actualizan solos. El RSS lleva el texto completo de cada entrada.

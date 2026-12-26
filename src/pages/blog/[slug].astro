@@ -2,6 +2,8 @@
 import "../../styles/blog.css";
 import Layout from "../../layouts/Layout.astro";
 import Footer from "../../components/Footer.astro";
+import Cover from "../../components/Cover.astro";
+import PostCard from "../../components/PostCard.astro";
 import { NAME } from "../../config";
 import { posts, formatDate, isoDate } from "../../lib/posts";
 import { person, website, blog, breadcrumbs } from "../../lib/schema";
@@ -11,6 +13,7 @@ export const getStaticPaths = () =>
 
 const post = posts.find((p) => p.slug === Astro.params.slug)!;
 const { Content } = post;
+const more = posts.filter((p) => p !== post).slice(0, 3);
 const site = Astro.site!;
 const url = `${site}blog/${post.slug}/`;
 const schema = [
@@ -41,21 +44,33 @@ const schema = [
 
 <Layout title={`${post.title} | ${NAME}`} socialTitle={post.title} description={post.description} type="article" published={post.date} author={post.author} image={post.image} imageAlt={post.imageAlt} tags={post.tags} schema={schema}>
   <main id="contenido">
+    <div class="progreso" aria-hidden="true"></div>
     <article>
-      <header class="band portada"><div class="in">
+      <header class="band titular"><div class="columna">
         <p class="miga"><a href="/blog/">Blog</a></p>
         <h1>{post.title}</h1>
+        <p class="entradilla">{post.description}</p>
         <p class="dato"><span>{post.author}</span><time datetime={isoDate(post.date)}>{formatDate(post.date)}</time><span>{post.minutes} min de lectura</span></p>
+      </div></header>
+      <div class="band foto"><Cover post={post} eager /></div>
+      <div class="band hoja"><div class="columna">
+        <div class="texto"><Content /></div>
         {(post.draft || post.tags.length > 0) && (
           <p class="etiquetas">{post.draft && <strong>Borrador</strong>}{post.tags.map((tag) => <span>{tag}</span>)}</p>
         )}
-      </div></header>
-      <div class="band hoja"><div class="in">{post.image && <img class="imagen" src={post.image} alt={post.imageAlt} />}<div class="texto"><Content /></div></div></div>
+        <div class="firma">
+          {post.author === NAME && <img src="/enrique.webp" width="800" height="800" alt="" loading="lazy" />}
+          <div><strong>{post.author}</strong>{post.author === NAME && <span>Director de proyectos de IA</span>}</div>
+          <p><a href="/#contacto">Escríbeme</a><a href="/blog/">Volver al blog</a></p>
+        </div>
+      </div></div>
     </article>
-    <section class="band mas"><div class="in">
-      <h2>¿Seguimos la conversación?</h2>
-      <div class="acts"><a class="btn main" href="/#contacto">Hablemos</a><a class="btn" href="/blog/">Volver al blog</a></div>
-    </div></section>
+    {more.length > 0 && (
+      <section class="band sigue"><div class="in">
+        <h2 class="anteriores">Sigue leyendo</h2>
+        <div class={`rejilla n${more.length}`}>{more.map((p) => <PostCard post={p} />)}</div>
+      </div></section>
+    )}
   </main>
   <Footer />
 </Layout>

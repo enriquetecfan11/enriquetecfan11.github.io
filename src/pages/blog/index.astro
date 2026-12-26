@@ -2,10 +2,13 @@
 import "../../styles/blog.css";
 import Layout from "../../layouts/Layout.astro";
 import Footer from "../../components/Footer.astro";
+import Printer from "../../components/Printer.astro";
+import PostCard from "../../components/PostCard.astro";
 import { NAME, BLOG_DESCRIPTION, LINKEDIN } from "../../config";
-import { posts, formatDate, isoDate } from "../../lib/posts";
+import { posts } from "../../lib/posts";
 import { person, website, blog, breadcrumbs } from "../../lib/schema";
 const site = Astro.site!;
+const [latest, ...older] = posts;
 const schema = [
   website(site),
   person(site),
@@ -15,29 +18,23 @@ const schema = [
 ---
 
 <Layout title={`Blog | ${NAME}`} description={BLOG_DESCRIPTION} schema={schema}>
-  <main id="contenido">
-    <section class="band portada"><div class="in">
-      <h1>Blog</h1>
-      <p>Tecnología, programación e inteligencia artificial.</p>
+  <main id="contenido" class="indice">
+    <section class="band cabecera"><div class="in">
+      <div class="lema">
+        <h1>Lo que aprendo construyendo con IA</h1>
+        <p>Un blog sobre agentes, automatización y modelos en local. Lo que funciona y lo que no.</p>
+        <p class="seguir">Síguelo por <a href="/rss.xml">RSS</a> o en <a href={LINKEDIN}>LinkedIn</a></p>
+      </div>
+      <Printer />
     </div></section>
-    <section class="band lista"><div class="in">
-      {posts.map((post) => (
-        <article>
-          <time datetime={isoDate(post.date)}>{formatDate(post.date)}</time>
-          <div>
-            <h2><a href={`/blog/${post.slug}/`}>{post.title}</a></h2>
-            <p>{post.description}</p>
-            {(post.draft || post.tags.length > 0) && (
-              <p class="etiquetas">{post.draft && <strong>Borrador</strong>}{post.tags.map((tag) => <span>{tag}</span>)}</p>
-            )}
-          </div>
-          <svg viewBox="0 0 34 24" aria-hidden="true"><path d="M0 12h28M19 3l10 9-10 9" fill="none" stroke="currentColor" stroke-width="4"/></svg>
-        </article>
-      ))}
-    </div></section>
-    <section class="band mas"><div class="in">
-      <h2>También publico en LinkedIn</h2>
-      <div class="acts"><a class="btn main" href={LINKEDIN}>Ver mi perfil</a><a class="btn" href="/rss.xml">Suscribirse por RSS</a></div>
+    <section class="band papel-continuo"><div class="in">
+      {latest && <PostCard post={latest} featured level="h2" />}
+      {older.length > 0 && (
+        <Fragment>
+          <h2 class="anteriores">Publicaciones anteriores</h2>
+          <div class={`rejilla n${Math.min(older.length, 3)}`}>{older.map((post) => <PostCard post={post} />)}</div>
+        </Fragment>
+      )}
     </div></section>
   </main>
   <Footer />
