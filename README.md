@@ -6,12 +6,12 @@ Dirijo y desarrollo proyectos de inteligencia artificial y software. Este reposi
 
 ## Qué hay en la web
 
-- **Sobre mí**: cómo empecé, qué me engancha y cómo trabajo.
-- **Inteligencia artificial**: agentes con herramientas, asistentes con RAG, modelos en local y voz a texto.
-- **Flujos con n8n**: IA conectada con API, servidores MCP, bases de datos y mensajería.
-- **Laboratorio**: Proxmox MCP, Raspberry Pi y ESP32.
-- **Proyectos destacados**: [Biavent](https://biavent.com) y [MeetFind](https://github.com/enriquetecfan11/MeetFind).
-- **Ejemplos**: cuatro tareas resueltas paso a paso por un agente.
+- **Sobre mí**: del desarrollo de software a la inteligencia artificial.
+- **Inteligencia artificial**: especialidades, de la estrategia y los agentes a la IA local.
+- **Proyectos destacados**: Mara OS, [AgentDesk](https://github.com/enriquetecfan11/AgentDesk), [MeetFind](https://github.com/enriquetecfan11/MeetFind) y [Biavent](https://biavent.com).
+- **Automatización**: un flujo de n8n y cuatro tareas de ejemplo, con validación humana.
+- **AI Lab**: modelos en local, homelab, agentes a prueba, Raspberry Pi y ESP32.
+- **Stack**: tecnologías según su papel en un sistema de IA.
 - **Blog**: en [`/blog`](https://enriquetecfan11.github.io/PersonalWebPage/blog/).
 
 Hay una terminal escondida. Pista: pulsa mi usuario, arriba a la izquierda.
@@ -23,7 +23,7 @@ La portada es una sola página en HTML, CSS y JavaScript, sin dependencias de Ja
 | Ruta | Contenido |
 |---|---|
 | `public/index.html` | Portada: textos, estilos y código |
-| `public/enrique.webp` | Avatar |
+| `public/*.webp`, `public/og.jpg` | Avatar, capturas de los proyectos e imagen para redes |
 | `content/blog/` | Entradas del blog en Markdown |
 | `src/` | Plantillas de Astro del blog y de la página de proyectos |
 
