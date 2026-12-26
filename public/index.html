@@ -142,13 +142,30 @@ button:hover,.btn:hover{background:var(--ink);border-color:var(--ink);color:var(
 #mara{display:block;width:100%;height:auto}#mara text{font-family:Chivo,system-ui,sans-serif;fill:#12282e}#mara .ink{fill:#f3efe2}
 .pj.mini{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.pj.mini h3{font-size:30px}
 @media(max-width:860px){.pj,.pj.mini{grid-template-columns:minmax(0,1fr)}}
+.star{background:var(--bone);color:var(--dark);border-radius:14px;box-shadow:0 8px 0 var(--bone2);margin-top:28px;overflow:hidden}
+.star .top2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px clamp(28px,5vw,72px);align-items:center;padding:clamp(24px,4vw,56px)}
+.star h3{font-size:clamp(46px,7vw,84px);line-height:.95;font-weight:800;letter-spacing:-.03em}
+.star .top2 p{margin-top:16px;font-size:18px}
+.star .top2 .sub{margin-top:14px;font-size:clamp(21px,2.3vw,27px);line-height:1.25;font-weight:800;text-wrap:balance}
+.star figure{margin:0}.star figcaption{margin-top:10px;font-size:15px;color:#4b5a5a}
+.star blockquote{margin:0;background:var(--hot);color:#1d0d08;padding:clamp(26px,4vw,52px) clamp(24px,4vw,56px);font-size:clamp(24px,3.5vw,42px);line-height:1.15;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+.pil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px clamp(18px,2.4vw,32px);padding:clamp(24px,3.4vw,44px) clamp(24px,4vw,56px) clamp(28px,4vw,52px)}
+.pil div{border-top:3px solid var(--dark);padding-top:14px}.pil h4{margin:0;font-size:20px;line-height:1.2;font-weight:800}.pil p{margin-top:6px}
+@media(max-width:900px){.star .top2{grid-template-columns:minmax(0,1fr)}.pil{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.pil{grid-template-columns:minmax(0,1fr);gap:20px}}
 </style>
 <section class="band" id="proyectos"><div class="in"><h2>Proyectos destacados</h2>
-<article class="pj light"><div><h3>Mara OS</h3><p class="sub">Mi ecosistema personal de agentes de IA</p>
-<dl><div><dt>Problema</dt><dd>Un asistente genérico no conoce mi contexto ni puede actuar en mis sistemas.</dd></div>
-<div><dt>Solución</dt><dd>Un asistente con memoria persistente, herramientas MCP y modelos locales o en la nube. Pide confirmación antes de las acciones críticas.</dd></div>
-<div><dt>Mi parte</dt><dd>Diseño y desarrollo del asistente y de su interfaz para Raspberry Pi. Se coordina con otros agentes a través de AgentDesk.</dd></div></dl></div>
-<figure><svg id="mara" role="img" aria-label="Arquitectura de Mara OS: hablo con Mara por Telegram o por su pantalla; Mara usa un modelo, memoria persistente y herramientas MCP, y se coordina con AgentDesk, donde están las tareas, los agentes y las aprobaciones"></svg><figcaption>Arquitectura simplificada.</figcaption></figure></article>
+<article class="star"><div class="top2"><div><h3>Mara OS</h3><p class="sub">Mi sistema operativo personal basado en IA</p>
+<p>Mara nace de una idea sencilla: una IA que me acompañe en el día a día, en lugar de otra herramienta que abrir y cerrar.</p>
+<p>Conoce mi contexto, recuerda lo que importa e interactúa con mi ecosistema digital: mis mensajes, mi agenda, mis notas y mis sistemas.</p></div>
+<figure><svg id="mara" role="img" aria-label="Arquitectura de Mara OS: hablo con Mara por Telegram o por su pantalla; Mara usa un modelo, memoria persistente y herramientas MCP, y se coordina con AgentDesk, donde están las tareas, los agentes y las aprobaciones"></svg><figcaption>Arquitectura simplificada.</figcaption></figure></div>
+<blockquote>«No quiero tener que adaptarme a la inteligencia artificial. Quiero construir una inteligencia artificial que se adapte a mí».</blockquote>
+<div class="pil">
+<div><h4>Memoria persistente</h4><p>Cada conversación parte de lo que ya sabe de mí, no de cero.</p></div>
+<div><h4>Orquestación multiagente</h4><p>Se coordina con otros agentes para repartir el trabajo.</p></div>
+<div><h4>Integración</h4><p>Vive donde yo estoy y llega a mis herramientas por MCP.</p></div>
+<div><h4>Autonomía supervisada</h4><p>Actúa por su cuenta, pero lo importante lo decido yo.</p></div>
+</div></article>
 <article class="pj"><div><h3>AgentDesk</h3><p class="sub">El centro de control para una persona y sus agentes</p>
 <dl><div><dt>Problema</dt><dd>Cuando varios agentes trabajan por ti, cuesta saber qué hacen y frenarlos a tiempo.</dd></div>
 <div><dt>Solución</dt><dd>Un espacio de trabajo donde los agentes reciben tareas, escriben notas y registran cada ejecución. Lo que no pueden hacer solos espera en Aprobaciones hasta que tú decides.</dd></div>
@@ -391,7 +408,7 @@ const C={
 ayuda:()=>'whoami     quién soy\nia         mis especialidades\nproyectos  lo que he construido\nstack      con qué trabajo\nlab        en qué experimento\nfoco       qué me ocupa ahora\ncontacto   cómo escribirme\nclear      limpia la pantalla',
 whoami:()=>'Enrique Rodríguez Vela\nDirector de proyectos de IA y especialista en inteligencia artificial generativa.\nCurioso por naturaleza y autodidacta.\nConstruyo sistemas que entienden el contexto, usan herramientas y terminan el trabajo.',
 ia:()=>'Estrategia y arquitectura de IA\nAgentes y sistemas multiagente\nMCP e integraciones\nRAG y memoria persistente\nAutomatización inteligente\nIA local e infraestructura',
-proyectos:()=>'Mara OS, mi ecosistema personal de agentes\nAgentDesk, centro de control para agentes\n  github.com/enriquetecfan11/AgentDesk\nMeetFind, reuniones resumidas en tu ordenador\n  github.com/enriquetecfan11/MeetFind\nBiavent, networking para eventos\n  biavent.com',
+proyectos:()=>'Mara OS, mi sistema operativo personal basado en IA\nAgentDesk, centro de control para agentes\n  github.com/enriquetecfan11/AgentDesk\nMeetFind, reuniones resumidas en tu ordenador\n  github.com/enriquetecfan11/MeetFind\nBiavent, networking para eventos\n  biavent.com',
 lab:()=>'Modelos en local (Qwen, GGUF)\nHomelab con Proxmox\nAgentes, memoria y evaluación\nRaspberry Pi y ESP32',
 stack:()=>P.map(p=>p[0]+'\n  '+p[2].split(',').join(', ')).join('\n'),
 foco:()=>'¿Cómo pasamos de una IA que responde preguntas a una que ejecuta trabajo?\nagentes > herramientas > MCP > memoria > automatización > acciones',
