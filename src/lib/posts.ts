@@ -1,6 +1,7 @@
 // Entradas del blog: cada Markdown de newsletter/ es una entrada.
 // Se ignoran README.md y los archivos que empiezan por «_».
 import { execFileSync } from "node:child_process";
+import { existsSync } from "node:fs";
 import { NAME } from "../config";
 import { local } from "./remark-newsletter.mjs";
 
@@ -65,6 +66,10 @@ export const posts = files
   .sort((a, b) => b.date.valueOf() - a.date.valueOf() || a.slug.localeCompare(b.slug));
 
 posts.forEach((post, i) => {
+  // Avisa si falta una imagen, en lugar de publicar la entrada con un hueco.
+  for (const [, file] of `${post.html()} "${post.image}"`.matchAll(/"\/blog-imagenes\/([^"]+)"/g))
+    if (!existsSync(`newsletter/${decodeURIComponent(file)}`))
+      throw new Error(`La entrada «${post.title}» usa la imagen «${decodeURIComponent(file)}», que no está en newsletter/. Súbela o corrige el nombre.`);
   if (posts.findIndex((other) => other.slug === post.slug) !== i)
     throw new Error(`newsletter/: hay dos archivos con la misma dirección, /blog/${post.slug}/. Cambia el nombre de uno.`);
 });
