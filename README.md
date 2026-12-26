@@ -28,37 +28,14 @@ Toda la web se genera con [Astro](https://astro.build): la portada y el blog com
 | `src/pages/404.astro` | Página de error |
 | `src/layouts/`, `src/components/`, `src/styles/` | Metadatos, cabecera, pie y estilos comunes |
 | `src/config.ts` | Nombre, menú, descripciones y perfiles |
-| `content/blog/` | Entradas del blog en Markdown |
+| `newsletter/` | Entradas del blog en Markdown y sus imágenes |
 | `public/` | Imágenes e iconos |
 
 `sitemap-index.xml`, `robots.txt`, `rss.xml` y `llms.txt` se generan solos en cada publicación.
 
 ### Publicar una entrada
 
-Crea un archivo en `content/blog/`. Su nombre será la dirección: `mi-entrada.md` se publica en `/blog/mi-entrada/`.
-
-```markdown
----
-title: Título de la entrada
-description: Resumen de una frase para el listado, los buscadores y las redes.
-date: 2026-12-26
-author: Enrique Rodríguez Vela
-tags: [agentes, n8n]
-image: /blog-imagenes/mi-entrada.webp
-imageAlt: Descripción de la imagen
-draft: true
----
-
-Texto en Markdown.
-```
-
-| Campo | Obligatorio | Uso |
-|---|---|---|
-| `title`, `description`, `date` | Sí | Sin ellos la web no se compila y el error indica el archivo |
-| `author` | No | Por defecto, Enrique Rodríguez Vela |
-| `tags` | No | Lista de etiquetas |
-| `image`, `imageAlt` | No | Imagen de cabecera y de vista previa al compartir. El archivo va en `public/blog-imagenes/`, mejor a 1600 × 840 px. Van siempre juntos. Sin imagen, la portada es una tarjeta perforada con el título |
-| `draft` | No | Con `true`, la entrada solo se ve en local con `npm run dev` |
+Sube un archivo Markdown a la carpeta [`newsletter/`](newsletter). Las instrucciones están en su [README](newsletter/README.md).
 
 El listado, el sitemap, el RSS y `llms.txt` se actualizan solos. El RSS lleva el texto completo de cada entrada.
 
