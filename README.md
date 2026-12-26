@@ -9,7 +9,7 @@ Director de proyectos de IA y especialista en inteligencia artificial generativa
 - **Sobre mí**: del desarrollo de software a la inteligencia artificial.
 - **Inteligencia artificial**: especialidades, de la estrategia y los agentes a la IA local.
 - **Proyectos destacados**: Mara OS, [AgentDesk](https://github.com/enriquetecfan11/AgentDesk), [MeetFind](https://github.com/enriquetecfan11/MeetFind) y [Biavent](https://biavent.com).
-- **Automatización**: un flujo de n8n y cuatro tareas de ejemplo, con validación humana.
+- **Automatización**: arquitectura de orquestación de agentes y cuatro tareas de ejemplo, con supervisión humana.
 - **AI Lab**: modelos en local, homelab, agentes a prueba, Raspberry Pi y ESP32.
 - **Publicaciones**: selección de LinkedIn sobre IA.
 - **Stack**: tecnologías según su papel en un sistema de IA.

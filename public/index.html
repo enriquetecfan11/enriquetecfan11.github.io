@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <title>Enrique Rodríguez Vela</title>
-<meta name="claude:search" content="Portfolio personal de Enrique Rodríguez Vela, director de proyectos de IA y especialista en IA generativa. Incluye un rack interactivo simulado, especialidades de IA, los proyectos Mara OS, AgentDesk, MeetFind y Biavent, un flujo de n8n animado, ejemplos de tareas con validación humana, un AI Lab, publicaciones de LinkedIn, el stack y el contacto. Estética retro tecnológica en azul petróleo, crema y naranja.">
+<meta name="claude:search" content="Portfolio personal de Enrique Rodríguez Vela, director de proyectos de IA y especialista en IA generativa. Incluye un rack interactivo simulado, especialidades de IA, los proyectos Mara OS, AgentDesk, MeetFind y Biavent, una arquitectura animada de orquestación de agentes, ejemplos de tareas con validación humana, un AI Lab, publicaciones de LinkedIn, el stack y el contacto. Estética retro tecnológica en azul petróleo, crema y naranja.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Lidero proyectos de IA generativa: defino la estrategia, diseño la arquitectura y dirijo el desarrollo de agentes y automatizaciones que conectan modelos, herramientas, datos e infraestructura real.">
 <meta name="theme-color" content="#0c3540">
@@ -172,7 +172,11 @@ button:hover,.btn:hover{background:var(--ink);border-color:var(--ink);color:var(
 
 <style>
 #automatizacion{background:var(--deep)}
-#automatizacion .cert{font-size:16px}
+#automatizacion .note{font-size:15px}#automatizacion .cert{margin-top:26px;font-size:16px}
+.arq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px clamp(18px,2.4vw,32px);margin-top:30px}
+.arq div{border-top:3px solid var(--bone);padding-top:14px}.arq h3{margin:0;font-size:20px;line-height:1.2;font-weight:800}.arq p{margin-top:6px;color:var(--soft)}
+@media(max-width:900px){.arq{grid-template-columns:repeat(2,minmax(0,1fr))}#flow{max-width:460px;margin:auto}}
+@media(max-width:480px){.arq{grid-template-columns:minmax(0,1fr)}}
 #automatizacion .in>p{margin-top:14px;font-size:19px;max-width:40em}
 .canvas{margin-top:30px;border-radius:14px;background:var(--bg) radial-gradient(#2b5059 1.4px,transparent 1.5px) 0 0/22px 22px;padding:clamp(12px,2.4vw,30px)}
 #flow{display:block;width:100%;height:auto}
@@ -183,9 +187,16 @@ button:hover,.btn:hover{background:var(--ink);border-color:var(--ink);color:var(
 @media(prefers-reduced-motion:reduce){#flow .p{display:none}}
 #automatizacion .note{color:var(--soft)}
 </style>
-<section class="band" id="automatizacion"><div class="in"><h2>Automatización con agentes y n8n</h2>
-<p>Trabajo mucho con n8n. El agente es el centro: consulta un modelo, usa su memoria, llega a otras herramientas por MCP y actúa sobre los sistemas de la empresa.</p><p class="cert"><span class="tag">Certificación n8n Fundamentals</span></p>
-<div class="canvas"><svg id="flow" role="img" aria-label="Flujo de ejemplo: llega un mensaje, un agente de IA lo procesa con un modelo, memoria y herramientas MCP, y actúa sobre una API, una base de datos y la mensajería"></svg></div><p class="note" style="font-size:15px">Esquema de ejemplo, no una captura de un flujo real.</p>
+<section class="band" id="automatizacion"><div class="in"><h2>Orquestación de agentes y automatización inteligente</h2>
+<p>Diseño la arquitectura completa, no solo el flujo. Un orquestador planifica, reparte el trabajo entre agentes especializados y sabe cuándo necesita a una persona.</p>
+<div class="canvas"><svg id="flow" role="img" aria-label="Arquitectura de referencia: una petición llega a un orquestador central, que usa modelos y memoria, reparte el trabajo entre un agente de análisis, uno de contenido y uno de ejecución, y pide aprobación a una persona en las acciones sensibles. Los agentes llegan por MCP a herramientas, sistemas externos y datos. La observabilidad cubre todo el proceso"></svg></div><p class="note">Arquitectura de referencia.</p>
+<div class="arq">
+<div><h3>Multiagente</h3><p>Cada agente tiene un rol, sus herramientas y sus permisos.</p></div>
+<div><h3>Supervisión humana</h3><p>Las acciones sensibles se detienen hasta que alguien las aprueba.</p></div>
+<div><h3>Observabilidad</h3><p>Trazas, evaluación y costes de cada ejecución, para detectar fallos y mejorar.</p></div>
+<div><h3>Tecnología a medida</h3><p>Código, n8n o ambos, según lo que necesite cada sistema.</p></div>
+</div>
+<p class="cert"><span class="tag">Certificación n8n Fundamentals</span></p>
 <style>
 .ej{margin-top:clamp(44px,5vw,68px)}.ej h2{font-size:clamp(28px,3.4vw,38px)}
 .ej>p{margin-top:14px;font-size:19px;color:var(--soft);max-width:36em}
@@ -356,11 +367,25 @@ const cell=(x,y,w,h,f,t,u,c='')=>`<rect x="${x}" y="${y}" width="${w}" height="$
 const mara=()=>{const m=$('mara');m.setAttribute('viewBox',mq.matches?'0 0 320 448':'0 0 560 430');
 m.innerHTML=mq.matches?ln('M78 56V78H242V56M160 78V96M160 186V198M78 210V198H242V210M78 268V281H242V268M160 280V296M160 352V376')+cell(4,6,148,50,'#fff','Telegram')+cell(168,6,148,50,'#fff','Pantalla propia')+agent(50,94,220,90).replace('Agente IA','Mara OS').replace('Decide y actúa','Asistente')+cell(4,210,148,58,D,'Modelo','local o nube','ink')+cell(168,210,148,58,D,'Memoria','persistente','ink')+cell(50,294,220,58,D,'Herramientas','por MCP','ink')+cell(4,376,312,66,'#ff6242','AgentDesk','Tareas, agentes y aprobaciones'):ln('M135 66V112H280V150M425 66V112H280M280 240V282M92 306V282H468V306M280 282V306')+`<g><rect x="30" y="8" width="210" height="58" rx="10" fill="#fff"/><text x="135" y="44" font-size="19" font-weight="800" text-anchor="middle">Telegram</text><rect x="320" y="8" width="210" height="58" rx="10" fill="#fff"/><text x="425" y="44" font-size="19" font-weight="800" text-anchor="middle">Pantalla propia</text></g>`+agent(160,148,240,92).replace('Agente IA','Mara OS').replace('Decide y actúa','Asistente')+[['Modelo','local o nube',8],['Memoria','persistente',196],['Herramientas','por MCP',384]].map(([a,b,x])=>`<rect x="${x}" y="306" width="168" height="66" rx="10" fill="#12282e"/><text class="ink" x="${x+84}" y="335" font-size="19" font-weight="800" text-anchor="middle">${a}</text><text class="ink" x="${x+84}" y="358" font-size="16" text-anchor="middle">${b}</text>`).join('')+ln('M468 372V392')+`<rect x="8" y="388" width="544" height="42" rx="10" fill="#ff6242"/><text x="280" y="415" font-size="18" font-weight="800" text-anchor="middle">AgentDesk: tareas, agentes y aprobaciones</text>`};
 mara();mq.addEventListener('change',mara);
-const flow=()=>{const f=$('flow');if(mq.matches){f.setAttribute('viewBox','0 0 340 560');
-f.innerHTML=wire('M95 76V140')+wire('M22 210V348H52',.8)+wire('M22 210V432H52',1.1)+wire('M22 210V516H52',1.4)+box(4,6,206,70,'Llega un mensaje','Webhook','bolt')+agent(4,138,206,92)+box(232,104,104,44,'Modelo')+box(232,162,104,44,'Memoria')+box(232,220,104,44,'MCP')+dot('M221 126H232M210 184H232M221 242H232M221 126V242')+box(52,314,230,68,'Una API','CRM, ERP, web...','code')+box(52,398,230,68,'Base de datos','Guarda el resultado','db')+box(52,482,230,68,'Mensajería','Correo o Telegram','msg')}
-else{f.setAttribute('viewBox','0 0 1080 400');
-f.innerHTML=wire('M230 141H392')+wire('M632 141C740 141 720 51 830 51',.7)+wire('M632 141H830',.9)+wire('M632 141C740 141 720 231 830 231',1.1)+dot('M450 190C450 270 380 250 380 322M512 190V322M574 190C574 270 644 250 644 322')+box(10,104,220,74,'Llega un mensaje','Webhook','bolt')+agent(392,92,240,98)+box(326,322,108,48,'Modelo')+box(458,322,108,48,'Memoria')+box(590,322,108,48,'MCP')+box(830,14,240,74,'Una API','CRM, ERP, web...','code')+box(830,104,240,74,'Base de datos','Guarda el resultado','db')+box(830,194,240,74,'Mensajería','Correo o Telegram','msg')}};
-flow();mq.addEventListener('change',flow);
+const mini=(x,y,w,h,t,u)=>box(x,y,w,h,'','')+`<rect x="${x+12}" y="${y+h/2-15}" width="38" height="30" rx="6" fill="#12282e"/><circle cx="${x+24}" cy="${y+h/2-3}" r="3.5" fill="#ff6242"/><circle cx="${x+38}" cy="${y+h/2-3}" r="3.5" fill="#ff6242"/><path d="M${x+25} ${y+h/2+5}q6 4 12 0" stroke="#ff6242" stroke-width="2" fill="none"/><text x="${x+60}" y="${y+h/2-3}" font-size="17" font-weight="800">${t}</text><text x="${x+60}" y="${y+h/2+17}" font-size="15">${u}</text>`;
+const orq=(x,y,w,h)=>agent(x,y,w,h).replace('Agente IA','Orquestador').replace('Decide y actúa','Reparte y decide');
+const hum=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#12282e" stroke="#ff6242" stroke-width="3"/><circle cx="${x+30}" cy="${y+h/2-9}" r="8" fill="#ff6242"/><path d="M${x+14} ${y+h/2+18}a16 14 0 0 1 32 0z" fill="#ff6242"/><text x="${x+58}" y="${y+h/2-3}" font-size="17" font-weight="800" style="fill:#f3efe2">Supervisión humana</text><text x="${x+58}" y="${y+h/2+17}" font-size="15" style="fill:#f3efe2">Aprueba lo sensible</text>`;
+const obs=(x,y,w,h,t,u)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="none" stroke="#7d989b" stroke-width="3"/><path d="M${x+16} ${y+h/2}h12l7-13 10 26 8-13h12" fill="none" stroke="#ff6242" stroke-width="3.5" stroke-linejoin="round"/><text x="${x+82}" y="${y+h/2+(u?-3:6)}" font-size="17" font-weight="800" style="fill:#f3efe2">${t}</text>${u?`<text x="${x+82}" y="${y+h/2+17}" font-size="15" style="fill:#f3efe2">${u}</text>`:''}`;
+const mw=matchMedia('(max-width:900px)');
+const flow=()=>{const f=$('flow');if(mw.matches){f.setAttribute('viewBox','0 0 340 886');
+f.innerHTML=wire('M107 72V116')+dot('M222 138H240M222 188H240')+dot('M120 206V232')+wire('M22 200V338H48',.6)+wire('M22 200V410H48',.9)+wire('M22 200V482H48',1.2)+wire('M290 338H318V540',.3)+wire('M290 410H318V540',.7)+wire('M290 482H318V540',1)+wire('M22 580V628H48',.5)+wire('M22 580V700H48',.8)+wire('M22 580V772H48',1.1)
++box(4,6,206,66,'Petición','Correo, chat o API','bolt')+orq(4,116,218,92)+box(240,116,96,44,'Modelos')+box(240,166,96,44,'Memoria')+hum(48,232,288,60)
++mini(48,308,242,60,'Análisis','Busca y contrasta')+mini(48,380,242,60,'Contenido','Redacta y revisa')+mini(48,452,242,60,'Ejecución','Realiza la acción')
++cell(4,540,332,46,'#ff6242','MCP: una sola conexión para todo')
++box(48,598,288,60,'Herramientas','Búsqueda, cálculo, código','code')+box(48,670,288,60,'Sistemas externos','CRM, ERP, correo','msg')+box(48,742,288,60,'Datos','Documentos y bases','db')+obs(4,822,332,60,'Observabilidad','Trazas, evaluación, costes')}
+else{f.setAttribute('viewBox','0 0 1080 500');
+f.innerHTML=wire('M190 211H246')+dot('M306 76V162M416 76V162')+dot('M361 262V312')+wire('M476 211C516 211 500 97 546 97',.4)+wire('M476 211H546',.6)+wire('M476 211C516 211 500 325 546 325',.8)+wire('M740 97H792',1)+wire('M740 211H792',1.2)+wire('M740 325H792',1.4)+wire('M848 97H884',1.5)+wire('M848 211H884',1.7)+wire('M848 325H884',1.9)+dot('M100 248V424M361 376V424M643 362V424M820 362V424M978 362V424')
++box(6,174,184,74,'Petición','Correo o chat','bolt')+box(248,30,106,46,'Modelos')+box(366,30,110,46,'Memoria')+orq(246,162,230,98)+hum(238,312,246,64)
++mini(546,60,194,74,'Análisis','Busca y contrasta')+mini(546,174,194,74,'Contenido','Redacta y revisa')+mini(546,288,194,74,'Ejecución','Realiza la acción')
++`<rect x="792" y="60" width="56" height="302" rx="10" fill="#ff6242"/><text x="820" y="217" font-size="18" font-weight="800" text-anchor="middle">MCP</text>`
++box(884,60,190,74,'Herramientas','Código, cálculo','code')+box(884,174,190,74,'Sistemas','CRM, ERP, correo','msg')+box(884,288,190,74,'Datos','Documentos','db')
++`<text x="546" y="42" font-size="16" font-weight="600" style="fill:#f3efe2">Agentes especializados</text><text x="884" y="42" font-size="16" font-weight="600" style="fill:#f3efe2">Herramientas y sistemas</text>`+obs(6,424,1068,58,'Observabilidad: trazas, evaluación, costes y errores de todo el proceso')}};
+flow();mw.addEventListener('change',flow);
 
 const C={
 ayuda:()=>'whoami     quién soy\nia         mis especialidades\nproyectos  lo que he construido\nstack      con qué trabajo\nlab        en qué experimento\nfoco       qué me ocupa ahora\ncontacto   cómo escribirme\nclear      limpia la pantalla',
