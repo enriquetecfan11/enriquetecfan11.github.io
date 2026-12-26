@@ -1,4 +1,4 @@
-# Portfolio de Enrique Rodríguez
+# Portfolio de Enrique Rodríguez Vela
 
 Director de proyectos de IA y especialista en inteligencia artificial generativa. Este repositorio contiene mi web personal.
 
