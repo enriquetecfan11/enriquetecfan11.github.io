@@ -1,17 +1,28 @@
 ---
-title: Hola Mundo
-description: Bienvenido a mi blog.
-date: 2024-03-11
+title: "Hola mundo: estoy preparando una newsletter"
+description: Bienvenida al blog y a la newsletter sobre inteligencia artificial que estoy preparando.
+date: 2026-12-26
 ---
 
-¡Hola a todos! 
+Todo programador empieza por un «hola mundo». Este es el mío, y viene con una noticia: estoy preparando una newsletter sobre inteligencia artificial.
 
-Es un placer darles la bienvenida a mi nuevo blog personal, un espacio donde compartiré mi pasión por la tecnología, la programación y la inteligencia artificial. En este blog, espero ofrecer contenido interesante y útil sobre diversos temas relacionados con la tecnología y mi experiencia en el campo.
+Soy Enrique. Empecé desarrollando software y hoy dirijo proyectos de IA. Por el camino pruebo muchas cosas: algunas funcionan, otras no, y de casi todas se aprende algo. Quiero contarlo por escrito, con más calma que en una publicación de LinkedIn.
 
-En este blog, exploraremos juntos las últimas tendencias en el mundo de la tecnología, desde avances en inteligencia artificial hasta nuevos desarrollos en programación y hardware. También compartiré consejos y trucos que he aprendido a lo largo de mi carrera como desarrollador de software y hardware, así como reflexiones personales sobre el impacto de la tecnología en nuestra sociedad.
+## De qué voy a escribir
 
-Estoy emocionado de comenzar esta nueva aventura y de conectar con una comunidad apasionada por la tecnología como tú. Espero que este blog se convierta en un lugar de inspiración, aprendizaje y debate para todos nosotros.
+- **Agentes de IA:** cómo pasar de una IA que responde a una que termina el trabajo, y cuándo tiene que decidir una persona.
+- **Automatización:** n8n, API y MCP para conectar la IA con las herramientas de cada día.
+- **IA en local:** modelos que se ejecutan en tu propio equipo y lo que aprendo en mi homelab.
+- **Mis proyectos:** cómo construyo Mara OS, AgentDesk o MeetFind, también lo que sale mal.
 
-¡Gracias por acompañarme en este viaje! Espero que disfruten del contenido que tengo preparado para ustedes. No duden en dejar sus comentarios y sugerencias, ¡su opinión es muy importante para mí!
+## Cuándo empieza
 
-¡Hasta pronto!
+Todavía no hay fecha ni formulario de suscripción. Lo anunciaré aquí cuando esté lista.
+
+Mientras tanto, puedes seguir el blog por [RSS](/rss.xml) o leerme en [LinkedIn](https://www.linkedin.com/in/enrique-rodriguez-vela/).
+
+## ¿Qué te gustaría leer?
+
+Si hay un tema de IA que te interesa o un problema que no consigues resolver, [escríbeme](/#contacto). Me ayudará a decidir por dónde empezar.
+
+Gracias por estar aquí desde el principio.
