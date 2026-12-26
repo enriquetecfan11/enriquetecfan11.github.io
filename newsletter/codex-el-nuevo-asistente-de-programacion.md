@@ -1,9 +1,9 @@
 ---
-title: "Codex: el nuevo asistente de programación de que revoluciona el desarrollo de software"
+title: "Codex: el nuevo asistente de programación que revoluciona el desarrollo de software"
 description: "Qué es Codex, el asistente de programación en la nube de OpenAI capaz de escribir, probar, corregir y entregar código de forma autónoma."
 date: 2025-05-19
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, openai, programacion]
+tags: [openai, programación]
 draft: false
 ---
 

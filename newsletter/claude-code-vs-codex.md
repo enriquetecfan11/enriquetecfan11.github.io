@@ -3,7 +3,7 @@ title: "Claude Code vs. Codex: la guía definitiva para desarrolladores"
 description: "Comparativa práctica entre Claude Code y Codex: diferencias de estilo, rendimiento, ecosistema y precio para elegir agente de programación."
 date: 2026-03-11
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, claude, programacion]
+tags: [claude, programación]
 draft: false
 ---
 
@@ -27,7 +27,7 @@ Otro punto relevante es el estilo de interacción. Muchos desarrolladores descri
 
 En la práctica, esta diferencia puede reducirse si el desarrollador define instrucciones claras para el agente. Archivos de configuración, documentación del proyecto o instrucciones detalladas pueden guiar tanto a Claude como a Codex para trabajar de manera muy similar.
 
-![Contenido del artículo](claude-code-vs-codex-1.jpg)
+![Los iconos de ChatGPT Codex y Claude Code, enfrentados](claude-code-vs-codex-1.jpg)
 
 ### Caso práctico: construcción de un pipeline RAG
 
@@ -43,7 +43,7 @@ Estas decisiones influyen en el comportamiento del sistema. El enfoque de Claude
 
 En cuanto a resultados, ambos pipelines fueron capaces de responder preguntas correctamente en una proporción similar. En pruebas comparativas, Claude obtuvo una ligera ventaja en número total de respuestas correctas, aunque muchas de las evaluaciones terminaron en empate. Esto sugiere que las diferencias prácticas entre ambos agentes pueden ser menores de lo que indican algunos debates en la comunidad.
 
-![Contenido del artículo](claude-code-vs-codex-2.png)
+![Esquema de un pipeline RAG: la pregunta pasa por un buscador que consulta la base vectorial, y el modelo responde con sus fuentes](claude-code-vs-codex-2.png)
 
 ### Ecosistema, precio y experiencia de uso
 

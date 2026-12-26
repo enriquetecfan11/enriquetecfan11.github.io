@@ -1,9 +1,9 @@
 ---
-title: "Mantente al día con la IA | Edición CES 2025 | 13/01/2025"
+title: "CES 2025: lo más destacado en inteligencia artificial"
 description: "Lo más destacado del CES 2025 en inteligencia artificial, automatización y productos que anticipan cómo usaremos la tecnología este año."
 date: 2025-01-13
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, ces, tendencias]
+tags: [ces, tendencias]
 draft: false
 ---
 
@@ -28,5 +28,3 @@ La tecnología ha iniciado el 2025 con fuerza gracias al **CES (Consumer Electro
 ### Reflexiones sobre el CES 2025
 
 El CES 2025 ha reafirmado que la inteligencia artificial no solo está destinada a la automatización y productividad empresarial, sino que está transformando el entretenimiento, el cuidado de la salud y la experiencia en el hogar. Este tipo de eventos marcan la pauta de lo que veremos implementado en nuestras vidas durante los próximos años.
-
-**¡Nos vemos la próxima semana con más novedades del mundo de la inteligencia artificial!**

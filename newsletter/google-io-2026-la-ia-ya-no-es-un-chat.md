@@ -3,7 +3,7 @@ title: "Google I/O 2026: La IA ya no es un chat"
 description: "Resumen del Google I/O 2026, donde la IA dejó de presentarse como un chat para convertirse en agentes autónomos integrados en el sistema."
 date: 2026-05-20
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, google, agentes]
+tags: [google, agentes]
 draft: false
 ---
 

@@ -3,7 +3,7 @@ title: "Google vs OpenAI: La nueva batalla por el liderazgo en imágenes generad
 description: "Comparativa entre Gemini 2.0 Flash y GPT-4o en generación de imágenes, con sus enfoques, fortalezas y limitaciones para elegir el modelo adecuado."
 date: 2025-03-31
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, imagenes, google]
+tags: [imágenes, google]
 draft: false
 ---
 

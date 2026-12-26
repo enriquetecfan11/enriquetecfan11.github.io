@@ -3,7 +3,7 @@ title: "6 noticias de IA que no te quieres perder esta semana"
 description: "Seis noticias de IA de la semana: Claude 4, el primer dispositivo físico de OpenAI, Gemma 3n, DevStral, GitHub Copilot Agent y Google Veo 3."
 date: 2025-05-26
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, noticias, modelos]
+tags: [noticias, modelos]
 draft: false
 ---
 

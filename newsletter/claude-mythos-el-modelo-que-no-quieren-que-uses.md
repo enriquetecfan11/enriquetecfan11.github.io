@@ -3,7 +3,7 @@ title: "Claude Mythos: el modelo que no quieren que uses"
 description: "Qué es Claude Mythos, por qué Anthropic limita su acceso y qué implica su capacidad para desarrolladores, empresas y ciberseguridad."
 date: 2026-04-11
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, anthropic, ciberseguridad]
+tags: [anthropic, ciberseguridad]
 draft: false
 ---
 

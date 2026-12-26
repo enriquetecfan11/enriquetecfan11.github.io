@@ -1,9 +1,9 @@
 ---
-title: "🚀 Navegadores con IA: La Clave para la Productividad Empresarial - Mantente al dia con la IA 11/11/2024"
+title: "Navegadores con IA: la clave para la productividad empresarial"
 description: "Cómo los navegadores con IA, como Copilot en Edge, Perplexity y ChatGPT Search, pueden mejorar la productividad de las empresas."
 date: 2024-11-11
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, navegadores, productividad]
+tags: [navegadores, productividad]
 draft: false
 ---
 
@@ -34,4 +34,4 @@ Estos navegadores simplifican procesos y mejoran la eficiencia, proporcionando u
 
 ### 🚀 ¡Activa el Futuro de Tu Empresa!
 
-¡Transforma la productividad de tu equipo hoy mismo! Cuéntanos en los comentarios qué herramienta te emociona más y comparte este post para que otros también descubran el futuro del trabajo con IA.
+¡Transforma la productividad de tu equipo hoy mismo!

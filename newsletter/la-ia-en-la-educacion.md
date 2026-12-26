@@ -1,9 +1,9 @@
 ---
-title: "La IA en la educación: ¿una revolución o un desafío? - 24/02/2025"
+title: "La IA en la educación: ¿una revolución o un desafío?"
 description: "Cómo estudiantes, profesores y familias usan ya la IA en la educación en España y qué retos plantea integrarla de forma ética y eficaz."
 date: 2025-02-24
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, educacion, etica]
+tags: [educación, ética]
 draft: false
 ---
 
@@ -50,5 +50,3 @@ Sin embargo, su implementación debe ser cuidadosa y ética. Si no tomamos las m
 ### Ahora te toca a ti
 
 ¿Crees que la IA está mejorando la educación o estamos creando una dependencia peligrosa? ¿Cómo debería regularse su uso en las aulas?
-
-Déjanos tu opinión en los comentarios y comparte este post con alguien a quien le interese el tema. Vamos a abrir el debate

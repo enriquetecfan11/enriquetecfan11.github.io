@@ -3,6 +3,7 @@ import { NAME, MENU } from "../config";
 const path = Astro.url.pathname;
 const home = path === "/";
 const inBlog = path.startsWith("/blog");
+const to = (href: string) => (home ? href.replace("/#", "#") : href);
 ---
 
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -10,22 +11,41 @@ const inBlog = path.startsWith("/blog");
   {home
     ? <button id="user" type="button" title="Abrir terminal">{NAME}</button>
     : <a id="user" href="/">{NAME}</a>}
-  <button id="burger" type="button" aria-expanded="false" aria-controls="links">Menú</button>
+  <button id="burger" type="button" aria-expanded="false" aria-controls="links"><span class="rayas" aria-hidden="true"></span>Menú</button>
   <div id="links">
-    {MENU.map(([text, href]) => (
-      <a
-        href={home ? href.replace("/#", "#") : href}
-        aria-current={inBlog && href === "/blog/" ? "true" : undefined}
-      >{text}</a>
+    {MENU.map(({ text, href, near, items }) => items ? (
+      <div class="grupo">
+        <button class="op" type="button" aria-expanded="false" aria-controls="especialidades">{text}<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" /></svg></button>
+        <div class="submenu" id="especialidades"><div>{items.map(([name, url]) => <a href={to(url)}>{name}</a>)}</div></div>
+      </div>
+    ) : (
+      <a class="op" href={to(href!)} data-near={near} aria-current={inBlog && href === "/blog/" ? "true" : undefined}>{text}</a>
     ))}
+    <a class="btn main" href={to("/#contacto")}>Hablemos</a>
   </div>
 </nav></header>
 <script is:inline>
 {
-const l=document.getElementById('links'),b=document.getElementById('burger');
-const menu=o=>{l.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+const nav=document.querySelector('.top'),l=document.getElementById('links'),b=document.getElementById('burger'),g=l.querySelector('.grupo'),gb=g.querySelector('button');
+const menu=o=>{l.classList.toggle('open',o);b.setAttribute('aria-expanded',o);if(!o)sub(false)};
+const sub=o=>{g.classList.toggle('open',o);gb.setAttribute('aria-expanded',o)};
 b.onclick=()=>menu(!l.classList.contains('open'));
-l.onclick=e=>{if(e.target.matches('a'))menu(false)};
-addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){menu(false);b.focus()}});
+gb.onclick=()=>sub(!g.classList.contains('open'));
+l.addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
+document.addEventListener('click',e=>{if(!g.contains(e.target))sub(false);if(!nav.contains(e.target))menu(false)});
+g.addEventListener('focusout',e=>{if(e.relatedTarget&&!g.contains(e.relatedTarget))sub(false)});
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(g.classList.contains('open')){sub(false);gb.focus()}else if(l.classList.contains('open')){menu(false);b.focus()}});
+// En la portada, marca la opción de la sección que se está leyendo.
+document.addEventListener('DOMContentLoaded',()=>{
+const secs=[...document.querySelectorAll('main>section[id]')],links=[...l.querySelectorAll('a')];
+if(location.pathname==='/'&&secs.length){
+let now;const mark=()=>{const y=innerHeight*.4;let s=secs[0];for(const x of secs)if(x.getBoundingClientRect().top<=y)s=x;
+if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)s=secs[secs.length-1];if(s.id===now)return;now=s.id;
+for(const a of links){a.getAttribute('href')==='#'+now?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current');a.classList.toggle('on',a.dataset.near===now)}
+gb.classList.toggle('on',!!g.querySelector('[aria-current]'))};
+let w;const ask=()=>{w??=requestAnimationFrame(()=>{w=null;mark()})};
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);addEventListener('load',mark);
+}
+});
 }
 </script>

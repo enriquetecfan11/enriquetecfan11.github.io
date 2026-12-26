@@ -3,7 +3,7 @@ title: "IA en la Fórmula 1: el copiloto invisible que lo cambia todo"
 description: "Cómo la inteligencia artificial se ha convertido en un copiloto invisible en la Fórmula 1, de las decisiones en tiempo real a la experiencia del fan."
 date: 2025-06-25
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, formula-1, datos]
+tags: [fórmula 1, datos]
 draft: false
 ---
 
@@ -37,7 +37,7 @@ Cada equipo cuenta hoy con un "gemelo digital" de su monoplaza: una réplica vir
 
 Esto reduce la necesidad de pruebas físicas, ahorra millones y permite ensayar lo impensable en pista.
 
-![Contenido del artículo](ia-en-la-formula-1-1.png)
+![Ilustración de un monoplaza de Fórmula 1 a gran velocidad entre luces de neón](ia-en-la-formula-1-1.png)
 
 ### Una experiencia más rica para el fan
 

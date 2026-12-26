@@ -3,7 +3,7 @@ title: "Perplexity Labs: el asistente de proyectos"
 description: "Qué es Perplexity Labs, qué puede crear y por qué convierte a Perplexity en un asistente capaz de llevar un proyecto del prompt al producto."
 date: 2025-07-07
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, perplexity, productividad]
+tags: [perplexity, productividad]
 draft: false
 ---
 

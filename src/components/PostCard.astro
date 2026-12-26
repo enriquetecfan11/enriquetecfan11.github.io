@@ -6,7 +6,7 @@ const { post, featured = false, level = "h3" } = Astro.props;
 const Title = level;
 ---
 
-<article class={featured ? "ficha principal" : "ficha"}>
+<article class={featured ? "ficha principal" : "ficha"} data-temas={featured ? undefined : post.tags.join("|")}>
   <Cover post={post} eager={featured} />
   <div class="ficha-texto">
     <p class="dato"><time datetime={isoDate(post.date)}>{formatDate(post.date)}</time><span>{post.minutes} min de lectura</span></p>

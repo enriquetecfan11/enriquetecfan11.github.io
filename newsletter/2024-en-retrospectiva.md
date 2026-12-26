@@ -1,9 +1,9 @@
 ---
-title: "2024 en retrospectiva: Un año que cambió el rumbo de la inteligencia artificial - 30/12/2024 - Mantente al día con la IA"
+title: "2024 en retrospectiva: un año que cambió el rumbo de la inteligencia artificial"
 description: "Repaso de los momentos clave de la inteligencia artificial en 2024, desde Gemini 2.0 y la alianza de Amazon con Anthropic hasta los agentes y O3."
 date: 2024-12-30
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, tendencias, retrospectiva]
+tags: [tendencias, retrospectiva]
 draft: false
 ---
 
@@ -41,4 +41,4 @@ El 2024 también marcó un hito en la creatividad visual con el lanzamiento de F
 
 Mientras cerramos el capítulo de 2024, es momento de mirar hacia adelante con optimismo y ambición. Este año nos recordó que la inteligencia artificial no solo transforma tecnologías, sino también vidas, industrias y nuestra manera de entender el mundo. De cara a 2025, renovemos nuestro compromiso con una IA responsable, ética y centrada en el bienestar de todos.
 
-¿Cuáles son tus sueños y expectativas para 2025? ¡Comparte tu visión en los comentarios y acompáñanos en este emocionante viaje hacia un futuro impulsado por la innovación!
+¿Cuáles son tus sueños y expectativas para 2025? Acompáñanos en este emocionante viaje hacia un futuro impulsado por la innovación.

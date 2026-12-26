@@ -9,14 +9,18 @@ export const BLOG_DESCRIPTION =
 export const GITHUB = "https://github.com/enriquetecfan11";
 export const LINKEDIN = "https://www.linkedin.com/in/enrique-rodriguez-vela/";
 
-export const MENU = [
-  ["Sobre mí", "/#sobre"],
-  ["IA", "/#ia"],
-  ["Proyectos", "/#proyectos"],
-  ["Automatización", "/#automatizacion"],
-  ["AI Lab", "/#lab"],
-  ["Publicaciones", "/#publicaciones"],
-  ["Stack", "/#stack"],
-  ["Blog", "/blog/"],
-  ["Contacto", "/#contacto"],
+// Menú principal. «near» marca la opción como activa cuando se lee otra sección relacionada.
+export const MENU: { text: string; href?: string; near?: string; items?: [string, string][] }[] = [
+  { text: "Sobre mí", href: "/#sobre" },
+  {
+    text: "Especialidades",
+    items: [
+      ["IA", "/#ia"],
+      ["Automatización", "/#automatizacion"],
+      ["Stack", "/#stack"],
+    ],
+  },
+  { text: "Proyectos", href: "/#proyectos" },
+  { text: "AI Lab", href: "/#lab" },
+  { text: "Blog", href: "/blog/", near: "publicaciones" },
 ];

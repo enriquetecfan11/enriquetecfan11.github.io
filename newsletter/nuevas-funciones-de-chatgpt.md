@@ -1,9 +1,9 @@
 ---
-title: "🧠 Las nuevas funciones de ChatGPT que están cambiando las reglas del juego"
+title: "Las nuevas funciones de ChatGPT que están cambiando las reglas del juego"
 description: "Repaso de las nuevas funciones de ChatGPT para perfiles técnicos y creativos, desde Canvas y la descarga de código hasta la voz y la elección de modelo."
 date: 2025-06-16
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, openai, chatgpt]
+tags: [openai, chatgpt]
 draft: false
 ---
 

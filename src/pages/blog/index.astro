@@ -5,10 +5,17 @@ import Footer from "../../components/Footer.astro";
 import Printer from "../../components/Printer.astro";
 import PostCard from "../../components/PostCard.astro";
 import { NAME, NEWSLETTER, BLOG_DESCRIPTION, LINKEDIN } from "../../config";
-import { posts } from "../../lib/posts";
+import { posts, isoDate } from "../../lib/posts";
 import { person, website, blog, breadcrumbs } from "../../lib/schema";
 const site = Astro.site!;
 const [latest, ...older] = posts;
+const recent = older.slice(0, 6);
+const archive = older.slice(6);
+const years = [...new Set(archive.map((p) => p.date.getUTCFullYear()))];
+// Filtros: los temas que se repiten en al menos tres entradas.
+const count = new Map<string, number>();
+older.forEach((p) => p.tags.forEach((tag) => count.set(tag, (count.get(tag) ?? 0) + 1)));
+const topics = [...count].filter(([, n]) => n > 2).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 8);
 const schema = [
   website(site),
   person(site),
@@ -23,7 +30,7 @@ const schema = [
       <div class="lema">
         <h1>{NEWSLETTER}</h1>
         <p>Mi newsletter sobre agentes, automatización y modelos en local. De momento, se lee aquí, en el blog.</p>
-        <p class="seguir">Síguelo por <a href="/rss.xml">RSS</a> o en <a href={LINKEDIN}>LinkedIn</a></p>
+        <p class="seguir">Síguela por <a href="/rss.xml">RSS</a> o en <a href={LINKEDIN}>LinkedIn</a>, donde también <a href="/#publicaciones">publico sobre IA</a></p>
       </div>
       <Printer />
     </div></section>
@@ -31,11 +38,48 @@ const schema = [
       {latest && <PostCard post={latest} featured level="h2" />}
       {older.length > 0 && (
         <Fragment>
-          <h2 class="anteriores">Publicaciones anteriores</h2>
-          <div class={`rejilla n${Math.min(older.length, 3)}`}>{older.map((post) => <PostCard post={post} />)}</div>
+          <div class="barra">
+            <h2>Ediciones anteriores</h2>
+            {topics.length > 1 && (
+              <div class="filtros" role="group" aria-label="Filtrar por tema" hidden>
+                <button type="button" aria-pressed="true" data-tema="">Todas</button>
+                {topics.map(([tag]) => <button type="button" aria-pressed="false" data-tema={tag}>{tag}</button>)}
+              </div>
+            )}
+          </div>
+          <p class="sr" aria-live="polite" id="aviso"></p>
+          <div class={`rejilla n${Math.min(recent.length, 3)}`}>{recent.map((post) => <PostCard post={post} />)}</div>
+          {years.map((year) => (
+            <section class="anio">
+              <h3>{year}</h3>
+              <ul>
+                {archive.filter((p) => p.date.getUTCFullYear() === year).map((p) => (
+                  <li data-temas={p.tags.join("|")}>
+                    <time datetime={isoDate(p.date)}>{p.date.toLocaleDateString("es-ES", { day: "numeric", month: "short", timeZone: "UTC" })}</time>
+                    <a href={`/blog/${p.slug}/`}>{p.title}</a>
+                    <span>{p.minutes} min</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
         </Fragment>
       )}
     </div></section>
   </main>
   <Footer />
+  <script is:inline>
+  {
+  const f=document.querySelector('.filtros');
+  if(f){
+  const items=[...document.querySelectorAll('[data-temas]')],bs=[...f.children],q=new URLSearchParams(location.search);
+  const show=t=>{let n=0;items.forEach(i=>{const ok=!t||i.dataset.temas.split('|').includes(t);i.hidden=!ok;n+=ok});
+  bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.tema===t));
+  document.querySelectorAll('.anio,.rejilla').forEach(s=>s.hidden=!s.querySelector('[data-temas]:not([hidden])'));return n};
+  f.hidden=false;
+  f.onclick=e=>{const b=e.target.closest('button');if(!b)return;const t=b.dataset.tema,n=show(t);document.getElementById('aviso').textContent=n+' ediciones';
+  history.replaceState(null,'',t?'?tema='+encodeURIComponent(t):location.pathname)};
+  const t=q.get('tema');if(bs.some(b=>t&&b.dataset.tema===t))show(t);
+  }}
+  </script>
 </Layout>

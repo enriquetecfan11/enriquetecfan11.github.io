@@ -3,7 +3,7 @@ title: "IA que habla, actúa y decide: las 5 claves de la semana"
 description: "Las cinco claves de la semana en IA: los agentes de Mistral, la voz de Claude, Perplexity Labs, Flux.1 Kontext y el navegador Opera Neon."
 date: 2025-06-02
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, agentes, noticias]
+tags: [agentes, noticias]
 draft: false
 ---
 
@@ -17,7 +17,7 @@ Después de meses enfocados en modelos potentes, Mistral da el salto a los **age
 
 ¿Por qué importa esto? Porque marca el paso de la IA *pasiva* a la IA *activa*: no esperas a que te responda, sino que hace cosas por ti. Desde tareas técnicas hasta flujos automatizados.
 
-📌 [Leer más en VentureBeat](https://venturebeat.com/ai/mistral-launches-api-for-building-ai-agents-that-run-python-generate-images-perform-rag-and-more/?utm_source=chatgpt.com)
+📌 [Leer más en VentureBeat](https://venturebeat.com/ai/mistral-launches-api-for-building-ai-agents-that-run-python-generate-images-perform-rag-and-more/)
 
 ### 2. Claude habla (y te escucha)
 
@@ -25,7 +25,7 @@ Anthropic ha activado el modo de voz en su app móvil de Claude, y funciona como
 
 Este paso refuerza la idea de que la IA no solo nos ayuda a *pensar* más rápido, sino también a *comunicarnos* de forma más intuitiva. Hablar, al final, es más natural que teclear.
 
-📌 [Más info en Anthropic](https://support.anthropic.com/en/articles/11101966-using-voice-mode-on-claude-mobile-apps?utm_source=chatgpt.com)
+📌 [Más info en Anthropic](https://support.anthropic.com/en/articles/11101966-using-voice-mode-on-claude-mobile-apps)
 
 ### 3. Perplexity Labs: del prompt al producto en 10 minutos
 
@@ -33,7 +33,7 @@ Perplexity lanza **Labs**, su laboratorio de herramientas para usuarios Pro. La 
 
 Todo esto ocurre gracias a un *stack* de agentes que buscan información, analizan datos, ejecutan código y presentan los resultados visualmente. En menos de 10 minutos. ¿Investigación acelerada? No. Es *investigación asistida* y bien presentada.
 
-📌 [TechCrunch lo cuenta así](https://techcrunch.com/2025/05/29/perplexitys-new-tool-can-generate-spreadsheets-dashboards-and-more/?utm_source=chatgpt.com)
+📌 [TechCrunch lo cuenta así](https://techcrunch.com/2025/05/29/perplexitys-new-tool-can-generate-spreadsheets-dashboards-and-more/)
 
 ### 4. Flux.1 Kontext: edición de imágenes con contexto
 
@@ -41,7 +41,7 @@ Black Forest Labs ha lanzado un nuevo modelo de edición visual que permite algo
 
 Esto abre la puerta a workflows más coherentes y creativos. Puedes tomar una imagen, modificarla con texto o ajustarla según otra imagen de referencia, manteniendo estilo y contexto. Ideal para diseño, branding, producto y más.
 
-📌 [Ver más en](https://bfl.ai/announcements/flux-1-kontext?utm_source=chatgpt.com) [BFL.ai](http://BFL.ai)
+📌 [Ver más en](https://bfl.ai/announcements/flux-1-kontext) [BFL.ai](http://BFL.ai)
 
 ### 5. Opera Neon: el navegador que ya no te necesita (tanto)
 
@@ -49,6 +49,6 @@ Opera acaba de presentar *Neon*, un navegador descrito como “agentic”. ¿Qu�
 
 Una experiencia que combina Chatbot + Automatización + Navegación, con privacidad y control local. Suena como el futuro… y ya está disponible en forma preliminar.
 
-📌 [The Verge lo explica aquí](https://www.theverge.com/news/675406/opera-neon-ai-agentic-browser-chat-do-make-launch-release-date?utm_source=chatgpt.com)
+📌 [The Verge lo explica aquí](https://www.theverge.com/news/675406/opera-neon-ai-agentic-browser-chat-do-make-launch-release-date)
 
 Las piezas empiezan a encajar: cada vez más herramientas hablan entre sí, ejecutan acciones y entienden el entorno. Ya no se trata de modelos aislados, sino de sistemas que colaboran para darte resultados, no solo respuestas.

@@ -1,9 +1,9 @@
 ---
-title: "La IA en los videojuegos: Éxito rápido o trampa peligrosa?"
+title: "La IA en los videojuegos: ¿éxito rápido o trampa peligrosa?"
 description: "Cómo la IA está transformando el desarrollo de videojuegos y si ese éxito rápido puede convertirse en una trampa para estudios y jugadores."
 date: 2025-03-10
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, videojuegos, desarrollo]
+tags: [videojuegos, desarrollo]
 draft: false
 ---
 

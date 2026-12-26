@@ -3,7 +3,7 @@ title: "Agentes de IA: ¿Estamos listos para trabajar con ellos?"
 description: "Qué son los agentes de IA, cómo se usan en las empresas y qué desafíos éticos plantean antes de delegarles trabajo real."
 date: 2025-05-12
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, agentes, empresas]
+tags: [agentes, empresas]
 draft: false
 ---
 

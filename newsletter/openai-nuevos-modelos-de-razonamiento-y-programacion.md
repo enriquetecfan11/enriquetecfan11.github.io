@@ -3,7 +3,7 @@ title: "OpenAI revoluciona la IA: Nuevos modelos de razonamiento y programación
 description: "Resumen de los nuevos modelos de OpenAI: o3 y o4-mini para razonamiento y la generación GPT-4.1, pensada para más contexto y programación."
 date: 2025-04-21
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, openai, razonamiento]
+tags: [openai, razonamiento]
 draft: false
 ---
 

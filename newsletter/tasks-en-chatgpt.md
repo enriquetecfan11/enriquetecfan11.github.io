@@ -1,9 +1,9 @@
 ---
-title: "“Tasks” en ChatGPT | Mantente al dia con la IA | 20-01-2025"
+title: "Tasks en ChatGPT: recordatorios y tareas desde la conversación"
 description: "Qué es Tasks en ChatGPT y cómo permite programar recordatorios y tareas desde la conversación para organizar mejor el día a día."
 date: 2025-01-20
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, chatgpt, productividad]
+tags: [chatgpt, productividad]
 draft: false
 ---
 
@@ -35,4 +35,4 @@ Esta herramienta no solo es útil a nivel personal, sino que también tiene un g
 
 “Tasks” es una prueba más de cómo la inteligencia artificial está integrándose cada vez más en nuestras vidas, ayudándonos a optimizar tiempo y recursos. Aunque en esta etapa beta está limitada a 10 tareas activas, su funcionalidad promete expandirse en el futuro, ofreciendo más capacidades personalizables.
 
-💬 **¿Qué te parece esta nueva función?** ¿Ya estás imaginando cómo podría facilitar tu día a día o tu trabajo? ¡Cuéntanos en los comentarios cómo la usarías y comparte esta noticia con tus colegas o amigos apasionados por la IA! 😊
+💬 **¿Qué te parece esta nueva función?** ¿Ya estás imaginando cómo podría facilitar tu día a día o tu trabajo?

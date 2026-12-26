@@ -1,9 +1,9 @@
 ---
-title: "Mantente al dia con la IA - 04/11/2024"
+title: "Primera edición: OpenAI introduce el ajuste fino para GPT-4o"
 description: "Primera edición de la newsletter: presentación de Mantente al día con la IA y el ajuste fino de GPT-4o para personalizar el modelo."
 date: 2024-11-04
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, openai, gpt-4o]
+tags: [openai, gpt-4o]
 draft: false
 ---
 
@@ -28,7 +28,3 @@ El ajuste fino en GPT-4o permite personalizar el modelo con mayor precisión par
 - **Asistentes virtuales:** Esta tecnología permite crear chatbots y asistentes virtuales específicos para cada empresa, logrando interacciones más naturales y eficientes con los clientes.
 - **Análisis de datos:** Los modelos pueden ajustarse para interpretar datos de manera más eficaz en sectores como el financiero o el médico, brindando análisis más relevantes y específicos.
 - **Generación de contenido:** Con esta capacidad, las empresas pueden producir textos ajustados al estilo y tono de su marca, facilitando una comunicación coherente y profesional.
-
-¿Te ha parecido interesante este avance? ¡No olvides darle a "Me gusta" y compartirlo con otros entusiastas de la inteligencia artificial! Déjanos tus pensamientos en los comentarios y, si aún no lo has hecho, suscríbete para recibir la próxima entrega de Mantente al día con la IA.
-
-¡Nos leemos la semana que viene con más novedades!

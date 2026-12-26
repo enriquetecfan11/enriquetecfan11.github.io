@@ -1,9 +1,9 @@
 ---
-title: "🚀 Amazon revoluciona la IA para empresas con el lanzamiento de “Nova” - 9/12/2024"
+title: "Amazon revoluciona la IA para empresas con el lanzamiento de Nova"
 description: "Qué es Nova, la familia de modelos de IA de Amazon para empresas, qué la hace especial y qué implicaciones tiene para los negocios."
 date: 2024-12-09
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, amazon, empresas]
+tags: [amazon, empresas]
 draft: false
 ---
 

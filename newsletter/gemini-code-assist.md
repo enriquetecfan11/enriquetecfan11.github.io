@@ -3,7 +3,7 @@ title: "Gemini Code Assist: El nuevo ayudante de programación de Google"
 description: "Qué es Gemini Code Assist, qué puede hacer por los programadores, cómo cuida la seguridad y la privacidad y por qué merece la pena probarlo."
 date: 2025-04-28
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, google, programacion]
+tags: [google, programación]
 draft: false
 ---
 

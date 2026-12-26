@@ -1,9 +1,9 @@
 ---
-title: "Deep Research de OpenAI: El agente de IA que redefine la investigación en línea - 10/02/2025"
+title: "Deep Research de OpenAI: el agente de IA que redefine la investigación en línea"
 description: "Qué es Deep Research de OpenAI y por qué este agente, diseñado para investigar en profundidad, va más allá de la búsqueda tradicional."
 date: 2025-02-10
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, openai, agentes]
+tags: [openai, agentes]
 draft: false
 ---
 
@@ -11,7 +11,7 @@ La semana pasada OpenAI presentó **Deep Research**, una herramienta diseñada p
 
 ### Un paso más allá de la búsqueda tradicional
 
-En un artículo anterior de esta newsletter, exploramos el impacto de los **agentes de inteligencia artificial** y cómo están revolucionando la forma en que trabajamos. (Puedes leerlo aquí: [Los agentes de inteligencia artificial y su impacto](https://www.linkedin.com/pulse/los-agentes-de-inteligencia-artificial-y-su-impacto-rodriguez-vela-qmtse/?trackingId=X%2Blt%2FH8JRC%2BPPri3SGrfNQ%3D%3D&trk=article-ssr-frontend-pulse_little-text-block)).
+En un artículo anterior de esta newsletter, exploramos el impacto de los **agentes de inteligencia artificial** y cómo están revolucionando la forma en que trabajamos. (Puedes leerlo aquí: [Los agentes de inteligencia artificial y su impacto](/blog/agentes-de-ia-y-su-impacto-en-las-empresas/)).
 
 Deep Research es un claro ejemplo de cómo estos agentes evolucionan para realizar tareas cada vez más complejas y autónomas.
 
@@ -33,4 +33,4 @@ Si bien la herramienta ofrece un gran avance, no está exenta de críticas. Al i
 
 ## Reflexión final:
 
-> Deep Research representa una nueva era para la investigación basada en IA, donde los agentes de inteligencia artificial ya no solo responden preguntas, sino que generan conocimiento estructurado. Sin embargo, la verificación humana sigue siendo clave. ¿Usarías Deep Research en tu trabajo diario? ¡Cuéntanos en los comentarios!
+> Deep Research representa una nueva era para la investigación basada en IA, donde los agentes de inteligencia artificial ya no solo responden preguntas, sino que generan conocimiento estructurado. Sin embargo, la verificación humana sigue siendo clave. ¿Usarías Deep Research en tu trabajo diario?

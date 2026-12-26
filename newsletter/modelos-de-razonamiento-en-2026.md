@@ -1,9 +1,9 @@
 ---
-title: "🧠 Modelos de razonamiento en 2026: la nueva base de la IA"
+title: "Modelos de razonamiento en 2026: la nueva base de la IA"
 description: "Qué son los modelos de razonamiento, cómo piensan paso a paso y por qué se han convertido en la nueva base de la inteligencia artificial en 2026."
 date: 2026-02-23
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, razonamiento, llm]
+tags: [razonamiento, llm]
 draft: false
 ---
 
@@ -236,6 +236,4 @@ Y la pregunta ahora es:
 
 ---
 
-Si te interesa este tipo de análisis práctico sobre hacia dónde va la IA, compártelo, comenta qué modelo estás probando y guarda este artículo para revisarlo cuando montes tu próximo stack.
-
-Nos leemos en la próxima edición de **Mantente al día con la IA** 🚀
+Guarda este artículo para revisarlo cuando montes tu próximo stack.

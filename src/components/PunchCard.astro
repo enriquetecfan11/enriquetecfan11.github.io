@@ -2,20 +2,19 @@
 // Portada para las entradas sin imagen: una tarjeta perforada con el título codificado.
 // Cada columna es una letra (8 bits), así que cada entrada tiene la suya.
 export interface Props { title: string }
-const plain = Astro.props.title.normalize("NFD").replace(/[^\x20-\x7e]/g, "").toUpperCase();
+const plain = Astro.props.title.normalize("NFD").replace(/[^\x20-\x7e]/g, "").trim().toUpperCase();
 const chars = [...plain.slice(0, 26).padEnd(26)];
+const at = [...Array(26 * 8).keys()].map((i) => ({
+  on: chars[i >> 3] !== " " && (chars[i >> 3].charCodeAt(0) >> (i & 7)) & 1,
+  d: `M${(74 + (i >> 3) * 17.6).toFixed(1)} ${88 + (i & 7) * 20}h8v14h-8z`,
+}));
+const path = (on: boolean) => at.filter((h) => !!h.on === on).map((h) => h.d).join("");
 ---
 
 <svg class="tarjeta" viewBox="0 0 600 315" aria-hidden="true">
-  <rect width="600" height="315" fill="#2b5059" />
+  <path d="M0 0h600v315H0z" fill="#2b5059" />
   <path d="M48 52h470l34 34v186H48z" fill="#04151a" />
   <path d="M48 42h470l34 34v186H48z" fill="#e9e3d0" />
-  {chars.map((char, x) => (
-    <Fragment>
-      <text x={78 + x * 17.6} y="72" text-anchor="middle" font-family="Chivo Mono,monospace" font-weight="600" font-size="15" fill="#12282e">{char}</text>
-      {Array.from({ length: 8 }, (_, bit) => (
-        <rect x={74 + x * 17.6} y={88 + bit * 20} width="8" height="14" rx="1.5" fill={char !== " " && (char.charCodeAt(0) >> bit) & 1 ? "#ff6242" : "#d8d0ba"} />
-      ))}
-    </Fragment>
-  ))}
+  <text x={chars.map((_, i) => (78 + i * 17.6).toFixed(1)).join(" ")} y="72" text-anchor="middle" font-family="Chivo Mono,monospace" font-weight="600" font-size="15" fill="#12282e" style="white-space:pre">{chars.join("")}</text>
+  <path d={path(false)} fill="#d8d0ba" /><path d={path(true)} fill="#ff6242" />
 </svg>

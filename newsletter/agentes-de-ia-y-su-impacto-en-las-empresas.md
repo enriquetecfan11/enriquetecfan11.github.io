@@ -1,9 +1,9 @@
 ---
-title: "Los Agentes de Inteligencia Artificial y su impacto en las empresas - 2/12/2024"
+title: "Los agentes de inteligencia artificial y su impacto en las empresas"
 description: "Qué son los agentes de inteligencia artificial y cómo pueden trabajar junto a las personas para automatizar tareas y acelerar decisiones en las empresas."
 date: 2024-12-02
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, agentes, empresas]
+tags: [agentes, empresas]
 draft: false
 ---
 
@@ -23,7 +23,7 @@ Los agentes de IA están revolucionando el soporte al cliente. Empresas como Ama
 
 Dentro de las empresas, estos agentes optimizan tareas repetitivas como la entrada de datos, la gestión de inventarios y el análisis de métricas en tiempo real. Por ejemplo, los sistemas de RPA (automatización de procesos robóticos) potenciados con IA ya son una norma en sectores como la banca y la logística.
 
-![Contenido del artículo](agentes-de-ia-y-su-impacto-en-las-empresas-1.png)
+![Ilustración de una oficina donde personas y robots trabajan ante pantallas con datos](agentes-de-ia-y-su-impacto-en-las-empresas-1.png)
 
 *Imagen generada con Dall-E (OpenAI)*
 
@@ -37,4 +37,4 @@ Aunque los beneficios son enormes, su implementación viene con desafíos: desde
 
 ---
 
-> Los agentes de IA no son una moda pasajera, sino una herramienta fundamental en la era digital. ¿Tu empresa ya está explorando su potencial? Comparte tus experiencias o tus dudas en los comentarios. ¡Nos encantaría conocer cómo la IA está transformando tu entorno laboral! 🚀
+> Los agentes de IA no son una moda pasajera, sino una herramienta fundamental en la era digital. ¿Tu empresa ya está explorando su potencial?

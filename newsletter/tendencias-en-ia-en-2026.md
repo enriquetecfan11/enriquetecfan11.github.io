@@ -3,7 +3,7 @@ title: "Tendencias en IA en 2026"
 description: "Las cinco tendencias que marcan la IA en 2026, desde los agentes como nueva interfaz del trabajo hasta la gobernanza como ventaja competitiva."
 date: 2026-01-12
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, tendencias, agentes]
+tags: [tendencias, agentes]
 draft: false
 ---
 

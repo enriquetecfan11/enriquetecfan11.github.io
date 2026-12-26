@@ -1,9 +1,9 @@
 ---
-title: "Amazon invierte 4.000 millones en Anthropic: el nuevo gigante de la IA generativa - 25/11/2024"
+title: "Amazon invierte 4.000 millones en Anthropic: el nuevo gigante de la IA generativa"
 description: "Por qué la inversión de 4.000 millones de dólares de Amazon en Anthropic refuerza a AWS y cambia el equilibrio de la IA generativa."
 date: 2024-11-25
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, amazon, anthropic]
+tags: [amazon, anthropic]
 draft: false
 ---
 

@@ -3,7 +3,7 @@ title: "GPT-5: el router inteligente que aún no sabe por dónde va"
 description: "Análisis del lanzamiento de GPT-5, un router que decide qué modelo usar para responder y que aún queda a medio camino entre la promesa y el resultado."
 date: 2025-08-13
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, openai, gpt-5]
+tags: [openai, gpt-5]
 draft: false
 ---
 

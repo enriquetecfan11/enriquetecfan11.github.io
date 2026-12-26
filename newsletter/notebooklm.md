@@ -1,9 +1,9 @@
 ---
-title: "NotebookLM: La IA de Google que transforma cómo interactuamos con nuestros documentos - 17/02/2025"
+title: "NotebookLM: la IA de Google que transforma cómo interactuamos con nuestros documentos"
 description: "Qué es NotebookLM, la herramienta de Google que convierte notas y documentos en una IA personalizada para buscar, resumir y generar contenido."
 date: 2025-02-17
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, google, productividad]
+tags: [google, productividad]
 draft: false
 ---
 
@@ -46,4 +46,4 @@ Con el respaldo de **Gemini Pro 1.5**, Google está consolidando su posición en
 
 ---
 
-📢 **¿Te imaginas trabajando con una IA que entienda tus notas y te ayude a organizar tus ideas?** Comparte tu opinión en los comentarios y síguenos para estar al día con las últimas novedades en inteligencia artificial. ✨
+📢 **¿Te imaginas trabajando con una IA que entienda tus notas y te ayude a organizar tus ideas?**

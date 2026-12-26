@@ -3,7 +3,7 @@ title: "De IAs solitarias a equipos inteligentes: MCP, A2A y Agent Skills"
 description: "Cómo MCP, A2A y Agent Skills permiten que los asistentes de IA se conecten a herramientas, colaboren entre sí y aprendan nuevas habilidades."
 date: 2026-01-26
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, agentes, mcp]
+tags: [agentes, mcp]
 draft: false
 ---
 

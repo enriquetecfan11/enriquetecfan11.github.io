@@ -3,7 +3,7 @@ title: "Claude 3.7 Sonnet: La Revolución en Programación con IA"
 description: "Qué aporta Claude 3.7 Sonnet a la programación gracias a su razonamiento híbrido y qué impacto puede tener en el trabajo de los desarrolladores."
 date: 2025-03-03
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, claude, programacion]
+tags: [claude, programación]
 draft: false
 ---
 

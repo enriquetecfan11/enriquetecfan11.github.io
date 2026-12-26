@@ -1,9 +1,9 @@
 ---
-title: "🧠 DeepSeek-R1: El Modelo Abierto que Redefine la IA | Mantente al dia con la IA | 27-01-2025"
+title: "DeepSeek-R1: el modelo abierto que redefine la IA"
 description: "Por qué DeepSeek-R1 destaca como modelo abierto: razonamiento, matemáticas y programación bajo licencia MIT, con uso y modificación libres."
 date: 2025-01-27
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, deepseek, open-source]
+tags: [deepseek, open source]
 draft: false
 ---
 
@@ -26,9 +26,3 @@ DeepSeek-AI pone a disposición de la comunidad su modelo y documentación técn
 ---
 
 ¿Crees que los modelos abiertos son el futuro?
-
-**¡Déjanos tu opinión en los comentarios!**
-
-Y si este contenido te pareció interesante, dale a "Me gusta", compártelo con tu red y asegúrate de seguirnos para no perderte las próximas novedades.
-
-🚀 ¡Nos leemos la próxima semana con más noticias emocionantes de la IA!

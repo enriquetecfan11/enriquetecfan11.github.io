@@ -3,7 +3,7 @@ title: "Automatización inteligente: Casos reales de IA aplicada con Make y n8n"
 description: "Casos reales de automatización inteligente con Make y n8n, y cómo la IA generativa reduce la carga operativa y agiliza la toma de decisiones."
 date: 2025-05-05
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, automatizacion, n8n]
+tags: [automatización, n8n]
 draft: false
 ---
 

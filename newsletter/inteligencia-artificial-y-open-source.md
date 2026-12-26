@@ -3,7 +3,7 @@ title: "Inteligencia Artificial y Open Source: modelos más potentes, abiertos y
 description: "Cómo el open source está haciendo accesibles modelos de IA más potentes y eficientes, desde Llama 4 y Hunyuan-T1 hasta Gemma 3."
 date: 2025-04-14
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, open-source, modelos]
+tags: [open source, modelos]
 draft: false
 ---
 

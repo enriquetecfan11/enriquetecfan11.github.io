@@ -1,9 +1,9 @@
 ---
-title: "¡Adiós Photoshop, Hola Gemini 2.0!"
+title: "¡Adiós, Photoshop! Hola, Gemini 2.0"
 description: "Cómo Gemini 2.0 Flash Experimental está cambiando la edición de imágenes y por qué empieza a competir con herramientas como Photoshop."
 date: 2025-03-24
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, google, imagenes]
+tags: [google, imágenes]
 draft: false
 ---
 

@@ -3,7 +3,7 @@ title: "Resumen OpenAI Dev Day 2025"
 description: "Resumen de los anuncios clave del OpenAI DevDay 2025: apps dentro de ChatGPT, AgentKit, Codex, GPT-5 Pro y la generación de vídeo con Sora 2."
 date: 2025-10-07
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, openai, agentes]
+tags: [openai, agentes]
 draft: false
 ---
 

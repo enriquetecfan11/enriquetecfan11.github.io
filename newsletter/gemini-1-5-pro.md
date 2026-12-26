@@ -1,9 +1,9 @@
 ---
-title: "Gemini 1.5 Pro de Google: ¿El nuevo líder en IA generativa empresarial? - 18/11/2024"
+title: "Gemini 1.5 Pro de Google: ¿el nuevo líder en IA generativa empresarial?"
 description: "Qué aporta Gemini 1.5 Pro de Google a la IA generativa empresarial y si puede convertirse en el nuevo líder de este mercado."
 date: 2024-11-18
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, google, gemini]
+tags: [google, gemini]
 draft: false
 ---
 
@@ -31,4 +31,4 @@ La llegada de Gemini 1.5 Pro puede marcar un antes y un después en cómo las em
 
 ---
 
-**¿Crees que Gemini 1.5 Pro será el próximo estándar en IA para empresas?** Comparte tus opiniones y cuéntanos cómo crees que esta tecnología impactará en tu sector.
+**¿Crees que Gemini 1.5 Pro será el próximo estándar en IA para empresas?**

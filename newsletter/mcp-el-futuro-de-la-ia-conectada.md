@@ -1,9 +1,9 @@
 ---
-title: "🧠 El futuro de la IA conectada: Cómo MCP está transformando la interacción con datos en tiempo real"
+title: "El futuro de la IA conectada: cómo MCP está transformando la interacción con datos en tiempo real"
 description: "Qué es MCP, el estándar abierto de Anthropic, cómo funciona y por qué cambia la forma en que la IA se conecta con datos y herramientas en tiempo real."
 date: 2025-04-07
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, mcp, anthropic]
+tags: [mcp, anthropic]
 draft: false
 ---
 
@@ -25,7 +25,7 @@ La arquitectura de MCP es simple, pero poderosa. Está compuesta por tres elemen
 
 Gracias a esta estructura, los modelos pueden hacer "llamadas" inteligentes al mundo real sin perder contexto ni comprometer seguridad.
 
-![MCP](mcp-el-futuro-de-la-ia-conectada-1.png)
+![Esquema de la arquitectura de MCP: los clientes se conectan a servidores con servicios remotos y datos locales, como si fuera un puerto USB](mcp-el-futuro-de-la-ia-conectada-1.png)
 
 ### 3. Casos de uso: ¿Dónde brilla MCP?
 

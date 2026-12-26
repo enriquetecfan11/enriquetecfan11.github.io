@@ -3,7 +3,7 @@ title: "El día que apagaron la IA más potente del mundo"
 description: "Claude Fable 5, el modelo más avanzado de Anthropic, y por qué su retirada demuestra que controlar el interruptor importa tanto como la potencia."
 date: 2026-06-15
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, anthropic, claude]
+tags: [anthropic, claude]
 draft: false
 ---
 

@@ -1,9 +1,9 @@
 ---
-title: "🚀 Gemini 2.0: La Nueva Revolución de la IA por Google"
+title: "Gemini 2.0: la nueva revolución de la IA por Google"
 description: "Qué cambia con Gemini 2.0 de Google y por qué este modelo multimodal se presenta como una nueva forma de interactuar con la tecnología."
 date: 2024-12-16
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, google, gemini]
+tags: [google, gemini]
 draft: false
 ---
 

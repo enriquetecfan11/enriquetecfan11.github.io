@@ -1,9 +1,9 @@
 ---
-title: "El impacto de O3, el nuevo modelo de OpenAI - 21/12/2024 - Mantente al día con la IA"
+title: "El impacto de o3, el nuevo modelo de OpenAI"
 description: "Qué aporta O3, el nuevo modelo de OpenAI, en razonamiento, precisión y fiabilidad, y qué perspectivas abre para la IA generativa."
 date: 2024-12-21
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, openai, razonamiento]
+tags: [openai, razonamiento]
 draft: false
 ---
 
@@ -35,4 +35,4 @@ Con O3, OpenAI no solo evoluciona técnicamente, sino que también sienta las ba
 
 ---
 
-¿Y tú qué opinas? Comparte tus impresiones sobre cómo O3 podría impactar en tu sector. Dale a “Me gusta” y comparte este post para que más personas se unan a la conversación sobre el futuro de la IA.
+¿Cómo podría impactar O3 en tu sector?

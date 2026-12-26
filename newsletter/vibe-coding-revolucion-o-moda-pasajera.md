@@ -1,9 +1,9 @@
 ---
-title: "¡Vibe Coding: ¿Revolución o Moda Pasajera?"
+title: "Vibe coding: ¿revolución o moda pasajera?"
 description: "Qué es el vibe coding, cómo se practica y si esta forma de programar apoyándose en la IA es una revolución o una moda pasajera."
 date: 2025-03-17
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, programacion, vibe-coding]
+tags: [programación, vibe coding]
 draft: false
 ---
 
@@ -48,4 +48,4 @@ Si estás interesado en explorar este enfoque, aquí tienes algunas herramientas
 - **Loveable**: Explorar si ofrece funcionalidades innovadoras en el espacio de la codificación asistida por IA.
 - **Bolt**: Investigar cómo se integra con la IA para facilitar la codificación y qué beneficios aporta a los desarrolladores.
 
-El Vibe Coding está redefiniendo la forma en que interactuamos con la programación. Aunque algunos lo ven como una revolución, otros lo consideran una moda pasajera. Lo cierto es que el futuro del desarrollo de software parece estar cada vez más ligado a la colaboración entre humanos e inteligencia artificial. ¿Estamos ante el inicio de una nueva era en la programación? Comparte tu opinión y cuéntanos cómo crees que impactará en la industria.
+El Vibe Coding está redefiniendo la forma en que interactuamos con la programación. Aunque algunos lo ven como una revolución, otros lo consideran una moda pasajera. Lo cierto es que el futuro del desarrollo de software parece estar cada vez más ligado a la colaboración entre humanos e inteligencia artificial. ¿Estamos ante el inicio de una nueva era en la programación?

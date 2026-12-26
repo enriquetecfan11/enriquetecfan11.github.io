@@ -3,7 +3,7 @@ title: "IA en 2025: el año en que la inteligencia artificial pasó a producció
 description: "Repaso de 2025, el año en que la inteligencia artificial dejó atrás las demos y pasó a desplegarse, regularse y mantenerse en producción."
 date: 2025-12-29
 author: Enrique Rodríguez Vela
-tags: [newsletter, ia, tendencias, produccion]
+tags: [tendencias, producción]
 draft: false
 ---
 
