@@ -1,13 +1,15 @@
 # Portfolio de Enrique Rodríguez Vela
 
-Director de proyectos de IA y especialista en inteligencia artificial generativa. Este repositorio contiene mi web personal.
+Director de Proyectos Tecnológicos especializado en inteligencia artificial generativa, estrategia, ingeniería de software y automatización. *Construyendo el futuro con IA, estrategia y código.*
+
+Este repositorio contiene mi web personal.
 
 **Ver la web:** https://enriquetecfan11.github.io/
 
 ## Qué hay en la web
 
-- **Sobre mí**: del desarrollo de software a la inteligencia artificial.
-- **Inteligencia artificial**: especialidades, de la estrategia y los agentes a la IA local.
+- **Sobre mí**: del desarrollo de software a la dirección de proyectos tecnológicos.
+- **Especialidades**: dirección de proyectos, estrategia y arquitectura, IA y automatización, software e infraestructura.
 - **Proyectos destacados**: Mara OS, [AgentDesk](https://github.com/enriquetecfan11/AgentDesk), [MeetFind](https://github.com/enriquetecfan11/MeetFind) y [Biavent](https://biavent.com).
 - **Automatización**: arquitectura de orquestación de agentes y cuatro tareas de ejemplo, con supervisión humana.
 - **AI Lab**: modelos en local, homelab, agentes a prueba, Raspberry Pi y ESP32.
@@ -28,7 +30,8 @@ Toda la web se genera con [Astro](https://astro.build): la portada y el blog com
 | `src/pages/404.astro` | Página de error |
 | `src/layouts/`, `src/components/`, `src/styles/` | Metadatos, cabecera, pie y estilos comunes |
 | `src/styles/motion.css`, `src/components/Motion.astro` | Sistema de movimiento: duraciones, curvas, entradas y actividad |
-| `src/config.ts` | Nombre, menú, descripciones y perfiles |
+| `src/config.ts` | Nombre, cargo, lema, menú, descripciones y perfiles |
+| `src/styles/base.css` | Colores, tipografía y radios |
 | `newsletter/` | Entradas del blog en Markdown y sus imágenes |
 | `public/` | Imágenes e iconos |
 

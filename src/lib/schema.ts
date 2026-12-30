@@ -11,6 +11,9 @@ export const person = (site: URL) => ({
   image: `${site}enrique.webp`,
   sameAs: [GITHUB, LINKEDIN],
   knowsAbout: [
+    "Dirección de proyectos tecnológicos",
+    "Estrategia y arquitectura tecnológica",
+    "Ingeniería de software e infraestructura",
     "Inteligencia artificial generativa",
     "Agentes de IA y sistemas multiagente",
     "Model Context Protocol (MCP)",

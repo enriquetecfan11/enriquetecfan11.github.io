@@ -1,6 +1,6 @@
 ---
 // Open Graph y tarjeta de Twitter/X: la vista previa al compartir un enlace.
-import { NAME } from "../config";
+import { NAME, ROLE, TAGLINE } from "../config";
 
 export interface Props {
   title: string;
@@ -18,7 +18,7 @@ const own = Astro.props.image;
 const image = new URL(own ?? "/preview.jpg", Astro.site).href;
 const imageAlt =
   Astro.props.imageAlt ??
-  "Avatar de Enrique Rodríguez Vela junto a su nombre y el texto: Construyo sistemas de IA que van más allá de responder";
+  `Avatar de ${NAME} junto a su nombre, su cargo (${ROLE}) y el lema: ${TAGLINE}`;
 ---
 
 <meta property="og:type" content={type} />

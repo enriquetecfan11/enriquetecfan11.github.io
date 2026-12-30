@@ -1,8 +1,13 @@
 export const NAME = "Enrique Rodríguez Vela";
-export const ROLE =
-  "Director de proyectos de IA y especialista en inteligencia artificial generativa";
+export const ROLE = "Director de Proyectos Tecnológicos";
+export const SPECIALTIES =
+  "inteligencia artificial generativa, estrategia tecnológica, ingeniería de software y automatización";
+// El lema va en dos partes: la segunda se destaca en naranja en la portada.
+export const TAGLINE_START = "Construyendo el futuro con";
+export const TAGLINE_HOT = "IA, estrategia y código";
+export const TAGLINE = `${TAGLINE_START} ${TAGLINE_HOT}`;
 export const HOME_DESCRIPTION =
-  "Lidero proyectos de IA generativa: defino la estrategia, diseño la arquitectura y dirijo el desarrollo de agentes y automatizaciones que conectan modelos, herramientas, datos e infraestructura real.";
+  "Lidero proyectos tecnológicos, diseño soluciones y transformo ideas en productos reales, combinando estrategia, ingeniería de software e inteligencia artificial.";
 export const NEWSLETTER = "Mantente al día con la IA";
 export const BLOG_DESCRIPTION =
   "Mantente al día con la IA: la newsletter de Enrique Rodríguez Vela sobre agentes, automatización y modelos en local, publicada en su blog.";

@@ -1,17 +1,20 @@
 // Índice del sitio para modelos de lenguaje, según https://llmstxt.org
 import type { APIContext } from "astro";
 import { posts, formatDate } from "../lib/posts";
+import { NAME, ROLE, SPECIALTIES, TAGLINE, HOME_DESCRIPTION } from "../config";
 
 export const get = ({ site }: APIContext) => ({
-  body: `# Enrique Rodríguez Vela
+  body: `# ${NAME}
 
-> Portfolio personal de Enrique Rodríguez Vela, director de proyectos de IA y especialista en inteligencia artificial generativa. Presenta sus especialidades, sus proyectos y su forma de diseñar sistemas con agentes, para quien quiera conocer su trabajo o proponerle un proyecto de IA.
+> Portfolio personal de ${NAME}, ${ROLE}, especializado en ${SPECIALTIES}. ${TAGLINE}.
+
+${HOME_DESCRIPTION}
 
 ## Portfolio
 
 - [Inicio](${site}): Presentación y demostración interactiva simulada de las capas de un agente. Toda la portada es una sola página con las secciones siguientes.
-- [Sobre mí](${site}#sobre): Paso del desarrollo de software a la dirección de proyectos de IA, forma de trabajar e intereses.
-- [Inteligencia artificial](${site}#ia): Diferencia entre un chat y un agente, y especialidades: estrategia y arquitectura, sistemas multiagente, MCP, RAG y memoria, automatización e IA local.
+- [Sobre mí](${site}#sobre): Paso del desarrollo de software a la dirección de proyectos tecnológicos, forma de trabajar e intereses.
+- [Especialidades](${site}#ia): Dirección de proyectos tecnológicos, estrategia y arquitectura, inteligencia artificial y automatización, ingeniería de software e infraestructura. Incluye la diferencia entre un chat y un agente.
 - [Orquestación y automatización](${site}#automatizacion): Arquitectura de referencia con orquestador, agentes, MCP, supervisión humana y observabilidad, y cuatro tareas de ejemplo simuladas.
 - [AI Lab](${site}#lab): Experimentos personales con modelos en local, homelab, agentes, Raspberry Pi y ESP32.
 - [Newsletter](${site}#publicaciones): Últimas ediciones de «Mantente al día con la IA».

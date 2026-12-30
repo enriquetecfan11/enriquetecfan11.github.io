@@ -4,7 +4,7 @@ import Layout from "../../layouts/Layout.astro";
 import Footer from "../../components/Footer.astro";
 import Cover from "../../components/Cover.astro";
 import PostCard from "../../components/PostCard.astro";
-import { NAME } from "../../config";
+import { NAME, ROLE } from "../../config";
 import { posts, formatDate, isoDate } from "../../lib/posts";
 import { person, website, blog, breadcrumbs } from "../../lib/schema";
 
@@ -60,7 +60,7 @@ const schema = [
         )}
         <div class="firma">
           {post.author === NAME && <img src="/enrique.webp" width="800" height="800" alt="" loading="lazy" />}
-          <div><strong>{post.author}</strong>{post.author === NAME && <span>Director de proyectos de IA</span>}</div>
+          <div><strong>{post.author}</strong>{post.author === NAME && <span>{ROLE}</span>}</div>
           <p><a href="/#contacto">Escríbeme</a><a href="/blog/">Volver al blog</a></p>
         </div>
       </div></div>

@@ -30,7 +30,6 @@ button,.btn{transition:background-color var(--t1),border-color var(--t1),color v
 button:active,.btn:active{translate:0 2px}
 main p a:not(.btn),main dd a,.pie a,.ways a{text-decoration-color:color-mix(in srgb,currentColor 55%,transparent);transition:text-decoration-color var(--t1),color var(--t1)}
 main p a:not(.btn):hover,main dd a:hover,.pie a:hover,.ways a:hover{text-decoration-color:var(--hot)}
-#contacto .ways a:hover{text-decoration-color:currentColor}
 @media(hover:hover){.btn:hover{translate:0 -2px}.btn:active{translate:0 1px}}
 
 /* Iconos y tarjetas */
@@ -50,7 +49,7 @@ main p a:not(.btn):hover,main dd a:hover,.pie a:hover,.ways a:hover{text-decorat
 .viva .aspas{animation:gira 6s linear 6}
 .viva .piloto,#rack.viva .on .led{animation:piloto 2.4s calc(var(--i,0)*.37s) steps(1) 15}
 .viva .dato{animation:dato 4s calc(var(--i,0)*.8s) linear 9}
-.dato{fill:none;stroke:#fff3ea;stroke-width:4;stroke-linecap:round;stroke-dasharray:7 300;opacity:0}
+path.dato{fill:none;stroke:var(--spark);stroke-width:4;stroke-linecap:round;stroke-dasharray:7 300;opacity:0}
 @keyframes guino{0%,95%,100%{transform:none}97.5%{transform:scaleY(.1)}}
 @keyframes gira{to{transform:rotate(360deg)}}
 @keyframes piloto{0%,100%{opacity:1}62%{opacity:.35}70%{opacity:1}78%{opacity:.35}84%{opacity:1}}

@@ -11,29 +11,29 @@ const end = 158 + lines[2].length * step + 6;
 ---
 
 <svg class="maquina" viewBox="0 0 560 412" aria-hidden="true">
-  <path d="M196 74V34" stroke="#c4bca4" stroke-width="7" /><circle class="luz" cx="196" cy="26" r="11" fill="#ff6242" />
-  <rect x="250" y="38" width="190" height="60" rx="8" fill="#8f8870" /><rect x="250" y="30" width="190" height="56" rx="8" fill="#c4bca4" /><path d="M264 30v56M426 30v56" stroke="#8f8870" stroke-width="5" />
-  <rect x="50" y="80" width="430" height="206" rx="20" fill="#a83a24" /><rect x="50" y="68" width="430" height="206" rx="20" fill="#ff6242" />
-  <rect x="78" y="94" width="206" height="118" rx="14" fill="#12282e" />
-  <g class="ojos" fill="#e9e3d0"><circle cx="146" cy="142" r="13" /><circle cx="216" cy="142" r="13" /></g>
-  <path d="M152 174q29 20 58 0" stroke="#e9e3d0" stroke-width="7" stroke-linecap="round" fill="none" />
-  <g fill="#12282e"><circle cx="330" cy="122" r="22" /><circle cx="392" cy="122" r="22" /></g>
-  <path d="M330 122v-16M392 122l12-11" stroke="#e9e3d0" stroke-width="5" stroke-linecap="round" />
-  <path d="M312 168v40M326 168v40M340 168v40M354 168v40M368 168v40M382 168v40M396 168v40M410 168v40" stroke="#a83a24" stroke-width="6" stroke-linecap="round" />
-  <path d="M432 100h32v26h-32zM432 178h32v26h-32z" fill="#12282e" />
-  <path d="M448 113C584 100 584 204 448 191" fill="none" stroke="#c4bca4" stroke-width="10" stroke-linecap="round" />
-  <rect x="438" y="105" width="20" height="16" rx="2" fill="#f3efe2" /><rect x="438" y="183" width="20" height="16" rx="2" fill="#f3efe2" />
-  <rect x="92" y="228" width="346" height="22" rx="11" fill="#4a1a10" />
+  <path d="M196 74V34" stroke-width="7" style="stroke:var(--metal2)"/><circle class="luz" cx="196" cy="26" r="11" style="fill:var(--hot)"/>
+  <rect x="250" y="38" width="190" height="60" rx="8" style="fill:var(--metal3)"/><rect x="250" y="30" width="190" height="56" rx="8" style="fill:var(--metal2)"/><path d="M264 30v56M426 30v56" stroke-width="5" style="stroke:var(--metal3)"/>
+  <rect x="50" y="80" width="430" height="206" rx="20" style="fill:var(--hot-d)"/><rect x="50" y="68" width="430" height="206" rx="20" style="fill:var(--hot)"/>
+  <rect x="78" y="94" width="206" height="118" rx="14" style="fill:var(--screen)"/>
+  <g class="ojos" style="fill:var(--metal)"><circle cx="146" cy="142" r="13" /><circle cx="216" cy="142" r="13" /></g>
+  <path d="M152 174q29 20 58 0" stroke-width="7" stroke-linecap="round" fill="none" style="stroke:var(--metal)"/>
+  <g style="fill:var(--screen)"><circle cx="330" cy="122" r="22" /><circle cx="392" cy="122" r="22" /></g>
+  <path d="M330 122v-16M392 122l12-11" stroke-width="5" stroke-linecap="round" style="stroke:var(--metal)"/>
+  <path d="M312 168v40M326 168v40M340 168v40M354 168v40M368 168v40M382 168v40M396 168v40M410 168v40" stroke-width="6" stroke-linecap="round" style="stroke:var(--hot-d)"/>
+  <path d="M432 100h32v26h-32zM432 178h32v26h-32z" style="fill:var(--screen)"/>
+  <path d="M448 113C584 100 584 204 448 191" fill="none" stroke-width="10" stroke-linecap="round" style="stroke:var(--metal2)"/>
+  <rect x="438" y="105" width="20" height="16" rx="2" style="fill:var(--metal)"/><rect x="438" y="183" width="20" height="16" rx="2" style="fill:var(--metal)"/>
+  <rect x="92" y="228" width="346" height="22" rx="11" style="fill:var(--shadow)"/>
   <g clip-path="url(#ranura)">
     <g class="papel">
-      <path d="M112 240h306v174H112z" fill="#e9e3d0" />
-      {Array.from({ length: 6 }, (_, i) => <Fragment><circle cx="127" cy={264 + i * 27} r="5" fill="#0c3540" /><circle cx="403" cy={264 + i * 27} r="5" fill="#0c3540" /></Fragment>)}
-      <g font-family="Chivo Mono,monospace" font-weight="600" font-size="29" fill="#12282e">
+      <path d="M112 240h306v174H112z" style="fill:var(--bg2)"/>
+      {Array.from({ length: 6 }, (_, i) => <Fragment><circle cx="127" cy={264 + i * 27} r="5" style="fill:var(--bg)"/><circle cx="403" cy={264 + i * 27} r="5" style="fill:var(--bg)"/></Fragment>)}
+      <g font-family="Chivo Mono,monospace" font-weight="600" font-size="29" style="fill:var(--metal)">
         {letters.filter(({ char }) => char !== " ").map(({ char, x, y, delay }) => <text class="letra" style={`animation-delay:${delay.toFixed(2)}s`} x={x.toFixed(1)} y={y}>{char}</text>)}
       </g>
-      <rect class="cursor" x={end.toFixed(1)} y="358" width="16" height="28" fill="#ff6242" />
+      <rect class="cursor" x={end.toFixed(1)} y="358" width="16" height="28" style="fill:var(--hot)"/>
     </g>
-    <path d="M112 240h306v9H112z" fill="#12282e" opacity=".28" />
+    <path d="M112 240h306v9H112z" opacity=".28" style="fill:var(--screen)"/>
   </g>
   <clipPath id="ranura"><path d="M0 240h560v174H0z" /></clipPath>
 </svg>
