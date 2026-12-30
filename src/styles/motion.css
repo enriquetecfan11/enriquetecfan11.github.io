@@ -30,6 +30,7 @@ button,.btn{transition:background-color var(--t1),border-color var(--t1),color v
 button:active,.btn:active{translate:0 2px}
 main p a:not(.btn),main dd a,.pie a,.ways a{text-decoration-color:color-mix(in srgb,currentColor 55%,transparent);transition:text-decoration-color var(--t1),color var(--t1)}
 main p a:not(.btn):hover,main dd a:hover,.pie a:hover,.ways a:hover{text-decoration-color:var(--hot)}
+#contacto .ways a:hover{text-decoration-color:currentColor}
 @media(hover:hover){.btn:hover{translate:0 -2px}.btn:active{translate:0 1px}}
 
 /* Iconos y tarjetas */

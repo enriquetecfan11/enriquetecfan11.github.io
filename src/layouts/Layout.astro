@@ -36,7 +36,7 @@ const url = new URL(path.endsWith("/") ? path : `${path}/`, site).href;
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="author" content={author} />
-    <meta name="theme-color" content="#090e13" />
+    <meta name="theme-color" content="#0c303b" />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
     {!noindex && <Social title={socialTitle} description={socialDescription} type={type} published={published} url={url} image={image} imageAlt={imageAlt} tags={tags} />}
     <link rel="icon" href="/favicon.ico" sizes="48x48" />

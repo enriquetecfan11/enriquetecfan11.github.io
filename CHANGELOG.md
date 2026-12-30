@@ -1,5 +1,12 @@
 # Cambios
 
+## 1.1.1
+- Se recupera el equilibrio visual de la 1.0 (secciones claras y oscuras, ilustraciones y diagramas) con la paleta `#0C303B`, `#08232B`, `#204650`, `#F07835`, `#EBE6D8` y `#F8F7F2`, definida en `src/styles/base.css`.
+- Desaparecen los fondos negros, los resplandores y los degradados marrones. Los artículos del blog vuelven a fondo crema.
+- Foco de teclado oscuro sobre fondos claros y naranja.
+- Favicon, icono de Apple e imagen para compartir rehechos.
+- Textos, distribución, animaciones y funciones: los de la 1.1.
+
 ## 1.1.0
 
 ### Identidad

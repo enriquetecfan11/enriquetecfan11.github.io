@@ -52,11 +52,11 @@ const states = ["escuchando", "recordando", "pensando", "actuando", "coordinando
       <svg class={k ? "alta" : "ancha"} viewBox={v.box} aria-hidden="true">
         {v.wires.map(([d, i]) => <Fragment><path class="cable" d={d} /><path class="pulso" pathLength="100" style={`--i:${i}`} d={d} /></Fragment>)}
         <g transform={`translate(${b.x} ${b.y}) scale(${s})`}>
-          <path d="M200 0V-34" stroke-width="9" style="stroke:var(--metal3)"/><circle class="antena" cy="-44" cx="200" r="14" style="fill:var(--hot)"/>
+          <path d="M200 0V-34" stroke-width="9" style="stroke:var(--metal)"/><circle class="antena" cy="-44" cx="200" r="14" style="fill:var(--hot)"/>
           <rect y="14" width="400" height={(b.h / s - 0).toFixed(1)} rx="28" style="fill:var(--hot-d)"/><rect width="400" height={(b.h / s).toFixed(1)} rx="28" style="fill:var(--hot)"/>
-          <rect x="28" y="26" width="344" height="142" rx="20" style="fill:var(--screen)"/>
-          <g class="mirada"><g class="parpado" style="fill:var(--metal)"><circle cx="146" cy="82" r="18" /><circle cx="254" cy="82" r="18" /></g></g>
-          <path d="M160 124q40 26 80 0" stroke-width="9" stroke-linecap="round" fill="none" style="stroke:var(--metal)"/>
+          <rect x="28" y="26" width="344" height="142" rx="20" style="fill:var(--dark)"/>
+          <g class="mirada"><g class="parpado" style="fill:var(--bone)"><circle cx="146" cy="82" r="18" /><circle cx="254" cy="82" r="18" /></g></g>
+          <path d="M160 124q40 26 80 0" stroke-width="9" stroke-linecap="round" fill="none" style="stroke:var(--bone)"/>
           <circle class="testigo" cx="48" cy="202" r="8" />
           <text class="fijo" x="72" y="210">Mara OS</text>
           {states.map((t, i) => <text class="estado" style={`--i:${i}`} x="72" y="210">{t}</text>)}

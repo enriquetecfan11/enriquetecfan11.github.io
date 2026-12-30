@@ -12,9 +12,9 @@ const path = (on: boolean) => at.filter((h) => !!h.on === on).map((h) => h.d).jo
 ---
 
 <svg class="tarjeta" viewBox="0 0 600 315" aria-hidden="true">
-  <path d="M0 0h600v315H0z" style="fill:var(--line)"/>
+  <path d="M0 0h600v315H0z" style="fill:var(--surface)"/>
   <path d="M48 52h470l34 34v186H48z" style="fill:var(--shadow)"/>
-  <path d="M48 42h470l34 34v186H48z" style="fill:var(--card)" />
-  <text x={chars.map((_, i) => (78 + i * 17.6).toFixed(1)).join(" ")} y="72" text-anchor="middle" font-family="Chivo Mono,monospace" font-weight="600" font-size="15" style="fill:var(--metal);white-space:pre">{chars.join("")}</text>
-  <path d={path(false)} style="fill:var(--line)"/><path d={path(true)} style="fill:var(--hot)"/>
+  <path d="M48 42h470l34 34v186H48z" style="fill:var(--bone)"/>
+  <text x={chars.map((_, i) => (78 + i * 17.6).toFixed(1)).join(" ")} y="72" text-anchor="middle" font-family="Chivo Mono,monospace" font-weight="600" font-size="15" style="fill:var(--dark);white-space:pre">{chars.join("")}</text>
+  <path d={path(false)} style="fill:var(--bone-d)"/><path d={path(true)} style="fill:var(--hot)"/>
 </svg>
